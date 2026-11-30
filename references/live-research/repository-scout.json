@@ -5,9 +5,9 @@
   "reviewStatus": "UNVERIFIED_REVIEW_REQUIRED",
   "engineeringReleaseApproved": false,
   "softwareAdoptionApproved": false,
-  "runId": "45159445697",
-  "sourceRevision": "907ab7a418e11ed78a5c635f7b8721a090cca122",
-  "generatedAt": "2026-11-23T10:48:49.560Z",
+  "runId": "46411025295",
+  "sourceRevision": "3aac06ee39101853c9dd85ab31c2553b3c54c56d",
+  "generatedAt": "2026-11-30T11:37:44.266Z",
   "provider": "GITHUB_PUBLIC_REPOSITORY_SEARCH",
   "completedQueries": 24,
   "plannedQueries": 24,
@@ -40,8 +40,8 @@
         "A24",
         "A26"
       ],
-      "stars": 411,
-      "lastPushedAt": "2026-11-22T19:13:06Z",
+      "stars": 415,
+      "lastPushedAt": "2026-11-26T09:25:03Z",
       "licenseSpdx": "MIT",
       "licenseReview": "PERMISSIVE_REVIEW",
       "flags": [
@@ -73,8 +73,8 @@
         "A22",
         "A24"
       ],
-      "stars": 785,
-      "lastPushedAt": "2026-11-19T19:40:31Z",
+      "stars": 790,
+      "lastPushedAt": "2026-11-28T12:07:35Z",
       "licenseSpdx": "MIT",
       "licenseReview": "PERMISSIVE_REVIEW",
       "flags": [
@@ -112,7 +112,7 @@
         "A25",
         "A26"
       ],
-      "stars": 416,
+      "stars": 422,
       "lastPushedAt": "2026-09-26T07:55:24Z",
       "licenseSpdx": "MIT",
       "licenseReview": "PERMISSIVE_REVIEW",
@@ -182,7 +182,7 @@
         "A25",
         "A26"
       ],
-      "stars": 406,
+      "stars": 411,
       "lastPushedAt": "2026-11-19T06:02:10Z",
       "licenseSpdx": "Apache-2.0",
       "licenseReview": "PERMISSIVE_REVIEW",
@@ -221,44 +221,6 @@
       ],
       "stars": 8,
       "lastPushedAt": "2026-11-03T18:18:50Z",
-      "licenseSpdx": "Apache-2.0",
-      "licenseReview": "PERMISSIVE_REVIEW",
-      "flags": [
-        "SECURITY_NOT_AUDITED",
-        "ENGINEERING_VALIDITY_NOT_VERIFIED"
-      ],
-      "adoptionStatus": "DISCOVERED_AWAITING_HUMAN_AND_INDEPENDENT_REVIEW",
-      "evidenceType": "GITHUB_API_METADATA_NOT_SOFTWARE_VERIFICATION"
-    },
-    {
-      "name": "laborima/ocearo-ui",
-      "url": "https://github.com/laborima/ocearo-ui",
-      "description": "3D sailing dashboard for Signal K: your boat, AIS traffic, laylines, route, seabed and SHOM bathymetry, weather and tides in one view. Runs in the browser on a Raspberry Pi, a tablet or a phone.",
-      "score": 89,
-      "categories": [
-        "marine-iot",
-        "marine-simulation",
-        "navigation-colregs",
-        "perception-sonar",
-        "propulsion-power"
-      ],
-      "agentReviewers": [
-        "A08",
-        "A11",
-        "A12",
-        "A13",
-        "A14",
-        "A16",
-        "A17",
-        "A18",
-        "A19",
-        "A20",
-        "A21",
-        "A22",
-        "A24"
-      ],
-      "stars": 23,
-      "lastPushedAt": "2026-11-15T10:54:48Z",
       "licenseSpdx": "Apache-2.0",
       "licenseReview": "PERMISSIVE_REVIEW",
       "flags": [
@@ -329,7 +291,7 @@
         "A25",
         "A26"
       ],
-      "stars": 9,
+      "stars": 10,
       "lastPushedAt": "2026-11-18T10:56:46Z",
       "licenseSpdx": "MIT",
       "licenseReview": "PERMISSIVE_REVIEW",
@@ -361,8 +323,8 @@
         "A21",
         "A24"
       ],
-      "stars": 549,
-      "lastPushedAt": "2026-10-21T09:31:06Z",
+      "stars": 553,
+      "lastPushedAt": "2026-11-29T05:00:12Z",
       "licenseSpdx": null,
       "licenseReview": "LICENSE_UNKNOWN_REVIEW",
       "flags": [
@@ -466,7 +428,7 @@
         "A18",
         "A24"
       ],
-      "stars": 69,
+      "stars": 70,
       "lastPushedAt": "2026-10-12T17:10:31Z",
       "licenseSpdx": "CC0-1.0",
       "licenseReview": "PERMISSIVE_REVIEW",
@@ -501,8 +463,44 @@
         "A25",
         "A26"
       ],
-      "stars": 937,
+      "stars": 938,
       "lastPushedAt": "2026-04-29T14:25:54Z",
+      "licenseSpdx": "MIT",
+      "licenseReview": "PERMISSIVE_REVIEW",
+      "flags": [
+        "SECURITY_NOT_AUDITED",
+        "ENGINEERING_VALIDITY_NOT_VERIFIED"
+      ],
+      "adoptionStatus": "DISCOVERED_AWAITING_HUMAN_AND_INDEPENDENT_REVIEW",
+      "evidenceType": "GITHUB_API_METADATA_NOT_SOFTWARE_VERIFICATION"
+    },
+    {
+      "name": "Marine-RL/MarineGym",
+      "url": "https://github.com/Marine-RL/MarineGym",
+      "description": "[IROS 2025] MarineGym: A High-Performance Reinforcement Learning Platform for Underwater Robotics; Contact Email: zjuoyh@163.com",
+      "score": 85,
+      "categories": [
+        "marine-iot",
+        "marine-simulation",
+        "mission-digital-twin",
+        "perception-sonar"
+      ],
+      "agentReviewers": [
+        "A01",
+        "A08",
+        "A12",
+        "A16",
+        "A17",
+        "A18",
+        "A19",
+        "A20",
+        "A21",
+        "A24",
+        "A25",
+        "A26"
+      ],
+      "stars": 200,
+      "lastPushedAt": "2026-06-05T11:56:55Z",
       "licenseSpdx": "MIT",
       "licenseReview": "PERMISSIVE_REVIEW",
       "flags": [
@@ -548,10 +546,110 @@
       "evidenceType": "GITHUB_API_METADATA_NOT_SOFTWARE_VERIFICATION"
     },
     {
+      "name": "disaster-robotics-proalertas/usv_sim_lsa",
+      "url": "https://github.com/disaster-robotics-proalertas/usv_sim_lsa",
+      "description": "Unmanned Surface Vehicle simulation on Gazebo with water current and winds",
+      "score": 82,
+      "categories": [
+        "cfd-resistance",
+        "marine-simulation",
+        "mission-digital-twin",
+        "usv-platforms"
+      ],
+      "agentReviewers": [
+        "A01",
+        "A03",
+        "A07",
+        "A08",
+        "A13",
+        "A17",
+        "A18",
+        "A24",
+        "A25",
+        "A26"
+      ],
+      "stars": 466,
+      "lastPushedAt": "2024-07-07T19:52:52Z",
+      "licenseSpdx": "Apache-2.0",
+      "licenseReview": "PERMISSIVE_REVIEW",
+      "flags": [
+        "SECURITY_NOT_AUDITED",
+        "ENGINEERING_VALIDITY_NOT_VERIFIED",
+        "STALE_OVER_TWO_YEARS"
+      ],
+      "adoptionStatus": "DISCOVERED_AWAITING_HUMAN_AND_INDEPENDENT_REVIEW",
+      "evidenceType": "GITHUB_API_METADATA_NOT_SOFTWARE_VERIFICATION"
+    },
+    {
+      "name": "Range-Software/range-fea",
+      "url": "https://github.com/Range-Software/range-fea",
+      "description": "Range Software - Finite Element Analysis",
+      "score": 82,
+      "categories": [
+        "cfd-resistance",
+        "marine-simulation",
+        "structures-materials"
+      ],
+      "agentReviewers": [
+        "A07",
+        "A08",
+        "A10",
+        "A11",
+        "A12",
+        "A13",
+        "A17",
+        "A18",
+        "A24"
+      ],
+      "stars": 50,
+      "lastPushedAt": "2026-11-27T12:29:12Z",
+      "licenseSpdx": "GPL-3.0",
+      "licenseReview": "COPYLEFT_REVIEW",
+      "flags": [
+        "SECURITY_NOT_AUDITED",
+        "ENGINEERING_VALIDITY_NOT_VERIFIED",
+        "COPYLEFT_REVIEW"
+      ],
+      "adoptionStatus": "DISCOVERED_AWAITING_HUMAN_AND_INDEPENDENT_REVIEW",
+      "evidenceType": "GITHUB_API_METADATA_NOT_SOFTWARE_VERIFICATION"
+    },
+    {
+      "name": "gchen19/AnkusDrive",
+      "url": "https://github.com/gchen19/AnkusDrive",
+      "description": "CLI + MCP server that turns FreeCAD into a mechanical-design workbench for LLM agents — parametric CAD, drawings, FEM/CFD simulation, and manufacturing checks",
+      "score": 81,
+      "categories": [
+        "cfd-resistance",
+        "hull-design",
+        "marine-simulation"
+      ],
+      "agentReviewers": [
+        "A05",
+        "A06",
+        "A07",
+        "A08",
+        "A09",
+        "A13",
+        "A17",
+        "A18",
+        "A24"
+      ],
+      "stars": 14,
+      "lastPushedAt": "2026-11-30T11:30:56Z",
+      "licenseSpdx": "Apache-2.0",
+      "licenseReview": "PERMISSIVE_REVIEW",
+      "flags": [
+        "SECURITY_NOT_AUDITED",
+        "ENGINEERING_VALIDITY_NOT_VERIFIED"
+      ],
+      "adoptionStatus": "DISCOVERED_AWAITING_HUMAN_AND_INDEPENDENT_REVIEW",
+      "evidenceType": "GITHUB_API_METADATA_NOT_SOFTWARE_VERIFICATION"
+    },
+    {
       "name": "Ibtisam-Mohammad/awesome-defense",
       "url": "https://github.com/Ibtisam-Mohammad/awesome-defense",
       "description": "A curated list of open-source and public resources for physical defence, unmanned systems, sensing, geospatial intelligence, and command-and-control.",
-      "score": 83,
+      "score": 79,
       "categories": [
         "autonomy-control",
         "marine-simulation",
@@ -593,142 +691,6 @@
       "evidenceType": "GITHUB_API_METADATA_NOT_SOFTWARE_VERIFICATION"
     },
     {
-      "name": "disaster-robotics-proalertas/usv_sim_lsa",
-      "url": "https://github.com/disaster-robotics-proalertas/usv_sim_lsa",
-      "description": "Unmanned Surface Vehicle simulation on Gazebo with water current and winds",
-      "score": 82,
-      "categories": [
-        "cfd-resistance",
-        "marine-simulation",
-        "mission-digital-twin",
-        "usv-platforms"
-      ],
-      "agentReviewers": [
-        "A01",
-        "A03",
-        "A07",
-        "A08",
-        "A13",
-        "A17",
-        "A18",
-        "A24",
-        "A25",
-        "A26"
-      ],
-      "stars": 464,
-      "lastPushedAt": "2024-07-07T19:52:52Z",
-      "licenseSpdx": "Apache-2.0",
-      "licenseReview": "PERMISSIVE_REVIEW",
-      "flags": [
-        "SECURITY_NOT_AUDITED",
-        "ENGINEERING_VALIDITY_NOT_VERIFIED",
-        "STALE_OVER_TWO_YEARS"
-      ],
-      "adoptionStatus": "DISCOVERED_AWAITING_HUMAN_AND_INDEPENDENT_REVIEW",
-      "evidenceType": "GITHUB_API_METADATA_NOT_SOFTWARE_VERIFICATION"
-    },
-    {
-      "name": "Range-Software/range-fea",
-      "url": "https://github.com/Range-Software/range-fea",
-      "description": "Range Software - Finite Element Analysis",
-      "score": 82,
-      "categories": [
-        "cfd-resistance",
-        "marine-simulation",
-        "structures-materials"
-      ],
-      "agentReviewers": [
-        "A07",
-        "A08",
-        "A10",
-        "A11",
-        "A12",
-        "A13",
-        "A17",
-        "A18",
-        "A24"
-      ],
-      "stars": 50,
-      "lastPushedAt": "2026-11-23T06:24:26Z",
-      "licenseSpdx": "GPL-3.0",
-      "licenseReview": "COPYLEFT_REVIEW",
-      "flags": [
-        "SECURITY_NOT_AUDITED",
-        "ENGINEERING_VALIDITY_NOT_VERIFIED",
-        "COPYLEFT_REVIEW"
-      ],
-      "adoptionStatus": "DISCOVERED_AWAITING_HUMAN_AND_INDEPENDENT_REVIEW",
-      "evidenceType": "GITHUB_API_METADATA_NOT_SOFTWARE_VERIFICATION"
-    },
-    {
-      "name": "gchen19/AnkusDrive",
-      "url": "https://github.com/gchen19/AnkusDrive",
-      "description": "CLI + MCP server that turns FreeCAD into a mechanical-design workbench for LLM agents — parametric CAD, drawings, FEM/CFD simulation, and manufacturing checks",
-      "score": 81,
-      "categories": [
-        "cfd-resistance",
-        "hull-design",
-        "marine-simulation"
-      ],
-      "agentReviewers": [
-        "A05",
-        "A06",
-        "A07",
-        "A08",
-        "A09",
-        "A13",
-        "A17",
-        "A18",
-        "A24"
-      ],
-      "stars": 14,
-      "lastPushedAt": "2026-11-19T12:51:55Z",
-      "licenseSpdx": "Apache-2.0",
-      "licenseReview": "PERMISSIVE_REVIEW",
-      "flags": [
-        "SECURITY_NOT_AUDITED",
-        "ENGINEERING_VALIDITY_NOT_VERIFIED"
-      ],
-      "adoptionStatus": "DISCOVERED_AWAITING_HUMAN_AND_INDEPENDENT_REVIEW",
-      "evidenceType": "GITHUB_API_METADATA_NOT_SOFTWARE_VERIFICATION"
-    },
-    {
-      "name": "Marine-RL/MarineGym",
-      "url": "https://github.com/Marine-RL/MarineGym",
-      "description": "[IROS 2025] MarineGym: A High-Performance Reinforcement Learning Platform for Underwater Robotics; Contact Email: zjuoyh@163.com",
-      "score": 81,
-      "categories": [
-        "marine-iot",
-        "marine-simulation",
-        "mission-digital-twin",
-        "perception-sonar"
-      ],
-      "agentReviewers": [
-        "A01",
-        "A08",
-        "A12",
-        "A16",
-        "A17",
-        "A18",
-        "A19",
-        "A20",
-        "A21",
-        "A24",
-        "A25",
-        "A26"
-      ],
-      "stars": 199,
-      "lastPushedAt": "2026-06-05T11:56:55Z",
-      "licenseSpdx": "MIT",
-      "licenseReview": "PERMISSIVE_REVIEW",
-      "flags": [
-        "SECURITY_NOT_AUDITED",
-        "ENGINEERING_VALIDITY_NOT_VERIFIED"
-      ],
-      "adoptionStatus": "DISCOVERED_AWAITING_HUMAN_AND_INDEPENDENT_REVIEW",
-      "evidenceType": "GITHUB_API_METADATA_NOT_SOFTWARE_VERIFICATION"
-    },
-    {
       "name": "Okanagan-Marine-Robotics/okmr_auv",
       "url": "https://github.com/Okanagan-Marine-Robotics/okmr_auv",
       "description": "Okanagan Marine Robotics AUV autonomy and control packages",
@@ -753,7 +715,7 @@
         "A26"
       ],
       "stars": 21,
-      "lastPushedAt": "2026-11-22T22:04:46Z",
+      "lastPushedAt": "2026-11-28T23:24:35Z",
       "licenseSpdx": null,
       "licenseReview": "LICENSE_UNKNOWN_REVIEW",
       "flags": [
@@ -793,7 +755,7 @@
         "A25",
         "A26"
       ],
-      "stars": 67,
+      "stars": 69,
       "lastPushedAt": "2023-07-14T08:21:22Z",
       "licenseSpdx": "BSD-3-Clause",
       "licenseReview": "PERMISSIVE_REVIEW",
@@ -829,7 +791,7 @@
         "A25",
         "A26"
       ],
-      "stars": 1889,
+      "stars": 1904,
       "lastPushedAt": "2026-10-12T14:40:12Z",
       "licenseSpdx": "NOASSERTION",
       "licenseReview": "LICENSE_UNKNOWN_REVIEW",
@@ -867,8 +829,8 @@
         "A25",
         "A26"
       ],
-      "stars": 2591,
-      "lastPushedAt": "2026-11-20T14:05:39Z",
+      "stars": 2592,
+      "lastPushedAt": "2026-11-29T18:48:09Z",
       "licenseSpdx": "CC-BY-4.0",
       "licenseReview": "OTHER_LICENSE_REVIEW",
       "flags": [
@@ -900,7 +862,7 @@
         "A12",
         "A13"
       ],
-      "stars": 61,
+      "stars": 62,
       "lastPushedAt": "2026-10-20T18:35:43Z",
       "licenseSpdx": "MIT",
       "licenseReview": "PERMISSIVE_REVIEW",
@@ -942,7 +904,7 @@
         "A25",
         "A26"
       ],
-      "stars": 3929,
+      "stars": 3931,
       "lastPushedAt": "2023-11-20T07:13:29Z",
       "licenseSpdx": "CC0-1.0",
       "licenseReview": "PERMISSIVE_REVIEW",
@@ -1034,7 +996,7 @@
         "A22",
         "A24"
       ],
-      "stars": 1098,
+      "stars": 1123,
       "lastPushedAt": "2026-11-15T23:14:04Z",
       "licenseSpdx": "MIT",
       "licenseReview": "PERMISSIVE_REVIEW",
@@ -1202,7 +1164,7 @@
         "A24"
       ],
       "stars": 42,
-      "lastPushedAt": "2026-11-23T08:18:06Z",
+      "lastPushedAt": "2026-11-28T02:54:51Z",
       "licenseSpdx": "MIT",
       "licenseReview": "PERMISSIVE_REVIEW",
       "flags": [
@@ -1263,7 +1225,7 @@
         "A26"
       ],
       "stars": 1509,
-      "lastPushedAt": "2026-11-19T07:54:53Z",
+      "lastPushedAt": "2026-11-26T10:17:40Z",
       "licenseSpdx": "CC-BY-SA-4.0",
       "licenseReview": "OTHER_LICENSE_REVIEW",
       "flags": [
@@ -1300,7 +1262,7 @@
         "A25",
         "A26"
       ],
-      "stars": 1071,
+      "stars": 1094,
       "lastPushedAt": "2026-05-31T20:20:18Z",
       "licenseSpdx": null,
       "licenseReview": "LICENSE_UNKNOWN_REVIEW",
@@ -1371,7 +1333,7 @@
         "A25",
         "A26"
       ],
-      "stars": 1186,
+      "stars": 1191,
       "lastPushedAt": "2026-10-29T05:13:59Z",
       "licenseSpdx": "MIT",
       "licenseReview": "PERMISSIVE_REVIEW",
@@ -1400,7 +1362,7 @@
         "A23",
         "A24"
       ],
-      "stars": 1516,
+      "stars": 1519,
       "lastPushedAt": "2026-08-16T10:59:49Z",
       "licenseSpdx": "Apache-2.0",
       "licenseReview": "PERMISSIVE_REVIEW",
@@ -1430,7 +1392,7 @@
         "A25",
         "A26"
       ],
-      "stars": 4503,
+      "stars": 4506,
       "lastPushedAt": "2026-10-29T04:41:10Z",
       "licenseSpdx": "BSD-3-Clause",
       "licenseReview": "PERMISSIVE_REVIEW",
@@ -1490,7 +1452,7 @@
         "A13"
       ],
       "stars": 391,
-      "lastPushedAt": "2026-11-22T13:53:38Z",
+      "lastPushedAt": "2026-11-29T23:34:28Z",
       "licenseSpdx": "Unlicense",
       "licenseReview": "PERMISSIVE_REVIEW",
       "flags": [
@@ -1555,9 +1517,38 @@
         "A25",
         "A26"
       ],
-      "stars": 27190,
-      "lastPushedAt": "2026-11-23T04:13:22Z",
+      "stars": 27846,
+      "lastPushedAt": "2026-11-30T08:18:30Z",
       "licenseSpdx": "MIT",
+      "licenseReview": "PERMISSIVE_REVIEW",
+      "flags": [
+        "SECURITY_NOT_AUDITED",
+        "ENGINEERING_VALIDITY_NOT_VERIFIED"
+      ],
+      "adoptionStatus": "DISCOVERED_AWAITING_HUMAN_AND_INDEPENDENT_REVIEW",
+      "evidenceType": "GITHUB_API_METADATA_NOT_SOFTWARE_VERIFICATION"
+    },
+    {
+      "name": "nilres/OpenECraft",
+      "url": "https://github.com/nilres/OpenECraft",
+      "description": "Open source electrical CAE editor in Rust: schematics, reports and panel layout in 3D, for desktop and web",
+      "score": 70,
+      "categories": [
+        "autonomy-control",
+        "propulsion-power"
+      ],
+      "agentReviewers": [
+        "A11",
+        "A13",
+        "A14",
+        "A16",
+        "A17",
+        "A19",
+        "A20"
+      ],
+      "stars": 71,
+      "lastPushedAt": "2026-11-29T17:05:50Z",
+      "licenseSpdx": "Apache-2.0",
       "licenseReview": "PERMISSIVE_REVIEW",
       "flags": [
         "SECURITY_NOT_AUDITED",
@@ -1651,7 +1642,7 @@
         "A25",
         "A26"
       ],
-      "stars": 43,
+      "stars": 44,
       "lastPushedAt": "2025-11-04T12:32:25Z",
       "licenseSpdx": "MIT",
       "licenseReview": "PERMISSIVE_REVIEW",
@@ -1713,8 +1704,8 @@
         "A25",
         "A26"
       ],
-      "stars": 123,
-      "lastPushedAt": "2026-11-22T21:54:24Z",
+      "stars": 124,
+      "lastPushedAt": "2026-11-30T02:57:20Z",
       "licenseSpdx": "Apache-2.0",
       "licenseReview": "PERMISSIVE_REVIEW",
       "flags": [
@@ -1838,7 +1829,7 @@
         "A25",
         "A26"
       ],
-      "stars": 2280,
+      "stars": 2286,
       "lastPushedAt": "2026-11-09T16:11:44Z",
       "licenseSpdx": "NOASSERTION",
       "licenseReview": "LICENSE_UNKNOWN_REVIEW",
@@ -1869,8 +1860,8 @@
         "A25",
         "A26"
       ],
-      "stars": 9298,
-      "lastPushedAt": "2026-11-23T08:31:47Z",
+      "stars": 9344,
+      "lastPushedAt": "2026-11-30T08:32:22Z",
       "licenseSpdx": "GPL-3.0",
       "licenseReview": "COPYLEFT_REVIEW",
       "flags": [
@@ -1931,7 +1922,7 @@
         "A23",
         "A24"
       ],
-      "stars": 41,
+      "stars": 43,
       "lastPushedAt": "2026-03-26T23:25:33Z",
       "licenseSpdx": "CC0-1.0",
       "licenseReview": "PERMISSIVE_REVIEW",
@@ -2016,8 +2007,8 @@
         "A20",
         "A21"
       ],
-      "stars": 205,
-      "lastPushedAt": "2026-11-19T11:53:52Z",
+      "stars": 204,
+      "lastPushedAt": "2026-11-28T02:38:04Z",
       "licenseSpdx": "NOASSERTION",
       "licenseReview": "LICENSE_UNKNOWN_REVIEW",
       "flags": [
@@ -2090,8 +2081,38 @@
         "A26"
       ],
       "stars": 1,
-      "lastPushedAt": "2026-11-19T16:07:40Z",
+      "lastPushedAt": "2026-11-28T04:38:36Z",
       "licenseSpdx": null,
+      "licenseReview": "LICENSE_UNKNOWN_REVIEW",
+      "flags": [
+        "SECURITY_NOT_AUDITED",
+        "ENGINEERING_VALIDITY_NOT_VERIFIED",
+        "LICENSE_UNKNOWN_REVIEW"
+      ],
+      "adoptionStatus": "DISCOVERED_AWAITING_HUMAN_AND_INDEPENDENT_REVIEW",
+      "evidenceType": "GITHUB_API_METADATA_NOT_SOFTWARE_VERIFICATION"
+    },
+    {
+      "name": "quietworksapi292/autodesk-robot-structural",
+      "url": "https://github.com/quietworksapi292/autodesk-robot-structural",
+      "description": "Autodesk Robot Structural: structural analysis and design software for Windows 10/11, with finite element modelling, code-based steel and concrete design, seismic analysis and BIM integration for structural engineers.",
+      "score": 60,
+      "categories": [
+        "mission-digital-twin",
+        "structures-materials"
+      ],
+      "agentReviewers": [
+        "A01",
+        "A10",
+        "A11",
+        "A12",
+        "A18",
+        "A25",
+        "A26"
+      ],
+      "stars": 129,
+      "lastPushedAt": "2026-11-28T18:29:12Z",
+      "licenseSpdx": "NOASSERTION",
       "licenseReview": "LICENSE_UNKNOWN_REVIEW",
       "flags": [
         "SECURITY_NOT_AUDITED",
@@ -2120,7 +2141,7 @@
         "A24"
       ],
       "stars": 7,
-      "lastPushedAt": "2026-11-22T09:23:15Z",
+      "lastPushedAt": "2026-11-30T09:56:25Z",
       "licenseSpdx": "CC-BY-SA-4.0",
       "licenseReview": "OTHER_LICENSE_REVIEW",
       "flags": [
@@ -2150,7 +2171,7 @@
         "A24",
         "A26"
       ],
-      "stars": 1326,
+      "stars": 1392,
       "lastPushedAt": "2026-06-12T08:59:58Z",
       "licenseSpdx": null,
       "licenseReview": "LICENSE_UNKNOWN_REVIEW",
@@ -2179,14 +2200,38 @@
         "A20",
         "A21"
       ],
-      "stars": 1771,
-      "lastPushedAt": "2026-10-24T12:14:10Z",
+      "stars": 1773,
+      "lastPushedAt": "2026-11-27T17:40:18Z",
       "licenseSpdx": null,
       "licenseReview": "LICENSE_UNKNOWN_REVIEW",
       "flags": [
         "SECURITY_NOT_AUDITED",
         "ENGINEERING_VALIDITY_NOT_VERIFIED",
         "LICENSE_UNKNOWN_REVIEW"
+      ],
+      "adoptionStatus": "DISCOVERED_AWAITING_HUMAN_AND_INDEPENDENT_REVIEW",
+      "evidenceType": "GITHUB_API_METADATA_NOT_SOFTWARE_VERIFICATION"
+    },
+    {
+      "name": "awesomedata/awesome-public-datasets",
+      "url": "https://github.com/awesomedata/awesome-public-datasets",
+      "description": "A topic-centric list of HQ open datasets.",
+      "score": 57,
+      "categories": [
+        "propulsion-power"
+      ],
+      "agentReviewers": [
+        "A11",
+        "A13",
+        "A14"
+      ],
+      "stars": 80574,
+      "lastPushedAt": "2026-11-29T17:57:30Z",
+      "licenseSpdx": "MIT",
+      "licenseReview": "PERMISSIVE_REVIEW",
+      "flags": [
+        "SECURITY_NOT_AUDITED",
+        "ENGINEERING_VALIDITY_NOT_VERIFIED"
       ],
       "adoptionStatus": "DISCOVERED_AWAITING_HUMAN_AND_INDEPENDENT_REVIEW",
       "evidenceType": "GITHUB_API_METADATA_NOT_SOFTWARE_VERIFICATION"
@@ -2232,8 +2277,8 @@
         "A11",
         "A12"
       ],
-      "stars": 7539,
-      "lastPushedAt": "2026-11-22T17:14:36Z",
+      "stars": 7541,
+      "lastPushedAt": "2026-11-25T17:09:15Z",
       "licenseSpdx": "MIT",
       "licenseReview": "PERMISSIVE_REVIEW",
       "flags": [
@@ -2256,7 +2301,7 @@
         "A11",
         "A12"
       ],
-      "stars": 1086,
+      "stars": 1093,
       "lastPushedAt": "2026-10-18T19:44:29Z",
       "licenseSpdx": "MIT",
       "licenseReview": "PERMISSIVE_REVIEW",
@@ -2300,7 +2345,8 @@
       "categories": [
         "autonomy-control",
         "marine-iot",
-        "mission-digital-twin"
+        "mission-digital-twin",
+        "navigation-colregs"
       ],
       "agentReviewers": [
         "A01",
@@ -2310,6 +2356,8 @@
         "A19",
         "A20",
         "A21",
+        "A22",
+        "A24",
         "A25",
         "A26"
       ],
@@ -2376,8 +2424,8 @@
         "A23",
         "A24"
       ],
-      "stars": 104896,
-      "lastPushedAt": "2026-11-23T06:23:09Z",
+      "stars": 105581,
+      "lastPushedAt": "2026-11-30T06:23:39Z",
       "licenseSpdx": "MIT",
       "licenseReview": "PERMISSIVE_REVIEW",
       "flags": [
@@ -2401,7 +2449,7 @@
         "A25",
         "A26"
       ],
-      "stars": 5387,
+      "stars": 5402,
       "lastPushedAt": "2026-11-18T20:03:15Z",
       "licenseSpdx": "CC0-1.0",
       "licenseReview": "PERMISSIVE_REVIEW",
@@ -2425,8 +2473,8 @@
         "A16",
         "A21"
       ],
-      "stars": 10312,
-      "lastPushedAt": "2026-11-21T15:12:45Z",
+      "stars": 10323,
+      "lastPushedAt": "2026-11-28T17:48:51Z",
       "licenseSpdx": "Apache-2.0",
       "licenseReview": "PERMISSIVE_REVIEW",
       "flags": [
@@ -2451,8 +2499,8 @@
         "A23",
         "A24"
       ],
-      "stars": 9196,
-      "lastPushedAt": "2026-11-23T09:16:03Z",
+      "stars": 9198,
+      "lastPushedAt": "2026-11-30T11:14:24Z",
       "licenseSpdx": "MIT",
       "licenseReview": "PERMISSIVE_REVIEW",
       "flags": [
@@ -2529,35 +2577,6 @@
       "evidenceType": "GITHUB_API_METADATA_NOT_SOFTWARE_VERIFICATION"
     },
     {
-      "name": "pdrakeweb/even-keel",
-      "url": "https://github.com/pdrakeweb/even-keel",
-      "description": "Boat monitoring",
-      "score": 55,
-      "categories": [
-        "marine-iot",
-        "marine-simulation"
-      ],
-      "agentReviewers": [
-        "A08",
-        "A17",
-        "A18",
-        "A19",
-        "A20",
-        "A21",
-        "A24"
-      ],
-      "stars": 1,
-      "lastPushedAt": "2026-04-30T16:48:05Z",
-      "licenseSpdx": "Apache-2.0",
-      "licenseReview": "PERMISSIVE_REVIEW",
-      "flags": [
-        "SECURITY_NOT_AUDITED",
-        "ENGINEERING_VALIDITY_NOT_VERIFIED"
-      ],
-      "adoptionStatus": "DISCOVERED_AWAITING_HUMAN_AND_INDEPENDENT_REVIEW",
-      "evidenceType": "GITHUB_API_METADATA_NOT_SOFTWARE_VERIFICATION"
-    },
-    {
       "name": "aalavandhaann/blueprint-js",
       "url": "https://github.com/aalavandhaann/blueprint-js",
       "description": "The Javascript es6 version of the original furnishup/blueprint3d. Need some royalty free low poly models for the inventory. Can someone help me with this?",
@@ -2622,7 +2641,7 @@
         "A19",
         "A20"
       ],
-      "stars": 920,
+      "stars": 921,
       "lastPushedAt": "2026-11-19T19:33:20Z",
       "licenseSpdx": "Apache-2.0",
       "licenseReview": "PERMISSIVE_REVIEW",
@@ -2647,7 +2666,7 @@
         "A21"
       ],
       "stars": 143,
-      "lastPushedAt": "2026-11-21T20:31:52Z",
+      "lastPushedAt": "2026-11-26T15:50:44Z",
       "licenseSpdx": "Apache-2.0",
       "licenseReview": "PERMISSIVE_REVIEW",
       "flags": [
@@ -2671,7 +2690,7 @@
         "A19",
         "A20"
       ],
-      "stars": 202,
+      "stars": 203,
       "lastPushedAt": "2026-10-03T22:35:36Z",
       "licenseSpdx": "MIT",
       "licenseReview": "PERMISSIVE_REVIEW",
@@ -2695,8 +2714,8 @@
         "A06",
         "A09"
       ],
-      "stars": 3825,
-      "lastPushedAt": "2026-11-23T00:37:31Z",
+      "stars": 3906,
+      "lastPushedAt": "2026-11-30T00:07:13Z",
       "licenseSpdx": "Apache-2.0",
       "licenseReview": "PERMISSIVE_REVIEW",
       "flags": [
@@ -2745,8 +2764,8 @@
         "A16",
         "A21"
       ],
-      "stars": 79,
-      "lastPushedAt": "2026-11-22T01:03:45Z",
+      "stars": 81,
+      "lastPushedAt": "2026-11-29T01:07:47Z",
       "licenseSpdx": "MIT",
       "licenseReview": "PERMISSIVE_REVIEW",
       "flags": [
@@ -2769,7 +2788,7 @@
         "A08",
         "A13"
       ],
-      "stars": 256,
+      "stars": 265,
       "lastPushedAt": "2026-10-02T16:05:56Z",
       "licenseSpdx": "MIT",
       "licenseReview": "PERMISSIVE_REVIEW",
@@ -2793,8 +2812,8 @@
         "A11",
         "A12"
       ],
-      "stars": 395,
-      "lastPushedAt": "2026-11-23T08:16:30Z",
+      "stars": 397,
+      "lastPushedAt": "2026-11-27T15:56:49Z",
       "licenseSpdx": "MIT",
       "licenseReview": "PERMISSIVE_REVIEW",
       "flags": [
@@ -2818,7 +2837,7 @@
         "A19",
         "A20"
       ],
-      "stars": 111,
+      "stars": 113,
       "lastPushedAt": "2026-10-27T10:54:57Z",
       "licenseSpdx": "Apache-2.0",
       "licenseReview": "PERMISSIVE_REVIEW",
@@ -2842,7 +2861,7 @@
         "A13",
         "A14"
       ],
-      "stars": 3408,
+      "stars": 3410,
       "lastPushedAt": "2026-07-22T09:18:26Z",
       "licenseSpdx": "Apache-2.0",
       "licenseReview": "PERMISSIVE_REVIEW",
@@ -2941,7 +2960,7 @@
         "A18",
         "A24"
       ],
-      "stars": 39,
+      "stars": 40,
       "lastPushedAt": "2026-08-03T23:38:47Z",
       "licenseSpdx": null,
       "licenseReview": "LICENSE_UNKNOWN_REVIEW",
@@ -3075,30 +3094,6 @@
       "evidenceType": "GITHUB_API_METADATA_NOT_SOFTWARE_VERIFICATION"
     },
     {
-      "name": "1mancompany/OneManCompany",
-      "url": "https://github.com/1mancompany/OneManCompany",
-      "description": "Build Your Agent Company with OMC",
-      "score": 51,
-      "categories": [
-        "usv-platforms"
-      ],
-      "agentReviewers": [
-        "A01",
-        "A03",
-        "A26"
-      ],
-      "stars": 474,
-      "lastPushedAt": "2026-08-26T16:15:53Z",
-      "licenseSpdx": "Apache-2.0",
-      "licenseReview": "PERMISSIVE_REVIEW",
-      "flags": [
-        "SECURITY_NOT_AUDITED",
-        "ENGINEERING_VALIDITY_NOT_VERIFIED"
-      ],
-      "adoptionStatus": "DISCOVERED_AWAITING_HUMAN_AND_INDEPENDENT_REVIEW",
-      "evidenceType": "GITHUB_API_METADATA_NOT_SOFTWARE_VERIFICATION"
-    },
-    {
       "name": "bilawalsidhu/gods-eye-view",
       "url": "https://github.com/bilawalsidhu/gods-eye-view",
       "description": "God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai",
@@ -3112,8 +3107,8 @@
         "A18",
         "A24"
       ],
-      "stars": 66432,
-      "lastPushedAt": "2026-11-23T03:13:48Z",
+      "stars": 67546,
+      "lastPushedAt": "2026-11-30T04:58:01Z",
       "licenseSpdx": "NOASSERTION",
       "licenseReview": "LICENSE_UNKNOWN_REVIEW",
       "flags": [
@@ -3167,7 +3162,7 @@
         "A06",
         "A09"
       ],
-      "stars": 237,
+      "stars": 239,
       "lastPushedAt": "2026-03-26T05:27:16Z",
       "licenseSpdx": "MIT",
       "licenseReview": "PERMISSIVE_REVIEW",
@@ -3191,8 +3186,8 @@
         "A11",
         "A12"
       ],
-      "stars": 3520,
-      "lastPushedAt": "2026-11-17T19:48:55Z",
+      "stars": 3557,
+      "lastPushedAt": "2026-11-29T13:25:46Z",
       "licenseSpdx": "GPL-3.0",
       "licenseReview": "COPYLEFT_REVIEW",
       "flags": [
@@ -3216,7 +3211,7 @@
         "A11",
         "A12"
       ],
-      "stars": 423,
+      "stars": 426,
       "lastPushedAt": "2026-08-21T10:05:01Z",
       "licenseSpdx": "MIT",
       "licenseReview": "PERMISSIVE_REVIEW",
@@ -3241,7 +3236,7 @@
         "A25",
         "A26"
       ],
-      "stars": 424,
+      "stars": 425,
       "lastPushedAt": "2026-07-03T17:07:37Z",
       "licenseSpdx": "MIT",
       "licenseReview": "PERMISSIVE_REVIEW",
@@ -3266,7 +3261,7 @@
         "A25",
         "A26"
       ],
-      "stars": 897,
+      "stars": 898,
       "lastPushedAt": "2026-07-09T02:14:59Z",
       "licenseSpdx": "MIT",
       "licenseReview": "PERMISSIVE_REVIEW",
@@ -3290,7 +3285,7 @@
         "A11",
         "A12"
       ],
-      "stars": 67,
+      "stars": 69,
       "lastPushedAt": "2026-11-08T20:03:07Z",
       "licenseSpdx": "MIT",
       "licenseReview": "PERMISSIVE_REVIEW",
@@ -3315,7 +3310,7 @@
         "A21"
       ],
       "stars": 14,
-      "lastPushedAt": "2026-11-17T16:45:45Z",
+      "lastPushedAt": "2026-11-23T22:17:57Z",
       "licenseSpdx": "MIT",
       "licenseReview": "PERMISSIVE_REVIEW",
       "flags": [
@@ -3338,7 +3333,7 @@
         "A16",
         "A21"
       ],
-      "stars": 779,
+      "stars": 782,
       "lastPushedAt": "2026-06-13T06:29:56Z",
       "licenseSpdx": "MIT",
       "licenseReview": "PERMISSIVE_REVIEW",
@@ -3387,8 +3382,8 @@
         "A25",
         "A26"
       ],
-      "stars": 115,
-      "lastPushedAt": "2026-11-20T23:36:03Z",
+      "stars": 116,
+      "lastPushedAt": "2026-11-28T00:00:47Z",
       "licenseSpdx": "MIT",
       "licenseReview": "PERMISSIVE_REVIEW",
       "flags": [
@@ -3435,7 +3430,7 @@
         "A16",
         "A21"
       ],
-      "stars": 164,
+      "stars": 169,
       "lastPushedAt": "2026-11-04T10:39:43Z",
       "licenseSpdx": "CC0-1.0",
       "licenseReview": "PERMISSIVE_REVIEW",
@@ -3460,7 +3455,7 @@
         "A14"
       ],
       "stars": 45,
-      "lastPushedAt": "2026-11-19T22:26:19Z",
+      "lastPushedAt": "2026-11-30T09:57:02Z",
       "licenseSpdx": "MIT",
       "licenseReview": "PERMISSIVE_REVIEW",
       "flags": [
@@ -3580,7 +3575,7 @@
         "A16",
         "A21"
       ],
-      "stars": 610,
+      "stars": 612,
       "lastPushedAt": "2025-01-18T15:15:58Z",
       "licenseSpdx": "MIT",
       "licenseReview": "PERMISSIVE_REVIEW",
@@ -3617,7 +3612,7 @@
         "A25",
         "A26"
       ],
-      "stars": 591,
+      "stars": 590,
       "lastPushedAt": "2024-09-17T09:37:19Z",
       "licenseSpdx": null,
       "licenseReview": "LICENSE_UNKNOWN_REVIEW",
@@ -3678,7 +3673,7 @@
         "A25",
         "A26"
       ],
-      "stars": 1474,
+      "stars": 1475,
       "lastPushedAt": "2024-06-16T22:12:27Z",
       "licenseSpdx": "NOASSERTION",
       "licenseReview": "LICENSE_UNKNOWN_REVIEW",
@@ -3704,7 +3699,7 @@
         "A03",
         "A26"
       ],
-      "stars": 6065,
+      "stars": 6092,
       "lastPushedAt": "2026-10-27T14:12:42Z",
       "licenseSpdx": "NOASSERTION",
       "licenseReview": "LICENSE_UNKNOWN_REVIEW",
@@ -3712,6 +3707,30 @@
         "SECURITY_NOT_AUDITED",
         "ENGINEERING_VALIDITY_NOT_VERIFIED",
         "LICENSE_UNKNOWN_REVIEW"
+      ],
+      "adoptionStatus": "DISCOVERED_AWAITING_HUMAN_AND_INDEPENDENT_REVIEW",
+      "evidenceType": "GITHUB_API_METADATA_NOT_SOFTWARE_VERIFICATION"
+    },
+    {
+      "name": "1mancompany/OneManCompany",
+      "url": "https://github.com/1mancompany/OneManCompany",
+      "description": "Build Your Agent Company with OMC",
+      "score": 47,
+      "categories": [
+        "usv-platforms"
+      ],
+      "agentReviewers": [
+        "A01",
+        "A03",
+        "A26"
+      ],
+      "stars": 480,
+      "lastPushedAt": "2026-08-26T16:15:53Z",
+      "licenseSpdx": "Apache-2.0",
+      "licenseReview": "PERMISSIVE_REVIEW",
+      "flags": [
+        "SECURITY_NOT_AUDITED",
+        "ENGINEERING_VALIDITY_NOT_VERIFIED"
       ],
       "adoptionStatus": "DISCOVERED_AWAITING_HUMAN_AND_INDEPENDENT_REVIEW",
       "evidenceType": "GITHUB_API_METADATA_NOT_SOFTWARE_VERIFICATION"
@@ -3810,8 +3829,8 @@
         "A11",
         "A12"
       ],
-      "stars": 8422,
-      "lastPushedAt": "2026-11-22T15:15:55Z",
+      "stars": 8470,
+      "lastPushedAt": "2026-11-27T16:43:15Z",
       "licenseSpdx": null,
       "licenseReview": "LICENSE_UNKNOWN_REVIEW",
       "flags": [
@@ -3836,7 +3855,7 @@
         "A09"
       ],
       "stars": 2,
-      "lastPushedAt": "2026-11-22T09:02:48Z",
+      "lastPushedAt": "2026-11-28T18:53:18Z",
       "licenseSpdx": "GPL-3.0",
       "licenseReview": "COPYLEFT_REVIEW",
       "flags": [
@@ -3908,8 +3927,8 @@
         "A16",
         "A21"
       ],
-      "stars": 1227,
-      "lastPushedAt": "2026-11-22T17:11:55Z",
+      "stars": 1231,
+      "lastPushedAt": "2026-11-28T14:17:38Z",
       "licenseSpdx": null,
       "licenseReview": "LICENSE_UNKNOWN_REVIEW",
       "flags": [
@@ -3935,8 +3954,8 @@
         "A23",
         "A24"
       ],
-      "stars": 4811,
-      "lastPushedAt": "2026-11-23T09:42:53Z",
+      "stars": 4857,
+      "lastPushedAt": "2026-11-30T08:34:32Z",
       "licenseSpdx": "CERN-OHL-W-2.0",
       "licenseReview": "OTHER_LICENSE_REVIEW",
       "flags": [
@@ -3962,7 +3981,7 @@
         "A23",
         "A24"
       ],
-      "stars": 1738,
+      "stars": 1747,
       "lastPushedAt": "2026-11-17T09:08:28Z",
       "licenseSpdx": "NOASSERTION",
       "licenseReview": "LICENSE_UNKNOWN_REVIEW",
@@ -3988,7 +4007,7 @@
         "A21"
       ],
       "stars": 3683,
-      "lastPushedAt": "2026-10-23T07:57:21Z",
+      "lastPushedAt": "2026-11-28T21:24:51Z",
       "licenseSpdx": null,
       "licenseReview": "LICENSE_UNKNOWN_REVIEW",
       "flags": [
@@ -4015,55 +4034,7 @@
         "A24"
       ],
       "stars": 8,
-      "lastPushedAt": "2026-11-23T10:36:04Z",
-      "licenseSpdx": "MIT",
-      "licenseReview": "PERMISSIVE_REVIEW",
-      "flags": [
-        "SECURITY_NOT_AUDITED",
-        "ENGINEERING_VALIDITY_NOT_VERIFIED"
-      ],
-      "adoptionStatus": "DISCOVERED_AWAITING_HUMAN_AND_INDEPENDENT_REVIEW",
-      "evidenceType": "GITHUB_API_METADATA_NOT_SOFTWARE_VERIFICATION"
-    },
-    {
-      "name": "danielkope/scheiber-can-analysis-nmea2000",
-      "url": "https://github.com/danielkope/scheiber-can-analysis-nmea2000",
-      "description": "Reverse engineering, decoding and NMEA 2000 mapping of a Scheiber Multibloc V8 CAN network",
-      "score": 46,
-      "categories": [
-        "marine-iot"
-      ],
-      "agentReviewers": [
-        "A19",
-        "A20",
-        "A21"
-      ],
-      "stars": 1,
-      "lastPushedAt": "2026-08-28T09:50:36Z",
-      "licenseSpdx": "MIT",
-      "licenseReview": "PERMISSIVE_REVIEW",
-      "flags": [
-        "SECURITY_NOT_AUDITED",
-        "ENGINEERING_VALIDITY_NOT_VERIFIED"
-      ],
-      "adoptionStatus": "DISCOVERED_AWAITING_HUMAN_AND_INDEPENDENT_REVIEW",
-      "evidenceType": "GITHUB_API_METADATA_NOT_SOFTWARE_VERIFICATION"
-    },
-    {
-      "name": "keithjlee/Asap.jl",
-      "url": "https://github.com/keithjlee/Asap.jl",
-      "description": "Another structural analysis package",
-      "score": 46,
-      "categories": [
-        "structures-materials"
-      ],
-      "agentReviewers": [
-        "A10",
-        "A11",
-        "A12"
-      ],
-      "stars": 13,
-      "lastPushedAt": "2026-11-09T21:56:15Z",
+      "lastPushedAt": "2026-11-30T09:48:20Z",
       "licenseSpdx": "MIT",
       "licenseReview": "PERMISSIVE_REVIEW",
       "flags": [
@@ -4161,8 +4132,8 @@
         "A08",
         "A13"
       ],
-      "stars": 18,
-      "lastPushedAt": "2026-11-23T10:23:49Z",
+      "stars": 20,
+      "lastPushedAt": "2026-11-29T18:07:11Z",
       "licenseSpdx": "MIT",
       "licenseReview": "PERMISSIVE_REVIEW",
       "flags": [
@@ -4221,7 +4192,7 @@
         "A25",
         "A26"
       ],
-      "stars": 519,
+      "stars": 520,
       "lastPushedAt": "2021-08-26T19:34:00Z",
       "licenseSpdx": null,
       "licenseReview": "LICENSE_UNKNOWN_REVIEW",
@@ -4278,7 +4249,7 @@
         "A13",
         "A14"
       ],
-      "stars": 644,
+      "stars": 652,
       "lastPushedAt": "2026-11-21T12:23:29Z",
       "licenseSpdx": "NOASSERTION",
       "licenseReview": "LICENSE_UNKNOWN_REVIEW",
@@ -4334,8 +4305,8 @@
         "A25",
         "A26"
       ],
-      "stars": 930,
-      "lastPushedAt": "2026-11-22T23:47:31Z",
+      "stars": 934,
+      "lastPushedAt": "2026-11-30T09:48:55Z",
       "licenseSpdx": "NOASSERTION",
       "licenseReview": "LICENSE_UNKNOWN_REVIEW",
       "flags": [
@@ -4465,13 +4436,39 @@
         "A14"
       ],
       "stars": 5,
-      "lastPushedAt": "2026-11-20T14:59:40Z",
+      "lastPushedAt": "2026-11-26T21:39:04Z",
       "licenseSpdx": "GPL-3.0",
       "licenseReview": "COPYLEFT_REVIEW",
       "flags": [
         "SECURITY_NOT_AUDITED",
         "ENGINEERING_VALIDITY_NOT_VERIFIED",
         "COPYLEFT_REVIEW"
+      ],
+      "adoptionStatus": "DISCOVERED_AWAITING_HUMAN_AND_INDEPENDENT_REVIEW",
+      "evidenceType": "GITHUB_API_METADATA_NOT_SOFTWARE_VERIFICATION"
+    },
+    {
+      "name": "FreedomIntelligence/OpenClaw-Medical-Skills",
+      "url": "https://github.com/FreedomIntelligence/OpenClaw-Medical-Skills",
+      "description": "The largest open-source medical AI skills library for OpenClaw🦞.",
+      "score": 43,
+      "categories": [
+        "autonomy-control"
+      ],
+      "agentReviewers": [
+        "A16",
+        "A17",
+        "A19",
+        "A20"
+      ],
+      "stars": 3131,
+      "lastPushedAt": "2026-07-21T01:01:51Z",
+      "licenseSpdx": null,
+      "licenseReview": "LICENSE_UNKNOWN_REVIEW",
+      "flags": [
+        "SECURITY_NOT_AUDITED",
+        "ENGINEERING_VALIDITY_NOT_VERIFIED",
+        "LICENSE_UNKNOWN_REVIEW"
       ],
       "adoptionStatus": "DISCOVERED_AWAITING_HUMAN_AND_INDEPENDENT_REVIEW",
       "evidenceType": "GITHUB_API_METADATA_NOT_SOFTWARE_VERIFICATION"
@@ -4489,8 +4486,8 @@
         "A06",
         "A09"
       ],
-      "stars": 2,
-      "lastPushedAt": "2026-11-22T11:30:51Z",
+      "stars": 3,
+      "lastPushedAt": "2026-11-26T15:30:10Z",
       "licenseSpdx": "GPL-3.0",
       "licenseReview": "COPYLEFT_REVIEW",
       "flags": [
@@ -4516,7 +4513,7 @@
         "A23",
         "A24"
       ],
-      "stars": 1110,
+      "stars": 1116,
       "lastPushedAt": "2026-07-21T18:06:50Z",
       "licenseSpdx": "NOASSERTION",
       "licenseReview": "LICENSE_UNKNOWN_REVIEW",
@@ -4554,30 +4551,6 @@
         "ENGINEERING_VALIDITY_NOT_VERIFIED",
         "LICENSE_UNKNOWN_REVIEW",
         "DESCRIPTION_MISSING"
-      ],
-      "adoptionStatus": "DISCOVERED_AWAITING_HUMAN_AND_INDEPENDENT_REVIEW",
-      "evidenceType": "GITHUB_API_METADATA_NOT_SOFTWARE_VERIFICATION"
-    },
-    {
-      "name": "spgi-ci/spgci-python",
-      "url": "https://github.com/spgi-ci/spgci-python",
-      "description": "Python SDK for SPGCI APIs",
-      "score": 43,
-      "categories": [
-        "propulsion-power"
-      ],
-      "agentReviewers": [
-        "A11",
-        "A13",
-        "A14"
-      ],
-      "stars": 10,
-      "lastPushedAt": "2026-10-28T15:20:50Z",
-      "licenseSpdx": "Apache-2.0",
-      "licenseReview": "PERMISSIVE_REVIEW",
-      "flags": [
-        "SECURITY_NOT_AUDITED",
-        "ENGINEERING_VALIDITY_NOT_VERIFIED"
       ],
       "adoptionStatus": "DISCOVERED_AWAITING_HUMAN_AND_INDEPENDENT_REVIEW",
       "evidenceType": "GITHUB_API_METADATA_NOT_SOFTWARE_VERIFICATION"
@@ -4627,7 +4600,7 @@
         "A13",
         "A14"
       ],
-      "stars": 1013,
+      "stars": 1012,
       "lastPushedAt": "2026-02-05T15:21:56Z",
       "licenseSpdx": null,
       "licenseReview": "LICENSE_UNKNOWN_REVIEW",
@@ -4635,6 +4608,30 @@
         "SECURITY_NOT_AUDITED",
         "ENGINEERING_VALIDITY_NOT_VERIFIED",
         "LICENSE_UNKNOWN_REVIEW"
+      ],
+      "adoptionStatus": "DISCOVERED_AWAITING_HUMAN_AND_INDEPENDENT_REVIEW",
+      "evidenceType": "GITHUB_API_METADATA_NOT_SOFTWARE_VERIFICATION"
+    },
+    {
+      "name": "danielkope/scheiber-can-analysis-nmea2000",
+      "url": "https://github.com/danielkope/scheiber-can-analysis-nmea2000",
+      "description": "Reverse engineering, decoding and NMEA 2000 mapping of a Scheiber Multibloc V8 CAN network",
+      "score": 42,
+      "categories": [
+        "marine-iot"
+      ],
+      "agentReviewers": [
+        "A19",
+        "A20",
+        "A21"
+      ],
+      "stars": 1,
+      "lastPushedAt": "2026-08-28T09:50:36Z",
+      "licenseSpdx": "MIT",
+      "licenseReview": "PERMISSIVE_REVIEW",
+      "flags": [
+        "SECURITY_NOT_AUDITED",
+        "ENGINEERING_VALIDITY_NOT_VERIFIED"
       ],
       "adoptionStatus": "DISCOVERED_AWAITING_HUMAN_AND_INDEPENDENT_REVIEW",
       "evidenceType": "GITHUB_API_METADATA_NOT_SOFTWARE_VERIFICATION"
@@ -4712,36 +4709,6 @@
       "evidenceType": "GITHUB_API_METADATA_NOT_SOFTWARE_VERIFICATION"
     },
     {
-      "name": "PaoPaoRobot/ICRA2019-paper-list",
-      "url": "https://github.com/PaoPaoRobot/ICRA2019-paper-list",
-      "description": "ICRA2019 paper list from PaopaoRobot",
-      "score": 41,
-      "categories": [
-        "navigation-colregs",
-        "usv-platforms"
-      ],
-      "agentReviewers": [
-        "A01",
-        "A03",
-        "A17",
-        "A22",
-        "A24",
-        "A26"
-      ],
-      "stars": 298,
-      "lastPushedAt": "2020-12-02T11:02:39Z",
-      "licenseSpdx": null,
-      "licenseReview": "LICENSE_UNKNOWN_REVIEW",
-      "flags": [
-        "SECURITY_NOT_AUDITED",
-        "ENGINEERING_VALIDITY_NOT_VERIFIED",
-        "LICENSE_UNKNOWN_REVIEW",
-        "STALE_OVER_TWO_YEARS"
-      ],
-      "adoptionStatus": "DISCOVERED_AWAITING_HUMAN_AND_INDEPENDENT_REVIEW",
-      "evidenceType": "GITHUB_API_METADATA_NOT_SOFTWARE_VERIFICATION"
-    },
-    {
       "name": "ZHIBO-HE/MPAPF-ship-collision-avoidance-method",
       "url": "https://github.com/ZHIBO-HE/MPAPF-ship-collision-avoidance-method",
       "description": "A novel model predictive artificial potential field based ship motion planning method considering COLREGs for complex encounter scenarios",
@@ -4778,7 +4745,7 @@
         "A03",
         "A26"
       ],
-      "stars": 62,
+      "stars": 63,
       "lastPushedAt": "2026-05-11T17:10:42Z",
       "licenseSpdx": "NOASSERTION",
       "licenseReview": "LICENSE_UNKNOWN_REVIEW",
@@ -4803,7 +4770,7 @@
         "A13",
         "A14"
       ],
-      "stars": 125,
+      "stars": 128,
       "lastPushedAt": "2026-09-22T04:48:44Z",
       "licenseSpdx": null,
       "licenseReview": "LICENSE_UNKNOWN_REVIEW",
@@ -4828,7 +4795,7 @@
         "A06",
         "A09"
       ],
-      "stars": 251,
+      "stars": 252,
       "lastPushedAt": "2026-02-19T04:05:48Z",
       "licenseSpdx": "GPL-3.0",
       "licenseReview": "COPYLEFT_REVIEW",
@@ -4853,7 +4820,7 @@
         "A13",
         "A14"
       ],
-      "stars": 113,
+      "stars": 114,
       "lastPushedAt": "2026-11-16T21:42:58Z",
       "licenseSpdx": null,
       "licenseReview": "LICENSE_UNKNOWN_REVIEW",
@@ -4878,39 +4845,14 @@
         "A08",
         "A13"
       ],
-      "stars": 137,
-      "lastPushedAt": "2026-11-23T08:50:51Z",
+      "stars": 138,
+      "lastPushedAt": "2026-11-30T10:09:26Z",
       "licenseSpdx": "GPL-3.0",
       "licenseReview": "COPYLEFT_REVIEW",
       "flags": [
         "SECURITY_NOT_AUDITED",
         "ENGINEERING_VALIDITY_NOT_VERIFIED",
         "COPYLEFT_REVIEW"
-      ],
-      "adoptionStatus": "DISCOVERED_AWAITING_HUMAN_AND_INDEPENDENT_REVIEW",
-      "evidenceType": "GITHUB_API_METADATA_NOT_SOFTWARE_VERIFICATION"
-    },
-    {
-      "name": "rm-hull/programming-enchiladas",
-      "url": "https://github.com/rm-hull/programming-enchiladas",
-      "description": "A ClojureScript-based HTML5 Canvas and SVG Graphics Playground, much like http://bl.ocks.org/ but specifically for showcasing small ClojuresScript code demos: The underlying agenda is to show how small simple functional programs can generate complex behaviour.",
-      "score": 40,
-      "categories": [
-        "hull-design"
-      ],
-      "agentReviewers": [
-        "A05",
-        "A06",
-        "A09"
-      ],
-      "stars": 138,
-      "lastPushedAt": "2026-08-31T20:46:55Z",
-      "licenseSpdx": null,
-      "licenseReview": "LICENSE_UNKNOWN_REVIEW",
-      "flags": [
-        "SECURITY_NOT_AUDITED",
-        "ENGINEERING_VALIDITY_NOT_VERIFIED",
-        "LICENSE_UNKNOWN_REVIEW"
       ],
       "adoptionStatus": "DISCOVERED_AWAITING_HUMAN_AND_INDEPENDENT_REVIEW",
       "evidenceType": "GITHUB_API_METADATA_NOT_SOFTWARE_VERIFICATION"
@@ -4969,31 +4911,6 @@
       "evidenceType": "GITHUB_API_METADATA_NOT_SOFTWARE_VERIFICATION"
     },
     {
-      "name": "remaro-network/KD-YOLOX-ViT",
-      "url": "https://github.com/remaro-network/KD-YOLOX-ViT",
-      "description": "This repository holds the code for the Python implementation of YOLOX-ViT. Furthermore, it has the implementation of the Knowledge Distillation (KD) method, evaluation metrics of the object detector and the side-scan sonar image dataset for underwater wall detection.",
-      "score": 39,
-      "categories": [
-        "perception-sonar"
-      ],
-      "agentReviewers": [
-        "A12",
-        "A16",
-        "A21"
-      ],
-      "stars": 99,
-      "lastPushedAt": "2024-07-25T17:21:58Z",
-      "licenseSpdx": "Apache-2.0",
-      "licenseReview": "PERMISSIVE_REVIEW",
-      "flags": [
-        "SECURITY_NOT_AUDITED",
-        "ENGINEERING_VALIDITY_NOT_VERIFIED",
-        "STALE_OVER_TWO_YEARS"
-      ],
-      "adoptionStatus": "DISCOVERED_AWAITING_HUMAN_AND_INDEPENDENT_REVIEW",
-      "evidenceType": "GITHUB_API_METADATA_NOT_SOFTWARE_VERIFICATION"
-    },
-    {
       "name": "Sarbatore/rdr_natives",
       "url": "https://github.com/Sarbatore/rdr_natives",
       "description": "A RedM library containing function signatures and data structure implementations",
@@ -5031,7 +4948,7 @@
         "A22",
         "A24"
       ],
-      "stars": 543,
+      "stars": 547,
       "lastPushedAt": "2026-11-13T11:18:50Z",
       "licenseSpdx": "NOASSERTION",
       "licenseReview": "LICENSE_UNKNOWN_REVIEW",
@@ -5112,7 +5029,7 @@
         "A16",
         "A21"
       ],
-      "stars": 1804,
+      "stars": 1805,
       "lastPushedAt": "2025-05-31T02:13:33Z",
       "licenseSpdx": null,
       "licenseReview": "LICENSE_UNKNOWN_REVIEW",
@@ -5230,7 +5147,7 @@
         "A03",
         "A26"
       ],
-      "stars": 1951,
+      "stars": 1952,
       "lastPushedAt": "2024-12-13T04:29:23Z",
       "licenseSpdx": null,
       "licenseReview": "LICENSE_UNKNOWN_REVIEW",
@@ -5256,7 +5173,7 @@
         "A21"
       ],
       "stars": 5,
-      "lastPushedAt": "2026-11-22T23:28:21Z",
+      "lastPushedAt": "2026-11-26T18:30:35Z",
       "licenseSpdx": null,
       "licenseReview": "LICENSE_UNKNOWN_REVIEW",
       "flags": [
@@ -5358,7 +5275,7 @@
         "A25",
         "A26"
       ],
-      "stars": 28,
+      "stars": 29,
       "lastPushedAt": "2026-09-08T09:16:57Z",
       "licenseSpdx": null,
       "licenseReview": "LICENSE_UNKNOWN_REVIEW",
@@ -5396,6 +5313,31 @@
       "evidenceType": "GITHUB_API_METADATA_NOT_SOFTWARE_VERIFICATION"
     },
     {
+      "name": "ices-eg/wg_WGFAST",
+      "url": "https://github.com/ices-eg/wg_WGFAST",
+      "description": "Working Group on Fisheries Acoustics, Science and Technology",
+      "score": 36,
+      "categories": [
+        "perception-sonar"
+      ],
+      "agentReviewers": [
+        "A12",
+        "A16",
+        "A21"
+      ],
+      "stars": 14,
+      "lastPushedAt": "2026-10-09T03:09:53Z",
+      "licenseSpdx": null,
+      "licenseReview": "LICENSE_UNKNOWN_REVIEW",
+      "flags": [
+        "SECURITY_NOT_AUDITED",
+        "ENGINEERING_VALIDITY_NOT_VERIFIED",
+        "LICENSE_UNKNOWN_REVIEW"
+      ],
+      "adoptionStatus": "DISCOVERED_AWAITING_HUMAN_AND_INDEPENDENT_REVIEW",
+      "evidenceType": "GITHUB_API_METADATA_NOT_SOFTWARE_VERIFICATION"
+    },
+    {
       "name": "JadeOfMaar/SterlingSystems",
       "url": "https://github.com/JadeOfMaar/SterlingSystems",
       "description": "A very large KSP mod. Similar scope to Far Future Tech or KSP Interstellar",
@@ -5409,7 +5351,7 @@
         "A14"
       ],
       "stars": 24,
-      "lastPushedAt": "2026-11-20T18:48:37Z",
+      "lastPushedAt": "2026-11-28T17:29:49Z",
       "licenseSpdx": "NOASSERTION",
       "licenseReview": "LICENSE_UNKNOWN_REVIEW",
       "flags": [
@@ -5435,6 +5377,31 @@
       ],
       "stars": 11,
       "lastPushedAt": "2026-06-09T11:06:25Z",
+      "licenseSpdx": null,
+      "licenseReview": "LICENSE_UNKNOWN_REVIEW",
+      "flags": [
+        "SECURITY_NOT_AUDITED",
+        "ENGINEERING_VALIDITY_NOT_VERIFIED",
+        "LICENSE_UNKNOWN_REVIEW"
+      ],
+      "adoptionStatus": "DISCOVERED_AWAITING_HUMAN_AND_INDEPENDENT_REVIEW",
+      "evidenceType": "GITHUB_API_METADATA_NOT_SOFTWARE_VERIFICATION"
+    },
+    {
+      "name": "rm-hull/programming-enchiladas",
+      "url": "https://github.com/rm-hull/programming-enchiladas",
+      "description": "A ClojureScript-based HTML5 Canvas and SVG Graphics Playground, much like http://bl.ocks.org/ but specifically for showcasing small ClojuresScript code demos: The underlying agenda is to show how small simple functional programs can generate complex behaviour.",
+      "score": 36,
+      "categories": [
+        "hull-design"
+      ],
+      "agentReviewers": [
+        "A05",
+        "A06",
+        "A09"
+      ],
+      "stars": 138,
+      "lastPushedAt": "2026-08-31T20:46:55Z",
       "licenseSpdx": null,
       "licenseReview": "LICENSE_UNKNOWN_REVIEW",
       "flags": [
@@ -5484,8 +5451,8 @@
         "A19",
         "A20"
       ],
-      "stars": 38,
-      "lastPushedAt": "2026-10-28T15:52:10Z",
+      "stars": 39,
+      "lastPushedAt": "2026-11-26T19:07:44Z",
       "licenseSpdx": "NOASSERTION",
       "licenseReview": "LICENSE_UNKNOWN_REVIEW",
       "flags": [
@@ -5741,7 +5708,7 @@
         "A22",
         "A24"
       ],
-      "stars": 356,
+      "stars": 355,
       "lastPushedAt": "2025-05-22T07:36:46Z",
       "licenseSpdx": null,
       "licenseReview": "LICENSE_UNKNOWN_REVIEW",
@@ -5850,7 +5817,7 @@
         "A03",
         "A26"
       ],
-      "stars": 2398,
+      "stars": 2397,
       "lastPushedAt": "2024-03-15T17:19:11Z",
       "licenseSpdx": null,
       "licenseReview": "LICENSE_UNKNOWN_REVIEW",
@@ -5953,35 +5920,8 @@
         "A11",
         "A12"
       ],
-      "stars": 51,
+      "stars": 52,
       "lastPushedAt": "2026-04-09T05:24:30Z",
-      "licenseSpdx": null,
-      "licenseReview": "LICENSE_UNKNOWN_REVIEW",
-      "flags": [
-        "SECURITY_NOT_AUDITED",
-        "ENGINEERING_VALIDITY_NOT_VERIFIED",
-        "LICENSE_UNKNOWN_REVIEW",
-        "DESCRIPTION_MISSING"
-      ],
-      "adoptionStatus": "DISCOVERED_AWAITING_HUMAN_AND_INDEPENDENT_REVIEW",
-      "evidenceType": "GITHUB_API_METADATA_NOT_SOFTWARE_VERIFICATION"
-    },
-    {
-      "name": "Muhayyuddin/llm-vlm-fusion-port-inspection",
-      "url": "https://github.com/Muhayyuddin/llm-vlm-fusion-port-inspection",
-      "description": "",
-      "score": 31,
-      "categories": [
-        "mission-digital-twin"
-      ],
-      "agentReviewers": [
-        "A01",
-        "A18",
-        "A25",
-        "A26"
-      ],
-      "stars": 25,
-      "lastPushedAt": "2026-08-25T16:19:25Z",
       "licenseSpdx": null,
       "licenseReview": "LICENSE_UNKNOWN_REVIEW",
       "flags": [
@@ -6031,8 +5971,8 @@
         "A11",
         "A12"
       ],
-      "stars": 5,
-      "lastPushedAt": "2026-11-23T04:53:37Z",
+      "stars": 6,
+      "lastPushedAt": "2026-11-30T04:31:00Z",
       "licenseSpdx": null,
       "licenseReview": "LICENSE_UNKNOWN_REVIEW",
       "flags": [
@@ -6160,7 +6100,7 @@
         "A24"
       ],
       "stars": 3,
-      "lastPushedAt": "2026-11-19T22:38:53Z",
+      "lastPushedAt": "2026-11-23T19:21:15Z",
       "licenseSpdx": null,
       "licenseReview": "LICENSE_UNKNOWN_REVIEW",
       "flags": [
@@ -6172,21 +6112,20 @@
       "evidenceType": "GITHUB_API_METADATA_NOT_SOFTWARE_VERIFICATION"
     },
     {
-      "name": "PaoPaoRobot/IROS2022-paper-list",
-      "url": "https://github.com/PaoPaoRobot/IROS2022-paper-list",
-      "description": "https://ras.papercept.net/conferences/conferences/IROS22/program/",
+      "name": "PaoPaoRobot/ICRA2019-paper-list",
+      "url": "https://github.com/PaoPaoRobot/ICRA2019-paper-list",
+      "description": "ICRA2019 paper list from PaopaoRobot",
       "score": 29,
       "categories": [
-        "autonomy-control"
+        "usv-platforms"
       ],
       "agentReviewers": [
-        "A16",
-        "A17",
-        "A19",
-        "A20"
+        "A01",
+        "A03",
+        "A26"
       ],
-      "stars": 95,
-      "lastPushedAt": "2023-01-05T04:15:44Z",
+      "stars": 298,
+      "lastPushedAt": "2020-12-02T11:02:39Z",
       "licenseSpdx": null,
       "licenseReview": "LICENSE_UNKNOWN_REVIEW",
       "flags": [
@@ -6292,7 +6231,7 @@
         "A09"
       ],
       "stars": 2,
-      "lastPushedAt": "2026-11-10T07:52:27Z",
+      "lastPushedAt": "2026-11-25T17:10:02Z",
       "licenseSpdx": null,
       "licenseReview": "LICENSE_UNKNOWN_REVIEW",
       "flags": [
@@ -6319,6 +6258,59 @@
       ],
       "stars": 0,
       "lastPushedAt": "2026-10-17T21:14:18Z",
+      "licenseSpdx": null,
+      "licenseReview": "LICENSE_UNKNOWN_REVIEW",
+      "flags": [
+        "SECURITY_NOT_AUDITED",
+        "ENGINEERING_VALIDITY_NOT_VERIFIED",
+        "LICENSE_UNKNOWN_REVIEW",
+        "DESCRIPTION_MISSING"
+      ],
+      "adoptionStatus": "DISCOVERED_AWAITING_HUMAN_AND_INDEPENDENT_REVIEW",
+      "evidenceType": "GITHUB_API_METADATA_NOT_SOFTWARE_VERIFICATION"
+    },
+    {
+      "name": "msunderland78/TRAVBOAT-OVERALL",
+      "url": "https://github.com/msunderland78/TRAVBOAT-OVERALL",
+      "description": "",
+      "score": 27,
+      "categories": [
+        "marine-iot"
+      ],
+      "agentReviewers": [
+        "A19",
+        "A20",
+        "A21"
+      ],
+      "stars": 0,
+      "lastPushedAt": "2026-11-30T05:25:19Z",
+      "licenseSpdx": null,
+      "licenseReview": "LICENSE_UNKNOWN_REVIEW",
+      "flags": [
+        "SECURITY_NOT_AUDITED",
+        "ENGINEERING_VALIDITY_NOT_VERIFIED",
+        "LICENSE_UNKNOWN_REVIEW",
+        "DESCRIPTION_MISSING"
+      ],
+      "adoptionStatus": "DISCOVERED_AWAITING_HUMAN_AND_INDEPENDENT_REVIEW",
+      "evidenceType": "GITHUB_API_METADATA_NOT_SOFTWARE_VERIFICATION"
+    },
+    {
+      "name": "Muhayyuddin/llm-vlm-fusion-port-inspection",
+      "url": "https://github.com/Muhayyuddin/llm-vlm-fusion-port-inspection",
+      "description": "",
+      "score": 27,
+      "categories": [
+        "mission-digital-twin"
+      ],
+      "agentReviewers": [
+        "A01",
+        "A18",
+        "A25",
+        "A26"
+      ],
+      "stars": 25,
+      "lastPushedAt": "2026-08-25T16:19:25Z",
       "licenseSpdx": null,
       "licenseReview": "LICENSE_UNKNOWN_REVIEW",
       "flags": [
@@ -6398,7 +6390,7 @@
         "A18",
         "A24"
       ],
-      "stars": 18,
+      "stars": 19,
       "lastPushedAt": "2025-07-09T11:41:25Z",
       "licenseSpdx": null,
       "licenseReview": "LICENSE_UNKNOWN_REVIEW",
@@ -6424,7 +6416,7 @@
         "A16",
         "A21"
       ],
-      "stars": 124,
+      "stars": 123,
       "lastPushedAt": "2023-12-13T23:56:24Z",
       "licenseSpdx": null,
       "licenseReview": "LICENSE_UNKNOWN_REVIEW",
