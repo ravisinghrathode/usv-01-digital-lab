@@ -15,7 +15,7 @@ Operator, operational status, dimensions and performance: UNKNOWN.
 
 ## Source metadata
 
-- https://news.google.com/rss/articles/CBMihgFBVV95cUxNa3RqcGt3MjA3RWFNcVExazRnY0tWZTB4U3hqNzVybzlVMHhyLW9zX1FiS0lNMW1xdUlFYUhSSXBCZ3JzZHV0TG5jMExiTDRZLThPWXNkU3BlbnA4LUJxazVJM2NobUdSRjQ1ZjljY21WVENWb3ZOQ2h4UmZFa19wYllxTTZUdw?oc=5 (google-anti-submarine, 2026-08-09T07:00:00.000Z, entry sha256:028b40a7f2ed0730a8cbacc0ce032474b180725a52c90bd160066ba7b84f8908)
+- https://news.google.com/rss/articles/CBMihgFBVV95cUxNa3RqcGt3MjA3RWFNcVExazRnY0tWZTB4U3hqNzVybzlVMHhyLW9zX1FiS0lNMW1xdUlFYUhSSXBCZ3JzZHV0TG5jMExiTDRZLThPWXNkU3BlbnA4LUJxazVJM2NobUdSRjQ1ZjljY21WVENWb3ZOQ2h4UmZFa19wYllxTTZUdw?oc=5 (google-prototype-trials, 2026-08-09T07:00:00.000Z, entry sha256:028b40a7f2ed0730a8cbacc0ce032474b180725a52c90bd160066ba7b84f8908)
 
 ## Review
 - [ ] Source verified

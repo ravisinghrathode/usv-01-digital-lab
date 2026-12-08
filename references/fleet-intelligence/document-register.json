@@ -5,6 +5,39 @@
   "reviewStatus": "UNVERIFIED_PUBLIC_DOCUMENTS",
   "records": [
     {
+      "id": "A26-PAPER-W1489686018",
+      "openAlexId": "https://openalex.org/W1489686018",
+      "title": "Review of Course Keeping Control System for Unmanned Surface Vehicle",
+      "publishedAt": "2015-05-27",
+      "type": "article",
+      "doi": "https://doi.org/10.11113/jt.v74.4635",
+      "authors": [
+        "M. N. Azzeri",
+        "Faizul Amri Adnan",
+        "Mohd Zarhamdy Md Zain"
+      ],
+      "sourceUrl": "https://doi.org/10.11113/jt.v74.4635",
+      "openAccessStatus": "INDEXED_OPEN_ACCESS",
+      "openLicenseMetadata": "UNKNOWN",
+      "fullTextPdfLink": "https://journals.utm.my/index.php/jurnalteknologi/article/download/4635/3223",
+      "archiveEligible": false,
+      "documentStatus": "PUBLIC_METADATA_UNVERIFIED",
+      "researchTerms": [
+        "unmanned surface vehicle prototype naval architecture",
+        "wave propelled unmanned surface vehicle long endurance"
+      ],
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
+      "evidenceHash": "sha256:1d890fe0343c872a52cb8fa9a695e4424552f85ab61d1fe32578f6907645b26f",
+      "reviewStatus": "REVIEW_REQUIRED",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
+      "sourceVersions": [
+        {
+          "hash": "sha256:1d890fe0343c872a52cb8fa9a695e4424552f85ab61d1fe32578f6907645b26f",
+          "observedAt": "2026-12-08T15:36:17.763Z"
+        }
+      ]
+    },
+    {
       "id": "A26-PAPER-W1500296249",
       "openAlexId": "https://openalex.org/W1500296249",
       "title": "Design for manufacturing analysis on the Small Unmanned Ground Vehicle",
@@ -31,36 +64,6 @@
         {
           "hash": "sha256:b06533c625bca283ba64066e5a340c6d813effc750fdd6262a3c8d29459d199b",
           "observedAt": "2026-11-15T02:06:31.130Z"
-        }
-      ]
-    },
-    {
-      "id": "A26-PAPER-W1524944333",
-      "openAlexId": "https://openalex.org/W1524944333",
-      "title": "SIMULATION AND CONTROL OF A QUADROTOR UNMANNED AERIAL VEHICLE",
-      "publishedAt": "2011-01-01",
-      "type": "dissertation",
-      "doi": null,
-      "authors": [
-        "Michael D. Schmidt"
-      ],
-      "sourceUrl": "https://uknowledge.uky.edu/gradschool_theses/93",
-      "openAccessStatus": "INDEXED_OPEN_ACCESS",
-      "openLicenseMetadata": "UNKNOWN",
-      "fullTextPdfLink": "https://uknowledge.uky.edu/cgi/viewcontent.cgi?article=1097&context=gradschool_theses",
-      "archiveEligible": false,
-      "documentStatus": "PUBLIC_METADATA_UNVERIFIED",
-      "researchTerms": [
-        "unmanned surface vehicle mechanical design drawing"
-      ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
-      "evidenceHash": "sha256:60eade1c9b1f79db70dc0c98613d4db62e2e563374b80171945aa579d702b4fe",
-      "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
-      "sourceVersions": [
-        {
-          "hash": "sha256:60eade1c9b1f79db70dc0c98613d4db62e2e563374b80171945aa579d702b4fe",
-          "observedAt": "2026-12-04T13:55:18.737Z"
         }
       ]
     },
@@ -131,7 +134,7 @@
         },
         {
           "hash": "sha256:869423db0125b3fc17880f16bcd60cc2b74d8692f3a681aa49c25a657ccc220c",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -203,7 +206,7 @@
         },
         {
           "hash": "sha256:2672447777fe503d317c61e95558a9454abc13b9db8e09fc7a801d7a0799e481",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -336,14 +339,14 @@
       "researchTerms": [
         "unmanned surface craft composite hull structural analysis"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:c7d757406069c1a53f91c6be8a8a3f23ac6146a25b48f3b894702a86ea99c547",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:c7d757406069c1a53f91c6be8a8a3f23ac6146a25b48f3b894702a86ea99c547",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -407,7 +410,7 @@
         },
         {
           "hash": "sha256:d1dc31bc3f93473a1438b968e41eff0d15ae12326633595ac45c53e275897696",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -481,7 +484,7 @@
         },
         {
           "hash": "sha256:fcecd1078c44271ed61a0126f7025c9c713e6d709a5bd440cbeb4b7731e11f5c",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -961,14 +964,14 @@
       "researchTerms": [
         "unmanned surface vehicle propulsion energy endurance"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:1693758ad0fa7c42fd947ee751ea5821fac8186ad18eff074e168055832e3b34",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:1693758ad0fa7c42fd947ee751ea5821fac8186ad18eff074e168055832e3b34",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -1108,7 +1111,7 @@
         },
         {
           "hash": "sha256:8e62012a4f15fe224422566ee7872f325aa9a9b9a8be345a7abae1908a2f0357",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -1206,14 +1209,14 @@
       "researchTerms": [
         "unmanned surface vehicle hydrodynamic resistance seakeeping"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:613cfe98eafd9072c0b1f909656de2f7960e04f3e460e3a4349fea92d9cee324",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:613cfe98eafd9072c0b1f909656de2f7960e04f3e460e3a4349fea92d9cee324",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -1316,7 +1319,7 @@
         },
         {
           "hash": "sha256:80621ebe1306677df00a0128433a2814fd40315507a3bb162da5129315f46d86",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -1353,14 +1356,14 @@
         "autonomous surface vessel prototype field experiment",
         "robotic boat autonomous surface vessel design research"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:71c6828b95054f8b9dc3fd69b53a6dd3dbe26298ce869a5057fd60d9b8901611",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:71c6828b95054f8b9dc3fd69b53a6dd3dbe26298ce869a5057fd60d9b8901611",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -1493,6 +1496,40 @@
       ]
     },
     {
+      "id": "A26-PAPER-W2182269834",
+      "openAlexId": "https://openalex.org/W2182269834",
+      "title": "Swumanoid:An Autonomous ManoeuvreSailing Robot For Oceanographic Research",
+      "publishedAt": "2014-01-01",
+      "type": "article",
+      "doi": null,
+      "authors": [
+        "C. Venkatesh",
+        "Shahid Hussain",
+        "Chinnam Datta Sai Nikhil",
+        "Ra '",
+        "T. Pradeep"
+      ],
+      "sourceUrl": "https://www.rroij.com/open-access/swumanoidan-autonomous-manoeuvresailing-robot-for-oceanographic-research.pdf",
+      "openAccessStatus": "INDEXED_OPEN_ACCESS",
+      "openLicenseMetadata": "UNKNOWN",
+      "fullTextPdfLink": "https://www.rroij.com/open-access/swumanoidan-autonomous-manoeuvresailing-robot-for-oceanographic-research.pdf",
+      "archiveEligible": false,
+      "documentStatus": "PUBLIC_METADATA_UNVERIFIED",
+      "researchTerms": [
+        "robotic boat autonomous surface vessel design research"
+      ],
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
+      "evidenceHash": "sha256:1711af05ea660726901eb40676d1acea73ea49b8235bcf2173f30cfadd1a1750",
+      "reviewStatus": "REVIEW_REQUIRED",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
+      "sourceVersions": [
+        {
+          "hash": "sha256:1711af05ea660726901eb40676d1acea73ea49b8235bcf2173f30cfadd1a1750",
+          "observedAt": "2026-12-08T15:36:17.763Z"
+        }
+      ]
+    },
+    {
       "id": "A26-PAPER-W2182654257",
       "openAlexId": "https://openalex.org/W2182654257",
       "title": "Dynamic Analysis of a SWATH Vessel",
@@ -1620,7 +1657,7 @@
         },
         {
           "hash": "sha256:b8b42fbd196ec01dc6065bf791ba4003a4e9e7672923e1c71bdabcf72bdb4912",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -1681,14 +1718,14 @@
       "researchTerms": [
         "autonomous surface craft collision avoidance COLREGs"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:34c8762f0533b28cf4da6c87776b1317df29d5a8f1faf74e4a910cbbd452753c",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:34c8762f0533b28cf4da6c87776b1317df29d5a8f1faf74e4a910cbbd452753c",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -1754,7 +1791,7 @@
         },
         {
           "hash": "sha256:166925028d7054d311487c30194641d8e0cd4e77e6cab30abfa43560efc2d2a1",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -1850,14 +1887,14 @@
       "researchTerms": [
         "unmanned surface vehicle mechanical design drawing"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:b61fa62d7811b3673f8dce68a8defb908017235d1a495055678481207c0cef9b",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:b61fa62d7811b3673f8dce68a8defb908017235d1a495055678481207c0cef9b",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -2123,8 +2160,20 @@
         {
           "hash": "sha256:3aa126102b0dafc0d19bb250e318623e01021bfbae6de11e98b2872aeeaabf81",
           "observedAt": "2026-11-15T02:06:31.130Z"
+        },
+        {
+          "hash": "sha256:97531a5c29b0ee08b45ab41945219b1c9372358361bd394505c2f32e912fb532",
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
-      ]
+      ],
+      "pendingMetadataChange": {
+        "title": "Unmanned Aerial Vehicles for High-Throughput Phenotyping and Agronomic Research",
+        "doi": "https://doi.org/10.1371/journal.pone.0159781",
+        "fullTextPdfLink": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0159781&type=printable",
+        "openLicenseMetadata": "public-domain",
+        "evidenceHash": "sha256:97531a5c29b0ee08b45ab41945219b1c9372358361bd394505c2f32e912fb532",
+        "reviewStatus": "CONFLICT_REVIEW_REQUIRED"
+      }
     },
     {
       "id": "A26-PAPER-W2484617215",
@@ -2189,7 +2238,7 @@
         },
         {
           "hash": "sha256:04e52296d54cd514d3b1d8fb74df59f98c356e547948c60dc99e0d39ee0b0acb",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -2294,7 +2343,7 @@
         },
         {
           "hash": "sha256:cf0d43574a32584562103911e6857357a0040aab597aa219176de289bf873081",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -2326,14 +2375,14 @@
       "researchTerms": [
         "naval unmanned surface vessel technology demonstrator"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:010717995417731e20fcf4f9ee8dde34add279d8e4f381e404f2a051ed09f341",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:010717995417731e20fcf4f9ee8dde34add279d8e4f381e404f2a051ed09f341",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -2420,14 +2469,14 @@
       "researchTerms": [
         "autonomous survey vessel oceanographic robotics"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:09da214fe97bd6e2fc9a61c9edd0d5b04dd002d6dc4f79a1dc7221b91a5e87bd",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:09da214fe97bd6e2fc9a61c9edd0d5b04dd002d6dc4f79a1dc7221b91a5e87bd",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -2529,7 +2578,7 @@
         },
         {
           "hash": "sha256:f99d48fc090e8b735a8435e572b1ca8a2db25f6cb188f0d3914d0549f016fed7",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -2549,25 +2598,25 @@
       "type": "dissertation",
       "doi": null,
       "authors": [
-        "Frijters, T. (author)"
+        "T. Frijters"
       ],
-      "sourceUrl": "https://openalex.org/W2616738988",
+      "sourceUrl": "https://resolver.tudelft.nl/31676953-cdf8-43d2-b3dc-fe4657448a1b",
       "openAccessStatus": "INDEXED_OPEN_ACCESS",
       "openLicenseMetadata": "UNKNOWN",
-      "fullTextPdfLink": null,
+      "fullTextPdfLink": "https://repository.tudelft.nl/file/File_e4f181d5-5e5a-42b4-b4a7-bb178c53f33b",
       "archiveEligible": false,
       "documentStatus": "PUBLIC_METADATA_UNVERIFIED",
       "researchTerms": [
         "unmanned surface craft composite hull structural analysis"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
-      "evidenceHash": "sha256:45f215a2bb229307438e4e240fd33695fb6bdf91bfbe939159531ef6bbc99a83",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
+      "evidenceHash": "sha256:2376d62a90202971b0f6a8814b612123520d4a4c08126ca9fa3acb14f50abcb2",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
-          "hash": "sha256:45f215a2bb229307438e4e240fd33695fb6bdf91bfbe939159531ef6bbc99a83",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "hash": "sha256:2376d62a90202971b0f6a8814b612123520d4a4c08126ca9fa3acb14f50abcb2",
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -2604,7 +2653,7 @@
         },
         {
           "hash": "sha256:66f12172ef2673b20272a9c3f852b4b4b61aaee3c6cc692e737ed99317750e3a",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -2646,7 +2695,7 @@
         },
         {
           "hash": "sha256:5bc45a6a03f8f260bd69c044e5ac2babaa180537def3549a6f9ec1cfa7c27d83",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -2688,7 +2737,7 @@
         },
         {
           "hash": "sha256:99e8d78648c197a408da52bdfc9f0d48875c9f920a2a6970ef411d72d259a2cc",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -2732,7 +2781,7 @@
         },
         {
           "hash": "sha256:fa1064e55805129ea3881384a339f83d3232b84f34d7814536b5c699569d974b",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -2877,14 +2926,14 @@
       "researchTerms": [
         "autonomous survey vessel oceanographic robotics"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:e1057c4db56ddfacd912d22108423c84880cc4a2bc20b2a725bb7da7677d832c",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:e1057c4db56ddfacd912d22108423c84880cc4a2bc20b2a725bb7da7677d832c",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -2907,14 +2956,14 @@
       "researchTerms": [
         "autonomous surface vessel prototype field experiment"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:31d316b6dda9d2869a749cc35b6763111d0e3414f7960b1b5193a2f85b5395ed",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:31d316b6dda9d2869a749cc35b6763111d0e3414f7960b1b5193a2f85b5395ed",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -3069,14 +3118,14 @@
         "naval unmanned surface vessel technology demonstrator",
         "unmanned surface vehicle prototype naval architecture"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:e1f1f40646a069893107d50a35ad90ca7c5c93cb838e2f14863cddc24095d499",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:e1f1f40646a069893107d50a35ad90ca7c5c93cb838e2f14863cddc24095d499",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -3110,8 +3159,20 @@
         {
           "hash": "sha256:7d28c1716664b599c6b3a8f57ee30a441189dad01f6eac80c8a762b1557c47b2",
           "observedAt": "2026-11-15T02:06:31.130Z"
+        },
+        {
+          "hash": "sha256:b11f075a692a99d3b235ce0fb43b9055bee2c37ea2e910b1fdfe378bf12b6fe7",
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
-      ]
+      ],
+      "pendingMetadataChange": {
+        "title": "Design, Development and Testing of the Modular Unmanned Surface Vehicle Platform for Marine Waste Detection",
+        "doi": "https://doi.org/10.9717/jmis.2017.4.4.195",
+        "fullTextPdfLink": "https://www.jmis.org/download/download_pdf?pid=jmis-4-4-195",
+        "openLicenseMetadata": "UNKNOWN",
+        "evidenceHash": "sha256:b11f075a692a99d3b235ce0fb43b9055bee2c37ea2e910b1fdfe378bf12b6fe7",
+        "reviewStatus": "CONFLICT_REVIEW_REQUIRED"
+      }
     },
     {
       "id": "A26-PAPER-W2780231758",
@@ -3137,14 +3198,14 @@
       "researchTerms": [
         "unmanned surface vehicle propulsion energy endurance"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:c8a09a9081116c5a52db29eb4ea8f9ab6999735a0cacff6a20a51acc1c877e80",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:c8a09a9081116c5a52db29eb4ea8f9ab6999735a0cacff6a20a51acc1c877e80",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -3272,8 +3333,20 @@
         {
           "hash": "sha256:76073442cd0fa9f9128da28867df97a195fb7d12cd9025bc614819d852b29628",
           "observedAt": "2026-11-15T02:06:31.130Z"
+        },
+        {
+          "hash": "sha256:2cd6b6a7386f3cbb07b9c974a189396b9dc47b32a5796ff31d21191b4fbf801d",
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
-      ]
+      ],
+      "pendingMetadataChange": {
+        "title": "Challenges of unmanned vessels : Technical risks and legal problems",
+        "doi": null,
+        "fullTextPdfLink": "https://www.theseus.fi/handle/10024/140907",
+        "openLicenseMetadata": "UNKNOWN",
+        "evidenceHash": "sha256:2cd6b6a7386f3cbb07b9c974a189396b9dc47b32a5796ff31d21191b4fbf801d",
+        "reviewStatus": "CONFLICT_REVIEW_REQUIRED"
+      }
     },
     {
       "id": "A26-PAPER-W2790771472",
@@ -3309,7 +3382,7 @@
         },
         {
           "hash": "sha256:ea387d6cf5a3806ea95f22bcbad641b51c69a4c23df4a521262988af1d3ee5fa",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -3394,7 +3467,7 @@
       "openAlexId": "https://openalex.org/W2803769039",
       "title": "Unmanned surface vessel (USV) systems for bridge inspection : final report.",
       "publishedAt": "2016-08-01",
-      "type": "article",
+      "type": "report",
       "doi": null,
       "authors": [
         "Karl Dietrich von Ellenrieder",
@@ -3409,14 +3482,14 @@
       "researchTerms": [
         "USV digital twin marine systems engineering"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:21611e14996ec9485ed2b7be2ef0ba53f86fcd8052566485be248bbcb2fc56db",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:21611e14996ec9485ed2b7be2ef0ba53f86fcd8052566485be248bbcb2fc56db",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -3555,7 +3628,7 @@
         },
         {
           "hash": "sha256:e5c57311bb0d7ecbbe414e351c40ad0f40bffc5b9d66ee326ddc83b80709c613",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -3595,6 +3668,40 @@
         {
           "hash": "sha256:b1622ab97fd7276bd560f2b1eea7fe92e2b7aa786f2c51e4c24c2c4a5936240b",
           "observedAt": "2026-11-15T02:06:31.130Z"
+        }
+      ]
+    },
+    {
+      "id": "A26-PAPER-W2894493166",
+      "openAlexId": "https://openalex.org/W2894493166",
+      "title": "Collision Avoidance of Podded Propulsion Unmanned Surface Vehicle With COLREGs Compliance and Its Modeling and Identification",
+      "publishedAt": "2018-01-01",
+      "type": "article",
+      "doi": "https://doi.org/10.1109/access.2018.2871725",
+      "authors": [
+        "Xiaojie Sun",
+        "Guofeng Wang",
+        "Yunsheng Fan",
+        "Dongdong Mu",
+        "Bingbing Qiu"
+      ],
+      "sourceUrl": "https://doi.org/10.1109/access.2018.2871725",
+      "openAccessStatus": "INDEXED_OPEN_ACCESS",
+      "openLicenseMetadata": "other-oa",
+      "fullTextPdfLink": "https://xplorestaging.ieee.org/ielx7/6287639/8274985/08471258.pdf?arnumber=8471258",
+      "archiveEligible": false,
+      "documentStatus": "PUBLIC_METADATA_UNVERIFIED",
+      "researchTerms": [
+        "autonomous surface craft collision avoidance COLREGs"
+      ],
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
+      "evidenceHash": "sha256:bed0bbeef697ba157d1a4e79d0c53a54d0d6923d0854b224304e7394948cbcab",
+      "reviewStatus": "REVIEW_REQUIRED",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
+      "sourceVersions": [
+        {
+          "hash": "sha256:bed0bbeef697ba157d1a4e79d0c53a54d0d6923d0854b224304e7394948cbcab",
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -3647,14 +3754,14 @@
       "researchTerms": [
         "autonomous surface craft collision avoidance COLREGs"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:31501b6c386103bd1f62a5fb9693cae168e51a144eef995c299a0111d4b9e959",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:31501b6c386103bd1f62a5fb9693cae168e51a144eef995c299a0111d4b9e959",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -3685,8 +3792,20 @@
         {
           "hash": "sha256:5b103abe889963684aca22e99649725b04d873d6a28e6251b5469621206789b1",
           "observedAt": "2026-11-15T02:06:31.130Z"
+        },
+        {
+          "hash": "sha256:7cd4db5a7cb504082a9084a4b6cd502b92e2ca74e1321d8b4ec494f97fa7c869",
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
-      ]
+      ],
+      "pendingMetadataChange": {
+        "title": "Concept development of an unmanned, non-lethal, anti-piracy craft: The Beagle",
+        "doi": null,
+        "fullTextPdfLink": "https://repository.tudelft.nl/file/File_3d5fe2f4-d229-45be-846f-10416e63398e",
+        "openLicenseMetadata": "UNKNOWN",
+        "evidenceHash": "sha256:7cd4db5a7cb504082a9084a4b6cd502b92e2ca74e1321d8b4ec494f97fa7c869",
+        "reviewStatus": "CONFLICT_REVIEW_REQUIRED"
+      }
     },
     {
       "id": "A26-PAPER-W2905962242",
@@ -3775,14 +3894,14 @@
       "researchTerms": [
         "unmanned surface vehicle prototype naval architecture"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:46ea756dbb0e58d27f4bbdd30c720c4b570d836b4bf914dd6f254cfc146adf94",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:46ea756dbb0e58d27f4bbdd30c720c4b570d836b4bf914dd6f254cfc146adf94",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -3999,7 +4118,7 @@
         },
         {
           "hash": "sha256:7727b7d503f7fc559b8017ccf383e6c4b9a86b696877f6e57b4235dcd62541d2",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -4258,14 +4377,14 @@
       "researchTerms": [
         "robotic boat autonomous surface vessel design research"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:cc6c00d8c58d637d3ba158c73521406f1e1ebdd07e0d2fc6b1d928dd0b2d13fa",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:cc6c00d8c58d637d3ba158c73521406f1e1ebdd07e0d2fc6b1d928dd0b2d13fa",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -4381,14 +4500,14 @@
       "researchTerms": [
         "unmanned surface vessel thermal management power system"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:2d097ad56e7fb40f02a5120f2b11e0a6e5e119400c5384d4c526178cb5791324",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:2d097ad56e7fb40f02a5120f2b11e0a6e5e119400c5384d4c526178cb5791324",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -4540,14 +4659,14 @@
       "researchTerms": [
         "autonomous surface craft collision avoidance COLREGs"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:a36537a8ec6355b93637ac8790dc9b37351cb9a327eab656a612bbc212dd3cd6",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:a36537a8ec6355b93637ac8790dc9b37351cb9a327eab656a612bbc212dd3cd6",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -4572,14 +4691,14 @@
       "researchTerms": [
         "unmanned surface vehicle propulsion energy endurance"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:c67f680bd73693f2005c4b4322c396f01f1fae027fa432a047655c6cefcaca60",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:c67f680bd73693f2005c4b4322c396f01f1fae027fa432a047655c6cefcaca60",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -4606,14 +4725,14 @@
       "researchTerms": [
         "wave propelled unmanned surface vehicle long endurance"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:b0b44ee258e347f70b22d8eb941e015263b9d53b734cce9857b679358c26dfe9",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:b0b44ee258e347f70b22d8eb941e015263b9d53b734cce9857b679358c26dfe9",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -4716,7 +4835,7 @@
         },
         {
           "hash": "sha256:78c1fd8738a2ef0e970f7989a6add7901279fca690085754a8726fcd79b514f3",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -5176,7 +5295,7 @@
         },
         {
           "hash": "sha256:74dec7c603c21c0054fc79c011b0ac5d891a8c329c8bdcafb163d14d50d3ddca",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -5265,6 +5384,37 @@
       ]
     },
     {
+      "id": "A26-PAPER-W3021270250",
+      "openAlexId": "https://openalex.org/W3021270250",
+      "title": "Review on the Hybrid-Electric Propulsion System and Renewables and Energy Storage for Unmanned Aerial Vehicles",
+      "publishedAt": "2020-05-08",
+      "type": "review",
+      "doi": "https://doi.org/10.20964/2020.06.13",
+      "authors": [
+        "Vinh Nguyen Duy",
+        "Hyung-Man Kim"
+      ],
+      "sourceUrl": "https://doi.org/10.20964/2020.06.13",
+      "openAccessStatus": "INDEXED_OPEN_ACCESS",
+      "openLicenseMetadata": "cc-by-nc-nd",
+      "fullTextPdfLink": "https://www.electrochemsci.org/papers/vol15/150605296.pdf",
+      "archiveEligible": false,
+      "documentStatus": "PUBLIC_METADATA_UNVERIFIED",
+      "researchTerms": [
+        "unmanned surface vehicle propulsion energy endurance"
+      ],
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
+      "evidenceHash": "sha256:902e43a5a6d53a7bf41f360decb57c30d7a3a1f006d369e7e5fc631e39d7ef58",
+      "reviewStatus": "REVIEW_REQUIRED",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
+      "sourceVersions": [
+        {
+          "hash": "sha256:902e43a5a6d53a7bf41f360decb57c30d7a3a1f006d369e7e5fc631e39d7ef58",
+          "observedAt": "2026-12-08T15:36:17.763Z"
+        }
+      ]
+    },
+    {
       "id": "A26-PAPER-W3024998080",
       "openAlexId": "https://openalex.org/W3024998080",
       "title": "Path Following of a Water-Jetted USV Based on Maneuverability Tests",
@@ -5317,14 +5467,14 @@
       "researchTerms": [
         "unmanned surface vehicle prototype naval architecture"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:93910e75460c50edd628d213274db062d07c8a51a5ce581a69f10444528622b3",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:93910e75460c50edd628d213274db062d07c8a51a5ce581a69f10444528622b3",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -5738,7 +5888,7 @@
         },
         {
           "hash": "sha256:c52b0225a1b3c9a9d63365b7f0efb7808f36de3b0517fa603b8e41155cfe23cf",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -5783,39 +5933,6 @@
         {
           "hash": "sha256:328f710b933c2be3929c927887f6334bbce9b1a6615ee2b9406018dad7df7350",
           "observedAt": "2026-11-15T02:06:31.130Z"
-        }
-      ]
-    },
-    {
-      "id": "A26-PAPER-W3113960886",
-      "openAlexId": "https://openalex.org/W3113960886",
-      "title": "Unmanned Aerial Vehicle Powered by Hybrid Propulsion System",
-      "publishedAt": "2020-01-01",
-      "type": "dissertation",
-      "doi": null,
-      "authors": [
-        "Elsa Åkesson",
-        "Maximilian Kempe",
-        "Oskar Nordlander",
-        "Rosa Sandén"
-      ],
-      "sourceUrl": "https://openalex.org/W3113960886",
-      "openAccessStatus": "INDEXED_OPEN_ACCESS",
-      "openLicenseMetadata": "other-oa",
-      "fullTextPdfLink": null,
-      "archiveEligible": false,
-      "documentStatus": "PUBLIC_METADATA_UNVERIFIED",
-      "researchTerms": [
-        "unmanned surface vehicle propulsion energy endurance"
-      ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
-      "evidenceHash": "sha256:9a9c8565b15796b0455d72bbf7a3aba54e9b81bbe792d71fdd3577a72bcfaa51",
-      "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
-      "sourceVersions": [
-        {
-          "hash": "sha256:9a9c8565b15796b0455d72bbf7a3aba54e9b81bbe792d71fdd3577a72bcfaa51",
-          "observedAt": "2026-12-04T13:55:18.737Z"
         }
       ]
     },
@@ -5989,7 +6106,7 @@
         },
         {
           "hash": "sha256:7c2122e934b4736aabb560154d089c6a66f7d16d05b99ead0f4f3c4a8e685613",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -6301,7 +6418,7 @@
         },
         {
           "hash": "sha256:73b7b913a98ad4c8b14c8d60c2b359e6bb6c66de4221d80412fb8b6b9d030a05",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -6748,14 +6865,14 @@
       "researchTerms": [
         "autonomous surface craft collision avoidance COLREGs"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:23b3e77265ec2bec4ccfb5bb3ba1bd1acde8ec7ed0a28cd0e1614c5a5c275a56",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:23b3e77265ec2bec4ccfb5bb3ba1bd1acde8ec7ed0a28cd0e1614c5a5c275a56",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -6985,8 +7102,20 @@
         {
           "hash": "sha256:df85455fb8d1754b6e5847a481bed2226835fecaf00a89ead8a5cf7ce1e4a3ff",
           "observedAt": "2026-11-15T02:06:31.130Z"
+        },
+        {
+          "hash": "sha256:a57cc444f9eb94312843f0c63e1643421a6ed9ec8f5bf9e3a4dbeacdedc6b048",
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
-      ]
+      ],
+      "pendingMetadataChange": {
+        "title": "Coordinated Control of Marine Craft",
+        "doi": null,
+        "fullTextPdfLink": null,
+        "openLicenseMetadata": "other-oa",
+        "evidenceHash": "sha256:a57cc444f9eb94312843f0c63e1643421a6ed9ec8f5bf9e3a4dbeacdedc6b048",
+        "reviewStatus": "CONFLICT_REVIEW_REQUIRED"
+      }
     },
     {
       "id": "A26-PAPER-W4205417604",
@@ -7022,7 +7151,7 @@
         },
         {
           "hash": "sha256:6c330139539556f7aa3b2cb5b779974216ac8f36409ad8ff93cfd6414f72f1e3",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -7172,7 +7301,7 @@
         },
         {
           "hash": "sha256:14f2fe86c68069a2de52eef561dd7b18273b2ea366d8f639fec1a21efbebc0ef",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -7413,14 +7542,14 @@
       "researchTerms": [
         "uncrewed surface vessel system design and verification"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:2d253d23954a48ad86d21bd96eef86db499a1276f7165e4cddcf210781db774d",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:2d253d23954a48ad86d21bd96eef86db499a1276f7165e4cddcf210781db774d",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -7568,7 +7697,7 @@
         },
         {
           "hash": "sha256:75ceff33854bcdfd9e18b0400c5ce54577fb161f755810b07ded20b8af3e9560",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -7603,14 +7732,14 @@
       "researchTerms": [
         "wave propelled unmanned surface vehicle long endurance"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:2eba31f322b46ada5f4ae3aaee180518b4e9d7937454b9b58f88266d1d22b98e",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:2eba31f322b46ada5f4ae3aaee180518b4e9d7937454b9b58f88266d1d22b98e",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -7779,6 +7908,41 @@
       ]
     },
     {
+      "id": "A26-PAPER-W4285102513",
+      "openAlexId": "https://openalex.org/W4285102513",
+      "title": "Regulations Aware Motion Planning for Autonomous Surface Vessels in Urban Canals",
+      "publishedAt": "2022-05-23",
+      "type": "conference-paper",
+      "doi": "https://doi.org/10.1109/icra46639.2022.9811608",
+      "authors": [
+        "Jitske de Vries",
+        "Elia Trevisan",
+        "Jules van der Toorn",
+        "Tuhin Das",
+        "Bruno Brito",
+        "Javier Alonso–Mora"
+      ],
+      "sourceUrl": "https://doi.org/10.1109/icra46639.2022.9811608",
+      "openAccessStatus": "INDEXED_OPEN_ACCESS",
+      "openLicenseMetadata": "cc-by",
+      "fullTextPdfLink": "https://arxiv.org/pdf/2202.12069",
+      "archiveEligible": true,
+      "documentStatus": "PUBLIC_METADATA_UNVERIFIED",
+      "researchTerms": [
+        "autonomous surface vessel prototype field experiment"
+      ],
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
+      "evidenceHash": "sha256:6a859aa0ff198ea57b0e8754bcd147d6f89e6858205aed9894c8bdbcffdb0a2c",
+      "reviewStatus": "REVIEW_REQUIRED",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
+      "sourceVersions": [
+        {
+          "hash": "sha256:6a859aa0ff198ea57b0e8754bcd147d6f89e6858205aed9894c8bdbcffdb0a2c",
+          "observedAt": "2026-12-08T15:36:17.763Z"
+        }
+      ]
+    },
+    {
       "id": "A26-PAPER-W4285676351",
       "openAlexId": "https://openalex.org/W4285676351",
       "title": "COLREGS-Compliant collision avoidance for physically coupled multi-vessel systems with distributed MPC",
@@ -7884,7 +8048,7 @@
         },
         {
           "hash": "sha256:4d8c8a05d0acd2068654609301a1cba6330957c122e62e914e2e1000e9286bb9",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -7961,7 +8125,7 @@
         },
         {
           "hash": "sha256:3496ced92b16a2e2cafe1f9c62da0ebfca3077d4ceeb351816b1448dfb92dedc",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -8113,8 +8277,8 @@
           "observedAt": "2026-11-15T02:06:31.130Z"
         },
         {
-          "hash": "sha256:450f6f7b548ecef0311d0e76aa0a3762cb70a194fac8852f062c35822e85aa12",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "hash": "sha256:b4e8713721ac0fb8dc58fcc669c43d7eba788326dad9340c199e28d47e34e314",
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -8122,7 +8286,7 @@
         "doi": "https://doi.org/10.21278/brod73308",
         "fullTextPdfLink": null,
         "openLicenseMetadata": "cc-by",
-        "evidenceHash": "sha256:450f6f7b548ecef0311d0e76aa0a3762cb70a194fac8852f062c35822e85aa12",
+        "evidenceHash": "sha256:b4e8713721ac0fb8dc58fcc669c43d7eba788326dad9340c199e28d47e34e314",
         "reviewStatus": "CONFLICT_REVIEW_REQUIRED"
       }
     },
@@ -8166,7 +8330,7 @@
         },
         {
           "hash": "sha256:54c3aabaabcd4c359d59741a56864cf0d85c297c49e32c8f9881b713ab2313f7",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -8352,7 +8516,7 @@
         },
         {
           "hash": "sha256:0a9e6beec14dc6923503206b31f96566c8802ee101768a12ae15290a3ddd8d71",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -8386,14 +8550,14 @@
       "researchTerms": [
         "uncrewed surface vessel system design and verification"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:4935d82fca339306cf79d9d104f0aef773b98002315f6b6c7883a83da83249de",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:4935d82fca339306cf79d9d104f0aef773b98002315f6b6c7883a83da83249de",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -8516,14 +8680,14 @@
       "researchTerms": [
         "autonomous surface craft collision avoidance COLREGs"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:db4ff864452016df11d5511049262c15d948ee7b55d3ef21df0d854ccae70965",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:db4ff864452016df11d5511049262c15d948ee7b55d3ef21df0d854ccae70965",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -8880,14 +9044,14 @@
       "researchTerms": [
         "autonomous surface vessel sea trials engineering"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:d14198068ae548cc222fbd5c7368471905e67a750a08dbc3ef885a217fd2ebb6",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:d14198068ae548cc222fbd5c7368471905e67a750a08dbc3ef885a217fd2ebb6",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -8998,7 +9162,7 @@
         },
         {
           "hash": "sha256:4760e45246e9afa7993977928fa8fbb836ff6ca1fa6051b17ecc0101999fe351",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -9097,14 +9261,14 @@
       "researchTerms": [
         "autonomous surface vessel prototype field experiment"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:e802dd5cb29fbba562f322e6fdafeac4874a17507ad4303c279c381dbaf24a78",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:e802dd5cb29fbba562f322e6fdafeac4874a17507ad4303c279c381dbaf24a78",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -9213,7 +9377,7 @@
         },
         {
           "hash": "sha256:beb6da435ede14995cf99992817e3bcf731f5c7f5dbcbfd6ea1048e9507d96f9",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -9257,7 +9421,7 @@
         },
         {
           "hash": "sha256:ce782241f362fdac0be535cb71c5314395abf576157ed0b32da901de8185d4ad",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -9408,7 +9572,7 @@
         },
         {
           "hash": "sha256:c45b914c11b4ed672e1a4d135c4c99f107e49b01c769088d2a3697e1b3887a1b",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -9666,14 +9830,14 @@
       "researchTerms": [
         "unmanned surface vehicle mechanical design drawing"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:c1f184047427d93e09486b9c2242d747e9c21318ea2565b70ab2050946c71d98",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:c1f184047427d93e09486b9c2242d747e9c21318ea2565b70ab2050946c71d98",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -10156,7 +10320,7 @@
         },
         {
           "hash": "sha256:371c38c97841f58317e457374742f7deb263994a908f0465c383ea983301c264",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -10261,14 +10425,14 @@
       "researchTerms": [
         "unmanned surface vehicle hydrodynamic resistance seakeeping"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:81e88a7d388eaeae80a4a3676e7ab5f5a56430561e36323eb7a0d069e4c7e63e",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:81e88a7d388eaeae80a4a3676e7ab5f5a56430561e36323eb7a0d069e4c7e63e",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -10405,7 +10569,7 @@
         },
         {
           "hash": "sha256:a99ccd5fac582b2c93bb6cdfa2e25386264b9dedf4f0c8362b8c9a4af6ed2d79",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -10637,14 +10801,14 @@
         "unmanned surface vehicle mechanical design drawing",
         "wave propelled unmanned surface vehicle long endurance"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:5e808bcfbec42dd088b88c5c8471fa4a1368a00d4cae88ccc703b52f17c49a28",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:5e808bcfbec42dd088b88c5c8471fa4a1368a00d4cae88ccc703b52f17c49a28",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -10776,14 +10940,14 @@
       "researchTerms": [
         "unmanned surface vehicle mechanical design drawing"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:2b8972f4395efa906ad60b9ecad8cf98c909aeab2d2139abe170ead282340098",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:2b8972f4395efa906ad60b9ecad8cf98c909aeab2d2139abe170ead282340098",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -10820,7 +10984,7 @@
         },
         {
           "hash": "sha256:99a846fa9489f033efe5f328377d92024a13c33b2cf2b20e73ef0238e243da0e",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -10891,14 +11055,14 @@
       "researchTerms": [
         "uncrewed surface vessel system design and verification"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:394f044947c84571088f789e0ffcd43377923f5cb1e9a8b6948e872f9760a9b2",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:394f044947c84571088f789e0ffcd43377923f5cb1e9a8b6948e872f9760a9b2",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -10923,14 +11087,14 @@
       "researchTerms": [
         "autonomous surface craft collision avoidance COLREGs"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:9201136332186241345731aaad4c7a9ff0a7c517c4698e891692ef4a113a2977",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:9201136332186241345731aaad4c7a9ff0a7c517c4698e891692ef4a113a2977",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -11058,14 +11222,14 @@
       "researchTerms": [
         "unmanned surface vessel control guidance navigation"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:7a83e513adb49b299410263f95f32c536639512c45a944177a64cb4ced83e55c",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:7a83e513adb49b299410263f95f32c536639512c45a944177a64cb4ced83e55c",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -11175,7 +11339,7 @@
         },
         {
           "hash": "sha256:7f5d2a69edba342939dd6f9f21cd26aa41951ffd5822c8bf97b47af9ddbdafd3",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -11208,14 +11372,14 @@
       "researchTerms": [
         "USV digital twin marine systems engineering"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:130ad9ac5820eb169b187bf07bf1ce1dd54e4ca30c87108cabb6805024f7a00c",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:130ad9ac5820eb169b187bf07bf1ce1dd54e4ca30c87108cabb6805024f7a00c",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -11273,14 +11437,14 @@
       "researchTerms": [
         "autonomous surface craft collision avoidance COLREGs"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:368809a177b343faf9ab3760848348bb3294b3f93aebb9959a38e066fc8d7c1b",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:368809a177b343faf9ab3760848348bb3294b3f93aebb9959a38e066fc8d7c1b",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -11347,7 +11511,7 @@
         },
         {
           "hash": "sha256:460be4f20783811882d837bcf781cf6fc2d8270ded9ea1dce35440cc752e76ae",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -11486,41 +11650,6 @@
         {
           "hash": "sha256:170779f7006e17d257644e67188972a72d7a5c9184c2d1736c973bbffb51e6cd",
           "observedAt": "2026-11-15T02:06:31.130Z"
-        }
-      ]
-    },
-    {
-      "id": "A26-PAPER-W4403679879",
-      "openAlexId": "https://openalex.org/W4403679879",
-      "title": "Evolution of Algorithms and Applications for Unmanned Surface Vehicles in the Context of Small Craft: A Systematic Review",
-      "publishedAt": "2024-10-23",
-      "type": "review",
-      "doi": "https://doi.org/10.3390/app14219693",
-      "authors": [
-        "Luis Castaño-Londoño",
-        "Stefany Marrugo Llorente",
-        "Edwin Giovanny Paipa Sanabria",
-        "María Belén Orozco-Lopez",
-        "David Ignacio Fuentes Montaña",
-        "Daniel González Montoya"
-      ],
-      "sourceUrl": "https://doi.org/10.3390/app14219693",
-      "openAccessStatus": "INDEXED_OPEN_ACCESS",
-      "openLicenseMetadata": "cc-by",
-      "fullTextPdfLink": "https://www.mdpi.com/2076-3417/14/21/9693/pdf?version=1729693397",
-      "archiveEligible": false,
-      "documentStatus": "PUBLIC_METADATA_UNVERIFIED",
-      "researchTerms": [
-        "unmanned surface vehicle prototype naval architecture"
-      ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
-      "evidenceHash": "sha256:37c06d15170d02591e4a12cdf2f6aff9e7d03a6cc991a9cabebd698903265ece",
-      "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
-      "sourceVersions": [
-        {
-          "hash": "sha256:37c06d15170d02591e4a12cdf2f6aff9e7d03a6cc991a9cabebd698903265ece",
-          "observedAt": "2026-12-04T13:55:18.737Z"
         }
       ]
     },
@@ -11842,14 +11971,14 @@
       "researchTerms": [
         "unmanned surface vessel thermal management power system"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:ad964c2fa229e4501c42d0b9b6ef4517dfc22e933f63c9a679888d3fc7abfb00",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:ad964c2fa229e4501c42d0b9b6ef4517dfc22e933f63c9a679888d3fc7abfb00",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -11876,45 +12005,42 @@
       "researchTerms": [
         "unmanned surface vehicle mechanical design drawing"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:045c0635386714be86071e91a2e2d03dbc4e8907d9d571c6eca89fa32fe6f32c",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:045c0635386714be86071e91a2e2d03dbc4e8907d9d571c6eca89fa32fe6f32c",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
     {
-      "id": "A26-PAPER-W4408129766",
-      "openAlexId": "https://openalex.org/W4408129766",
-      "title": "A COMPREHENSIVE REVIEW OF GENERATIVE DESIGN APPLICATIONS IN UNMANNED AERIAL VEHICLES",
-      "publishedAt": "2025-02-28",
+      "id": "A26-PAPER-W4408238417",
+      "openAlexId": "https://openalex.org/W4408238417",
+      "title": "Applied Product Design of Autonomous Surface Vehicle-Mandakini Catra Based on Collaborated Design between Bengawan Unmanned Vehicle and Extracurricular Education Teams",
+      "publishedAt": "2025-01-01",
       "type": "article",
-      "doi": "https://doi.org/10.11113/aej.v15.21286",
-      "authors": [
-        "Sane Souvanhnakhoomman",
-        "Alvin Y. Chua"
-      ],
-      "sourceUrl": "https://doi.org/10.11113/aej.v15.21286",
+      "doi": "https://doi.org/10.18178/ijmerr.14.2.103-113",
+      "authors": [],
+      "sourceUrl": "https://doi.org/10.18178/ijmerr.14.2.103-113",
       "openAccessStatus": "INDEXED_OPEN_ACCESS",
-      "openLicenseMetadata": "UNKNOWN",
-      "fullTextPdfLink": "https://journals.utm.my/aej/article/download/21286/8719",
+      "openLicenseMetadata": "cc-by",
+      "fullTextPdfLink": "https://www.ijmerr.com/2025/IJMERR-V14N2-103.pdf",
       "archiveEligible": false,
       "documentStatus": "PUBLIC_METADATA_UNVERIFIED",
       "researchTerms": [
-        "unmanned surface craft composite hull structural analysis"
+        "unmanned surface vehicle hydrodynamic resistance seakeeping"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
-      "evidenceHash": "sha256:af90d1425fdb462b5adcbf0442d01901af1287fd460ef4aa1aafdf73564e415f",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
+      "evidenceHash": "sha256:99d1ab2c920c0a5b4845f904ec9cf972796fb685ae987daf98fc0133570e5758",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
-          "hash": "sha256:af90d1425fdb462b5adcbf0442d01901af1287fd460ef4aa1aafdf73564e415f",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "hash": "sha256:99d1ab2c920c0a5b4845f904ec9cf972796fb685ae987daf98fc0133570e5758",
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -11948,39 +12074,6 @@
         {
           "hash": "sha256:60b069da8af28c072ae16949bdc4783860f8110ca1807b90e49746bf929371ff",
           "observedAt": "2026-11-15T02:06:31.130Z"
-        }
-      ]
-    },
-    {
-      "id": "A26-PAPER-W4408694080",
-      "openAlexId": "https://openalex.org/W4408694080",
-      "title": "Electric Machine Design and Integration for an Electric Propulsion System in Medium-Altitude Long-Endurance Unmanned Aerial Vehicles",
-      "publishedAt": "2025-03-21",
-      "type": "article",
-      "doi": "https://doi.org/10.3390/app15073438",
-      "authors": [
-        "Emre Kurt",
-        "Ahmet Yiğit Arabul",
-        "Fatma Keskin Arabul",
-        "İbrahim Şenol"
-      ],
-      "sourceUrl": "https://doi.org/10.3390/app15073438",
-      "openAccessStatus": "INDEXED_OPEN_ACCESS",
-      "openLicenseMetadata": "cc-by",
-      "fullTextPdfLink": "https://www.mdpi.com/2076-3417/15/7/3438/pdf?version=1742555888",
-      "archiveEligible": false,
-      "documentStatus": "PUBLIC_METADATA_UNVERIFIED",
-      "researchTerms": [
-        "unmanned surface vehicle propulsion energy endurance"
-      ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
-      "evidenceHash": "sha256:567ad5cca09bc2a2f2eabaf578367fd110a9535b6fcf781bcdda2613964d0e01",
-      "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
-      "sourceVersions": [
-        {
-          "hash": "sha256:567ad5cca09bc2a2f2eabaf578367fd110a9535b6fcf781bcdda2613964d0e01",
-          "observedAt": "2026-12-04T13:55:18.737Z"
         }
       ]
     },
@@ -12395,7 +12488,7 @@
         },
         {
           "hash": "sha256:253f19470168b1b9479a65f88ed315e1227d8cb03e35ee0c258d92e966c84672",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -12514,7 +12607,7 @@
         },
         {
           "hash": "sha256:a29c70190fdf33071c490cb0c37f0f4f6e187c9e87fd8105ca4af21a2adfe8f6",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -12651,7 +12744,7 @@
         },
         {
           "hash": "sha256:ba1ef12609603e3db05b6dd153d2b4be2fe57751bcf7d0fb7964f9e48aab61ae",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -12854,14 +12947,14 @@
       "researchTerms": [
         "unmanned surface vessel thermal management power system"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:0ee817996332222477a70cc8ff5d51a3382d2eb18bc981e6bb7f33a1049cfe80",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:0ee817996332222477a70cc8ff5d51a3382d2eb18bc981e6bb7f33a1049cfe80",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -12990,14 +13083,14 @@
       "researchTerms": [
         "USV digital twin marine systems engineering"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:4915868c9ee57a23481ef699cde20296f07a762d4826c2febdc6a1d0dfd6addf",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:4915868c9ee57a23481ef699cde20296f07a762d4826c2febdc6a1d0dfd6addf",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -13107,6 +13200,38 @@
       ]
     },
     {
+      "id": "A26-PAPER-W4415775715",
+      "openAlexId": "https://openalex.org/W4415775715",
+      "title": "SINDy-based modeling of an uncrewed surface vessel with experimental validation",
+      "publishedAt": "2025-11-02",
+      "type": "article",
+      "doi": "https://doi.org/10.1016/j.apor.2025.104825",
+      "authors": [
+        "Ege Kandemir",
+        "Erlend M. Coates",
+        "Agus Hasan"
+      ],
+      "sourceUrl": "https://doi.org/10.1016/j.apor.2025.104825",
+      "openAccessStatus": "INDEXED_OPEN_ACCESS",
+      "openLicenseMetadata": "cc-by",
+      "fullTextPdfLink": "https://www.sciencedirect.com/science/article/pii/S0141118725004110/pdf",
+      "archiveEligible": false,
+      "documentStatus": "PUBLIC_METADATA_UNVERIFIED",
+      "researchTerms": [
+        "uncrewed surface vessel system design and verification"
+      ],
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
+      "evidenceHash": "sha256:c24be6fd0c86eed783c3ee29a088624c84a8316f97884546412b14a2a6a88db9",
+      "reviewStatus": "REVIEW_REQUIRED",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
+      "sourceVersions": [
+        {
+          "hash": "sha256:c24be6fd0c86eed783c3ee29a088624c84a8316f97884546412b14a2a6a88db9",
+          "observedAt": "2026-12-08T15:36:17.763Z"
+        }
+      ]
+    },
+    {
       "id": "A26-PAPER-W4416726722",
       "openAlexId": "https://openalex.org/W4416726722",
       "title": "Are LLMs Ready for COLREGs? A Study in Autonomous Maritime Vessel Navigation",
@@ -13174,7 +13299,7 @@
         },
         {
           "hash": "sha256:d0bc431b5b6e8ba75373eadf593a9554c8c182b9add1645e391c82dc4e190fb0",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -13324,6 +13449,36 @@
       ]
     },
     {
+      "id": "A26-PAPER-W7110521641",
+      "openAlexId": "https://openalex.org/W7110521641",
+      "title": "Modeling and control of a fully actuated unmanned surface vehicle",
+      "publishedAt": "2023-01-01",
+      "type": "dissertation",
+      "doi": null,
+      "authors": [
+        "MUSTAFA KILINÇ"
+      ],
+      "sourceUrl": "https://avesis.metu.edu.tr/advisingTheses/details/11a7a102-5c04-42c4-ae6c-106d72af7f8c/oai",
+      "openAccessStatus": "INDEXED_OPEN_ACCESS",
+      "openLicenseMetadata": "other-oa",
+      "fullTextPdfLink": "https://avesis.metu.edu.tr/file?id=5bbdb1e2-93ff-4adb-ab25-68b9c87b5426",
+      "archiveEligible": false,
+      "documentStatus": "PUBLIC_METADATA_UNVERIFIED",
+      "researchTerms": [
+        "unmanned surface vehicle mechanical design drawing"
+      ],
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
+      "evidenceHash": "sha256:5eebca57cfd725ecc631190e66ac1b4471f03cbf716006e5e43fbbe3097891e1",
+      "reviewStatus": "REVIEW_REQUIRED",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
+      "sourceVersions": [
+        {
+          "hash": "sha256:5eebca57cfd725ecc631190e66ac1b4471f03cbf716006e5e43fbbe3097891e1",
+          "observedAt": "2026-12-08T15:36:17.763Z"
+        }
+      ]
+    },
+    {
       "id": "A26-PAPER-W7111925118",
       "openAlexId": "https://openalex.org/W7111925118",
       "title": "Requirements management with model-based systems engineering (MBSE) in the development of unmanned surface vessels (USV) and case study",
@@ -13372,14 +13527,14 @@
       "researchTerms": [
         "wave propelled unmanned surface vehicle long endurance"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:4e7d75391a20511d6914ae2e460ba88a7aa384de88dd9be1d6d5f2094c77e544",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:4e7d75391a20511d6914ae2e460ba88a7aa384de88dd9be1d6d5f2094c77e544",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -14011,7 +14166,7 @@
         },
         {
           "hash": "sha256:9ef4ae4168963ad47ef15e48e911381da18a6eeaed61bb817b8a65fa29a2303a",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -14051,6 +14206,38 @@
         {
           "hash": "sha256:ac0bc0c4056d728122305155cd6053e4285ccd977dd13b26888c0f1ebe62b838",
           "observedAt": "2026-11-15T02:06:31.130Z"
+        }
+      ]
+    },
+    {
+      "id": "A26-PAPER-W7151916202",
+      "openAlexId": "https://openalex.org/W7151916202",
+      "title": "Experimental Validation of Collaborative Mission Planning for Mine Hunting Using Uncrewed Maritime Systems",
+      "publishedAt": "2026-01-01",
+      "type": "article",
+      "doi": "https://doi.org/10.1109/access.2026.3682111",
+      "authors": [
+        "Yonghoon Cho",
+        "Chulmin Jung"
+      ],
+      "sourceUrl": "https://doi.org/10.1109/access.2026.3682111",
+      "openAccessStatus": "INDEXED_OPEN_ACCESS",
+      "openLicenseMetadata": "cc-by",
+      "fullTextPdfLink": "https://xplorestaging.ieee.org/ielx8/6287639/11323511/11477767.pdf?arnumber=11477767",
+      "archiveEligible": false,
+      "documentStatus": "PUBLIC_METADATA_UNVERIFIED",
+      "researchTerms": [
+        "uncrewed surface vessel maritime sensors sonar",
+        "uncrewed surface vessel system design and verification"
+      ],
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
+      "evidenceHash": "sha256:a6fc54fd3091d822a064427fc3a3820a46073aa2c7cb3bc9dedcdb859aafb812",
+      "reviewStatus": "REVIEW_REQUIRED",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
+      "sourceVersions": [
+        {
+          "hash": "sha256:a6fc54fd3091d822a064427fc3a3820a46073aa2c7cb3bc9dedcdb859aafb812",
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -14277,14 +14464,14 @@
         "autonomous surface vessel sea trials engineering",
         "robotic boat autonomous surface vessel design research"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:6009ac00f3a1fa237c6f39219fa008bf99347505e78d794d2baa050a6ad32dde",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:6009ac00f3a1fa237c6f39219fa008bf99347505e78d794d2baa050a6ad32dde",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -14356,7 +14543,7 @@
         },
         {
           "hash": "sha256:17e7130dc30073a46a26324b0f963e97891f4d98b21f809a8e0a3e22a293fb53",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -14367,6 +14554,38 @@
         "evidenceHash": "sha256:17e7130dc30073a46a26324b0f963e97891f4d98b21f809a8e0a3e22a293fb53",
         "reviewStatus": "CONFLICT_REVIEW_REQUIRED"
       }
+    },
+    {
+      "id": "A26-PAPER-W7162872140",
+      "openAlexId": "https://openalex.org/W7162872140",
+      "title": "Review of sensor placement and configuration methods for uncrewed aerial vehicles and spacecraft",
+      "publishedAt": "2026-05-30",
+      "type": "article",
+      "doi": "https://doi.org/10.1016/j.paerosci.2026.101229",
+      "authors": [
+        "Prakash Poudel",
+        "Jeffrey A. DesRoches",
+        "Raghvendra V. Cowlagi"
+      ],
+      "sourceUrl": "https://doi.org/10.1016/j.paerosci.2026.101229",
+      "openAccessStatus": "INDEXED_OPEN_ACCESS",
+      "openLicenseMetadata": "cc-by-nc-nd",
+      "fullTextPdfLink": "https://www.sciencedirect.com/science/article/pii/S0376042126000552/pdf",
+      "archiveEligible": false,
+      "documentStatus": "PUBLIC_METADATA_UNVERIFIED",
+      "researchTerms": [
+        "uncrewed surface vessel maritime sensors sonar"
+      ],
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
+      "evidenceHash": "sha256:f39d48e5de0a78b114d50856a4fe202df9c78f475c55abcc46b1a0687c85b34c",
+      "reviewStatus": "REVIEW_REQUIRED",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
+      "sourceVersions": [
+        {
+          "hash": "sha256:f39d48e5de0a78b114d50856a4fe202df9c78f475c55abcc46b1a0687c85b34c",
+          "observedAt": "2026-12-08T15:36:17.763Z"
+        }
+      ]
     },
     {
       "id": "A26-PAPER-W7163348006",
@@ -14395,6 +14614,41 @@
         {
           "hash": "sha256:facd54c6d0e584c24c1a74e0e3dc75b367cfb057983399c37acaaf92856ae2f4",
           "observedAt": "2026-11-15T02:06:31.130Z"
+        }
+      ]
+    },
+    {
+      "id": "A26-PAPER-W7164401958",
+      "openAlexId": "https://openalex.org/W7164401958",
+      "title": "Characteristics of Heterogeneous Photovoltaic Power Generation Systems for Small Long-Endurance Unmanned Surface Vehicles",
+      "publishedAt": "2026-06-11",
+      "type": "article",
+      "doi": "https://doi.org/10.3390/en19122804",
+      "authors": [
+        "Siyan Qin",
+        "Weiwei Yang",
+        "Xiao Wu",
+        "Yi Cai",
+        "Bingzhen Wang"
+      ],
+      "sourceUrl": "https://doi.org/10.3390/en19122804",
+      "openAccessStatus": "INDEXED_OPEN_ACCESS",
+      "openLicenseMetadata": "cc-by",
+      "fullTextPdfLink": "https://www.mdpi.com/1996-1073/19/12/2804/pdf",
+      "archiveEligible": false,
+      "documentStatus": "PUBLIC_METADATA_UNVERIFIED",
+      "researchTerms": [
+        "unmanned surface vehicle propulsion energy endurance",
+        "wave propelled unmanned surface vehicle long endurance"
+      ],
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
+      "evidenceHash": "sha256:30aca7d257889ce0a837785e09305ba53d6c37711405172197b89609afe8a953",
+      "reviewStatus": "REVIEW_REQUIRED",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
+      "sourceVersions": [
+        {
+          "hash": "sha256:30aca7d257889ce0a837785e09305ba53d6c37711405172197b89609afe8a953",
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -14460,7 +14714,7 @@
         },
         {
           "hash": "sha256:f16c942eed9d51aa645d8e9916901dfca82965ff4dbf256ee3e23b167e94c12b",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -14604,7 +14858,7 @@
         },
         {
           "hash": "sha256:7dd63f9dd4e0901451d82a822d3c6a823efa5be0edfc064dfc893452f9f10fd4",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ],
       "pendingMetadataChange": {
@@ -14817,6 +15071,39 @@
       ]
     },
     {
+      "id": "A26-PAPER-W7214067955",
+      "openAlexId": "https://openalex.org/W7214067955",
+      "title": "Selection of Unmanned Surface Vehicles (USVs): A Multicriteria Approach Utilizing the Novel CRITIC-5N-PROVAN Method",
+      "publishedAt": "2026-01-01",
+      "type": "article",
+      "doi": "https://doi.org/10.1109/access.2026.3737014",
+      "authors": [
+        "Tullio Mozart Pires de Castro Araujo",
+        "Marcos dos Santos",
+        "Carlos Francısco Sımões Gomes",
+        "Thiago Fernandes Lima"
+      ],
+      "sourceUrl": "https://doi.org/10.1109/access.2026.3737014",
+      "openAccessStatus": "INDEXED_OPEN_ACCESS",
+      "openLicenseMetadata": "cc-by",
+      "fullTextPdfLink": "https://xplorestaging.ieee.org/ielx8/6287639/11323511/11704811.pdf?arnumber=11704811",
+      "archiveEligible": false,
+      "documentStatus": "PUBLIC_METADATA_UNVERIFIED",
+      "researchTerms": [
+        "naval unmanned surface vessel technology demonstrator"
+      ],
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
+      "evidenceHash": "sha256:c87d40eff9196d0e21591af8fde2ce61e2ed659b4fadbdbe1e887d59283362f5",
+      "reviewStatus": "REVIEW_REQUIRED",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
+      "sourceVersions": [
+        {
+          "hash": "sha256:c87d40eff9196d0e21591af8fde2ce61e2ed659b4fadbdbe1e887d59283362f5",
+          "observedAt": "2026-12-08T15:36:17.763Z"
+        }
+      ]
+    },
+    {
       "id": "A26-PAPER-W7214624792",
       "openAlexId": "https://openalex.org/W7214624792",
       "title": "Numerical Investigation of the Influence of the Step Configuration on the Hull Performance of an Unmanned Surface Vessel",
@@ -14905,14 +15192,14 @@
       "researchTerms": [
         "unmanned surface vehicle prototype naval architecture"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:1f4cef9be1bfc4e746b91795519e7aed0bce5ce2b355caa9f80bb41995cfbcbd",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:1f4cef9be1bfc4e746b91795519e7aed0bce5ce2b355caa9f80bb41995cfbcbd",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -15105,6 +15392,41 @@
       ]
     },
     {
+      "id": "A26-PAPER-W7225382632",
+      "openAlexId": "https://openalex.org/W7225382632",
+      "title": "Numerical Study of HDPE Unmanned Surface Vehicle Resistance in Discrete Floe Ice",
+      "publishedAt": "2026-11-06",
+      "type": "article",
+      "doi": "https://doi.org/10.3390/jmse14212100",
+      "authors": [
+        "Zengwei Jia",
+        "Jianghua Sui",
+        "Rui Cao",
+        "Ledi Song",
+        "Zhenpeng Dong",
+        "Lie Shen"
+      ],
+      "sourceUrl": "https://doi.org/10.3390/jmse14212100",
+      "openAccessStatus": "INDEXED_OPEN_ACCESS",
+      "openLicenseMetadata": "cc-by",
+      "fullTextPdfLink": "https://www.mdpi.com/2077-1312/14/21/2100/pdf",
+      "archiveEligible": false,
+      "documentStatus": "PUBLIC_METADATA_UNVERIFIED",
+      "researchTerms": [
+        "unmanned surface vehicle hydrodynamic resistance seakeeping"
+      ],
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
+      "evidenceHash": "sha256:3d71b77da6b3781273a2734196aefb3f00ebe793936e2f1613748ccbc510123d",
+      "reviewStatus": "REVIEW_REQUIRED",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
+      "sourceVersions": [
+        {
+          "hash": "sha256:3d71b77da6b3781273a2734196aefb3f00ebe793936e2f1613748ccbc510123d",
+          "observedAt": "2026-12-08T15:36:17.763Z"
+        }
+      ]
+    },
+    {
       "id": "A26-PAPER-W7228292869",
       "openAlexId": "https://openalex.org/W7228292869",
       "title": "Development of Unmanned Surface Vehicle, including hull, energy, propulsion, and intelligence: A review",
@@ -15127,14 +15449,14 @@
         "unmanned surface craft composite hull structural analysis",
         "unmanned surface vehicle propulsion energy endurance"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:4a682c225797112ef77b1ce7743e73bdc8f757b76dbabc48eb1c14ac701bfdd7",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:4a682c225797112ef77b1ce7743e73bdc8f757b76dbabc48eb1c14ac701bfdd7",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -15148,7 +15470,7 @@
       "authors": [
         "Nora Høydahl"
       ],
-      "sourceUrl": "https://hdl.handle.net/11250/5365451",
+      "sourceUrl": "https://nva.sikt.no/registration/019c4d3a09ee-d632704a-d12d-4065-9af2-7b88308d8e56",
       "openAccessStatus": "INDEXED_OPEN_ACCESS",
       "openLicenseMetadata": "other-oa",
       "fullTextPdfLink": null,
@@ -15157,14 +15479,14 @@
       "researchTerms": [
         "uncrewed surface vessel maritime sensors sonar"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:436171e2603704943695dc7fa276ff73577b2c015834dcc10a0d112042f87c33",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:436171e2603704943695dc7fa276ff73577b2c015834dcc10a0d112042f87c33",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -15187,14 +15509,14 @@
       "researchTerms": [
         "USV digital twin marine systems engineering"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:261a60701724908d91066cec11fae8155ca484d0b13782eb4fa9955d7e7b4291",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:261a60701724908d91066cec11fae8155ca484d0b13782eb4fa9955d7e7b4291",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -15208,7 +15530,7 @@
       "authors": [
         "Henrik Enger Reimers"
       ],
-      "sourceUrl": "https://hdl.handle.net/11250/3222504",
+      "sourceUrl": "https://nva.sikt.no/registration/0199c7f9aec8-7f05c477-d993-48fe-8d9a-cdba0d94dd9a",
       "openAccessStatus": "INDEXED_OPEN_ACCESS",
       "openLicenseMetadata": "other-oa",
       "fullTextPdfLink": null,
@@ -15217,14 +15539,14 @@
       "researchTerms": [
         "unmanned surface craft composite hull structural analysis"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:e5969dfcaa506e360cab40452a2c337c8de2a31574546dc4c113a35ea2a38791",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:e5969dfcaa506e360cab40452a2c337c8de2a31574546dc4c113a35ea2a38791",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -15248,14 +15570,14 @@
         "uncrewed surface vessel maritime sensors sonar",
         "unmanned surface vessel thermal management power system"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:21640d0ccaaedaa100e9b14b711f23f7f0db201a1cbddff539b4cd77f1c45e6a",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:21640d0ccaaedaa100e9b14b711f23f7f0db201a1cbddff539b4cd77f1c45e6a",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -15269,7 +15591,7 @@
       "authors": [
         "August Johansen Fors"
       ],
-      "sourceUrl": "https://hdl.handle.net/11250/3220332",
+      "sourceUrl": "https://nva.sikt.no/registration/0199c36ae105-a34ac401-4561-4a9c-aa16-a6ae1478ec68",
       "openAccessStatus": "INDEXED_OPEN_ACCESS",
       "openLicenseMetadata": "other-oa",
       "fullTextPdfLink": null,
@@ -15278,14 +15600,14 @@
       "researchTerms": [
         "autonomous surface vessel prototype field experiment"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:2477353727480271a014d7a47bab7bc300421ae044f8e7e74461f68b0e199a5f",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:2477353727480271a014d7a47bab7bc300421ae044f8e7e74461f68b0e199a5f",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -15308,14 +15630,14 @@
       "researchTerms": [
         "unmanned surface vehicle propulsion energy endurance"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:46ea88e76893335774a315c4996968ac3a6fc4fc9e5980e5f63ccb0e966b82a2",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:46ea88e76893335774a315c4996968ac3a6fc4fc9e5980e5f63ccb0e966b82a2",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -15340,48 +15662,47 @@
       "researchTerms": [
         "uncrewed surface vessel maritime sensors sonar"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:87f9586259d4e4be0af17b14a8ae87bf0608b95dc5e2741160670f96e2b216b4",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:87f9586259d4e4be0af17b14a8ae87bf0608b95dc5e2741160670f96e2b216b4",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
     {
-      "id": "A26-PAPER-W7239383506",
-      "openAlexId": "https://openalex.org/W7239383506",
-      "title": "World Models for Ocean Engineering: A Critical Review of Maritime Autonomy, Adaptive Latent Prediction, Digital Twins, and Biodiversity Monitoring",
-      "publishedAt": "2026-11-21",
-      "type": "preprint",
-      "doi": "https://doi.org/10.48550/arxiv.2611.28978",
+      "id": "A26-PAPER-W7240069099",
+      "openAlexId": "https://openalex.org/W7240069099",
+      "title": "IAcquaBot: A Low-Cost, Open-Source USV Platform for Multi-Purpose Marine Robotics Research",
+      "publishedAt": "2026-01-01",
+      "type": "article",
+      "doi": "https://doi.org/10.1109/access.2026.3756608",
       "authors": [
-        "Basma Dokkara",
-        "Esteban W. G. Cluab",
-        "Luiz M. G. Goncalves",
-        "Paolo Spagnolo",
-        "Cosimo Distante"
+        "Brayan Saldarriaga-Mesa",
+        "Rodrigo Gimenez-Valenzuela",
+        "Jairo Cuero",
+        "Juan Marcos Toibero"
       ],
-      "sourceUrl": "https://arxiv.org/abs/2611.28978",
+      "sourceUrl": "https://doi.org/10.1109/access.2026.3756608",
       "openAccessStatus": "INDEXED_OPEN_ACCESS",
       "openLicenseMetadata": "cc-by",
-      "fullTextPdfLink": "https://arxiv.org/pdf/2611.28978",
-      "archiveEligible": true,
+      "fullTextPdfLink": "https://xplorestaging.ieee.org/ielx8/6287639/6514899/11815883.pdf?arnumber=11815883",
+      "archiveEligible": false,
       "documentStatus": "PUBLIC_METADATA_UNVERIFIED",
       "researchTerms": [
         "USV digital twin marine systems engineering"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
-      "evidenceHash": "sha256:4ac5e4c43a381c305fb24e1024174409c28cd8ba214b689faa7b9b9087e35201",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
+      "evidenceHash": "sha256:4fb05cbc14bd1f5465ab5c4e00c6d4feb355e1680b2f40b803f9100351b681c1",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
-          "hash": "sha256:4ac5e4c43a381c305fb24e1024174409c28cd8ba214b689faa7b9b9087e35201",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "hash": "sha256:4fb05cbc14bd1f5465ab5c4e00c6d4feb355e1680b2f40b803f9100351b681c1",
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -15408,14 +15729,14 @@
       "researchTerms": [
         "unmanned surface vessel control guidance navigation"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:6154cb5fdb99462282f8d6599bc0be9b86051b648f071cb60127fdacae0f481e",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:6154cb5fdb99462282f8d6599bc0be9b86051b648f071cb60127fdacae0f481e",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -15440,14 +15761,74 @@
       "researchTerms": [
         "autonomous surface vessel sea trials engineering"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:947e4cfd3973fa6a52a214f2538596b1c74ca08580b0eaa7f2cbacf65d5c847a",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:947e4cfd3973fa6a52a214f2538596b1c74ca08580b0eaa7f2cbacf65d5c847a",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
+        }
+      ]
+    },
+    {
+      "id": "A26-PAPER-W7242728423",
+      "openAlexId": "https://openalex.org/W7242728423",
+      "title": "A facility location model for uncrewed surface vessels in the maritime survey industry: The impact of remote and autonomous operations on logistical decision-making regarding harbor facility locations",
+      "publishedAt": "2026-06-25",
+      "type": "dissertation",
+      "doi": null,
+      "authors": [
+        "L.P. Moorlag"
+      ],
+      "sourceUrl": "https://resolver.tudelft.nl/3dbdbea4-bb4c-44de-b1f5-73d344d0f949",
+      "openAccessStatus": "INDEXED_OPEN_ACCESS",
+      "openLicenseMetadata": "UNKNOWN",
+      "fullTextPdfLink": "https://repository.tudelft.nl/file/File_e1156f19-87d9-489d-bf87-dd7a6aab07ff",
+      "archiveEligible": false,
+      "documentStatus": "PUBLIC_METADATA_UNVERIFIED",
+      "researchTerms": [
+        "uncrewed surface vessel system design and verification"
+      ],
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
+      "evidenceHash": "sha256:0e26c7ece3e5f16bf0c1edf5ef636a44a607961e9419711151105128838a3cc7",
+      "reviewStatus": "REVIEW_REQUIRED",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
+      "sourceVersions": [
+        {
+          "hash": "sha256:0e26c7ece3e5f16bf0c1edf5ef636a44a607961e9419711151105128838a3cc7",
+          "observedAt": "2026-12-08T15:36:17.763Z"
+        }
+      ]
+    },
+    {
+      "id": "A26-PAPER-W7243835537",
+      "openAlexId": "https://openalex.org/W7243835537",
+      "title": "The Role of Autonomous Maritime Systems in Modern Naval Operations",
+      "publishedAt": "2025-06-12",
+      "type": "article",
+      "doi": "https://doi.org/10.54606/rs.v32i1.138",
+      "authors": [
+        "Lucas Ferreira-Nakamura"
+      ],
+      "sourceUrl": "https://doi.org/10.54606/rs.v32i1.138",
+      "openAccessStatus": "INDEXED_OPEN_ACCESS",
+      "openLicenseMetadata": "cc-by-nc-nd",
+      "fullTextPdfLink": "https://sextante-ensb.com/index.php/inicio/article/download/138/75",
+      "archiveEligible": false,
+      "documentStatus": "PUBLIC_METADATA_UNVERIFIED",
+      "researchTerms": [
+        "uncrewed surface vessel maritime sensors sonar"
+      ],
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
+      "evidenceHash": "sha256:32411d242e3e31d18132b835f1ddf5ece087ede274b9263522c8e8983f33a077",
+      "reviewStatus": "REVIEW_REQUIRED",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
+      "sourceVersions": [
+        {
+          "hash": "sha256:32411d242e3e31d18132b835f1ddf5ece087ede274b9263522c8e8983f33a077",
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     },
@@ -15470,14 +15851,14 @@
       "researchTerms": [
         "naval unmanned surface vessel technology demonstrator"
       ],
-      "retrievedAt": "2026-12-04T13:55:18.737Z",
+      "retrievedAt": "2026-12-08T15:36:17.763Z",
       "evidenceHash": "sha256:a4dcdf2834e2005e0aea1067ecd3e052a012b42f049b20ad5018c944bcdaf3fb",
       "reviewStatus": "REVIEW_REQUIRED",
-      "firstDiscoveredAt": "2026-12-04T13:55:18.737Z",
+      "firstDiscoveredAt": "2026-12-08T15:36:17.763Z",
       "sourceVersions": [
         {
           "hash": "sha256:a4dcdf2834e2005e0aea1067ecd3e052a012b42f049b20ad5018c944bcdaf3fb",
-          "observedAt": "2026-12-04T13:55:18.737Z"
+          "observedAt": "2026-12-08T15:36:17.763Z"
         }
       ]
     }
