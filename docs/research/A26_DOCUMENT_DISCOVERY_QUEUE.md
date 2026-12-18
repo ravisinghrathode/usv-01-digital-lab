@@ -3,7 +3,7 @@
 **All entries are UNVERIFIED source metadata pending independent review.**
 No paper, formula, dimension or file is approved as engineering evidence.
 
-Discovered scholarly identifiers: 471
+Discovered scholarly identifiers: 472
 
 | Paper ID | Title | Primary link / DOI | OA license metadata | Review |
 | --- | --- | --- | --- | --- |
@@ -15,7 +15,7 @@ Discovered scholarly identifiers: 471
 | A26-PAPER-W1550740504 | Unmanned Vehicles for U.S. Naval Forces: Background and Issues for Congress | https://digital.library.unt.edu/ark:/67531/metacrs10259/ | UNKNOWN | REVIEW_REQUIRED |
 | A26-PAPER-W1577844889 | Stability analysis of a towed body for shipboard unmanned surface vehicle recovery | https://openalex.org/W1577844889 | UNKNOWN | METADATA_CHANGE_PENDING |
 | A26-PAPER-W1587923959 | Interval Kalman Filtering Techniques for Unmanned Surface Vehicle Navigation | https://doi.org/10.24382/1491 | UNKNOWN | REVIEW_REQUIRED |
-| A26-PAPER-W1606641854 | Sampling sea surfaces with SESAMO: an autonomous craft for the study of sea-air interactions | https://doi.org/10.1109/mra.2005.1511873 | other-oa | REVIEW_REQUIRED |
+| A26-PAPER-W1606641854 | Sampling sea surfaces with SESAMO: an autonomous craft for the study of sea-air interactions | https://doi.org/10.1109/mra.2005.1511873 | other-oa | METADATA_CHANGE_PENDING |
 | A26-PAPER-W1760137457 | The Unmanned Port Security Vessel: An autonomous platform for monitoring ports and harbors | https://doi.org/10.23919/oceans.2011.6107217 | UNKNOWN | REVIEW_REQUIRED |
 | A26-PAPER-W176211386 | On Structural Design of High-Speed Craft | https://openalex.org/W176211386 | other-oa | REVIEW_REQUIRED |
 | A26-PAPER-W1764228514 | China Naval Modernization: Implications for U.S. Navy Capabilities--Background and Issues for Congress | https://digital.library.unt.edu/ark:/67531/metadc806192/ | public-domain | REVIEW_REQUIRED |
@@ -24,15 +24,15 @@ Discovered scholarly identifiers: 471
 | A26-PAPER-W1839385192 | Mission Configurable Modular Craft Concept Study | https://doi.org/10.25043/19098642.29 | cc-by | METADATA_CHANGE_PENDING |
 | A26-PAPER-W1891349321 | Project and construction of oceanographic and faisheries research vessels in Spain | https://doi.org/10.25043/19098642.66 | cc-by | REVIEW_REQUIRED |
 | A26-PAPER-W1916376402 | Coastal and Environmental Remote Sensing from Unmanned Aerial Vehicles: An Overview | https://doi.org/10.2112/jcoastres-d-15-00005.1 | UNKNOWN | REVIEW_REQUIRED |
-| A26-PAPER-W1963696504 | Robotic tools for deep water archaeology: Surveying an ancient shipwreck with an autonomous underwater vehicle | https://doi.org/10.1002/rob.20350 | cc-by | REVIEW_REQUIRED |
+| A26-PAPER-W1963696504 | Robotic tools for deep water archaeology: Surveying an ancient shipwreck with an autonomous underwater vehicle | https://doi.org/10.1002/rob.20350 | cc-by | METADATA_CHANGE_PENDING |
 | A26-PAPER-W1970693355 | The design of a navigation, guidance, and control system for an unmanned surface vehicle for environmental mon | https://doi.org/10.1243/14750902jeme80 | UNKNOWN | REVIEW_REQUIRED |
 | A26-PAPER-W1988406080 | Morphing hull implementation for unmanned underwater vehicles | https://doi.org/10.1088/0964-1726/22/11/115014 | UNKNOWN | REVIEW_REQUIRED |
 | A26-PAPER-W1988860292 | Coordinating UAVs and AUVs for oceanographic field experiments: Challenges and lessons learned | https://doi.org/10.1109/icra.2014.6907834 | other-oa | REVIEW_REQUIRED |
 | A26-PAPER-W1990287035 | Guidance of Unmanned Surface Vehicles: Experiments in Vehicle Following | https://doi.org/10.1109/mra.2011.2181784 | other-oa | REVIEW_REQUIRED |
-| A26-PAPER-W1999905755 | Unmanned Surface Vehicle for Coastal and Protected Waters Applications: the Charlie Project | https://doi.org/10.4031/002533207787442259 | cc-by-nc-nd | REVIEW_REQUIRED |
+| A26-PAPER-W1999905755 | Unmanned Surface Vehicle for Coastal and Protected Waters Applications: the Charlie Project | https://doi.org/10.4031/002533207787442259 | cc-by-nc-nd | METADATA_CHANGE_PENDING |
 | A26-PAPER-W2002008272 | Using lightweight unmanned aerial vehicles to monitor tropical forest recovery | https://doi.org/10.1016/j.biocon.2015.03.031 | UNKNOWN | REVIEW_REQUIRED |
 | A26-PAPER-W2011373636 | Field experiments and new design of a spilled oil tracking autonomous buoy | https://doi.org/10.1007/s00773-013-0233-2 | cc-by | REVIEW_REQUIRED |
-| A26-PAPER-W2011428027 | High-level fuzzy logic guidance system for an unmanned surface vehicle (USV) tasked to perform autonomous laun | https://doi.org/10.1109/auv.2014.7054403 | UNKNOWN | REVIEW_REQUIRED |
+| A26-PAPER-W2011428027 | High-level fuzzy logic guidance system for an unmanned surface vehicle (USV) tasked to perform autonomous laun | https://doi.org/10.1109/auv.2014.7054403 | UNKNOWN | METADATA_CHANGE_PENDING |
 | A26-PAPER-W2011706048 | Navigation and Control System of a Deep-sea Unmanned Underwater Vehicle 'HEMIRE' | https://doi.org/10.1109/oceansap.2006.4393939 | UNKNOWN | REVIEW_REQUIRED |
 | A26-PAPER-W2012977702 | BathyBoat: An Autonomous Surface Vessel for Stand-alone Survey and Underwater Vehicle Network Supervision | https://doi.org/10.4031/mtsj.44.4.5 | cc-by-nc-nd | REVIEW_REQUIRED |
 | A26-PAPER-W201984726 | Autonomous underwater robots’ cooperative behaviour | https://doi.org/10.12681/eadd/33051 | cc-by-nc-sa | REVIEW_REQUIRED |
@@ -67,13 +67,13 @@ Discovered scholarly identifiers: 471
 | A26-PAPER-W2422864676 | Power electronics, microelectronics and propulsion systems for solar-powered unmanned aerial vehicles | https://doi.org/10.1109/elnano.2016.7493073 | UNKNOWN | REVIEW_REQUIRED |
 | A26-PAPER-W2443789475 | Hydrodynamic analysis of a SWATH planing USV based on CFD | https://doi.org/10.1109/oceansap.2016.7485460 | UNKNOWN | REVIEW_REQUIRED |
 | A26-PAPER-W2462518014 | Influence of propeller configuration on propulsion system efficiency of multi-rotor Unmanned Aerial Vehicles | https://doi.org/10.1109/icuas.2016.7502520 | other-oa | REVIEW_REQUIRED |
-| A26-PAPER-W2462876168 | Control of an Unmanned Surface Vehicle With Uncertain Displacement and Drag | https://doi.org/10.1109/joe.2016.2571158 | UNKNOWN | REVIEW_REQUIRED |
+| A26-PAPER-W2462876168 | Control of an Unmanned Surface Vehicle With Uncertain Displacement and Drag | https://doi.org/10.1109/joe.2016.2571158 | UNKNOWN | METADATA_CHANGE_PENDING |
 | A26-PAPER-W2469818736 | Hydrodynamic Characterization of USV Vessels with Innovative SWATH Configuration for Coastal Monitoring and Lo | https://doi.org/10.1016/j.trpro.2016.05.121 | cc-by-nc-nd | REVIEW_REQUIRED |
 | A26-PAPER-W2479938810 | Unmanned Aerial Vehicles for High-Throughput Phenotyping and Agronomic Research | https://doi.org/10.1371/journal.pone.0159781 | public-domain | METADATA_CHANGE_PENDING |
 | A26-PAPER-W2484617215 | Ship Collision Avoidance and COLREGS Compliance Using Simulation-Based Control Behavior Selection With Predict | https://doi.org/10.1109/tits.2016.2551780 | UNKNOWN | REVIEW_REQUIRED |
 | A26-PAPER-W2502855610 | Guidance System for Autonomous Surface Vehicles | https://openalex.org/W2502855610 | UNKNOWN | METADATA_CHANGE_PENDING |
 | A26-PAPER-W2510346176 | Trends in the development of unmanned marine technology | https://doi.org/10.1515/phr-2016-0008 | cc-by-nc-nd | REVIEW_REQUIRED |
-| A26-PAPER-W2516199451 | A USV-Based Automated Launch and Recovery System for AUVs | https://doi.org/10.1109/joe.2016.2554679 | UNKNOWN | REVIEW_REQUIRED |
+| A26-PAPER-W2516199451 | A USV-Based Automated Launch and Recovery System for AUVs | https://doi.org/10.1109/joe.2016.2554679 | UNKNOWN | METADATA_CHANGE_PENDING |
 | A26-PAPER-W2519500724 | Hydrogen Fuel Cells for Unmanned Undersea Vehicle Propulsion | https://doi.org/10.1149/07514.0479ecst | UNKNOWN | METADATA_CHANGE_PENDING |
 | A26-PAPER-W2556289830 | Application of Domestic Unmanned Surface Vessels in the Area of Internal Security and Maritime Economy — Capac | https://doi.org/10.5604/0860889x.1224747 | cc-by | REVIEW_REQUIRED |
 | A26-PAPER-W2559172883 | Resistance and Seakeeping Investigation for Optimization of the Floating Hull of Wave Glider | https://doi.org/10.4236/wjet.2016.43d029 | cc-by | REVIEW_REQUIRED |
@@ -81,6 +81,7 @@ Discovered scholarly identifiers: 471
 | A26-PAPER-W2587344361 | Guidance and Control of Robot Manipulators and Autonomous Marine Robots | https://nva.sikt.no/registration/0198ec7f8755-4646bf41-4d71-4d6a-8f68-f2b72958492b | other-oa | REVIEW_REQUIRED |
 | A26-PAPER-W2588422468 | MARV: Marine Autonomous Research Vessel | https://scholarcommons.scu.edu/idp_senior/20 | UNKNOWN | REVIEW_REQUIRED |
 | A26-PAPER-W2590659785 | Design and validation of an unmanned surface vehicle simulation model | https://doi.org/10.1016/j.apm.2017.02.028 | UNKNOWN | REVIEW_REQUIRED |
+| A26-PAPER-W2603541450 | Power Management for Fuel Cell and Battery Hybrid Unmanned Aerial Vehicle Applications | https://openalex.org/W2603541450 | UNKNOWN | REVIEW_REQUIRED |
 | A26-PAPER-W2612848726 | Survey on advances on terrain based navigation for autonomous underwater vehicles | https://doi.org/10.1016/j.oceaneng.2017.04.047 | UNKNOWN | METADATA_CHANGE_PENDING |
 | A26-PAPER-W2616738988 | Future ships: Design and cost analysis of unmanned ships | https://resolver.tudelft.nl/31676953-cdf8-43d2-b3dc-fe4657448a1b | UNKNOWN | REVIEW_REQUIRED |
 | A26-PAPER-W2620410549 | Design of SWATH Based Unmanned Surface Vehicle | https://doi.org/10.21535/proicius.2010.v6.513 | UNKNOWN | METADATA_CHANGE_PENDING |
@@ -102,16 +103,16 @@ Discovered scholarly identifiers: 471
 | A26-PAPER-W2781146629 | Mapping and Analysis of Coral Reef Damage Related to Boating in Kane‘ohe Bay with Unmanned Aerial Systems | https://openalex.org/W2781146629 | UNKNOWN | REVIEW_REQUIRED |
 | A26-PAPER-W2785957307 | Adaptive Autonomous Underwater Vehicles: An Assessment of Their Effectiveness for Oceanographic Applications | https://doi.org/10.1109/tem.2018.2805159 | cc-by | REVIEW_REQUIRED |
 | A26-PAPER-W2786009683 | Optimal Path Planning of Unmanned Surface Vehicles | https://pearl.plymouth.ac.uk/secam-research/1051 | UNKNOWN | REVIEW_REQUIRED |
-| A26-PAPER-W2786801082 | Challenges of unmanned vessels : Technical risks and legal problems | https://openalex.org/W2786801082 | UNKNOWN | METADATA_CHANGE_PENDING |
+| A26-PAPER-W2786801082 | Challenges of unmanned vessels : Technical risks and legal problems | https://openalex.org/W2786801082 | UNKNOWN | REVIEW_REQUIRED |
 | A26-PAPER-W2790771472 | An Automatic Navigation System for Unmanned Surface Vehicles in Realistic Sea Environments | https://doi.org/10.3390/app8020193 | cc-by | METADATA_CHANGE_PENDING |
 | A26-PAPER-W2797011692 | Thrust control design for unmanned marine vehicles | https://tez.yok.gov.tr/UlusalTezMerkezi/TezGoster?key=rcbWnuqW6HxCZ_98ARapgqS7igJUrw0tBfbeTjqElwiNbh2sGDPfQCM2Zrhe-Yb5 | other-oa | REVIEW_REQUIRED |
-| A26-PAPER-W2800368903 | Survey on Communication and Networks for Autonomous Marine Systems | https://doi.org/10.1007/s10846-018-0833-5 | cc-by | REVIEW_REQUIRED |
+| A26-PAPER-W2800368903 | Survey on Communication and Networks for Autonomous Marine Systems | https://doi.org/10.1007/s10846-018-0833-5 | cc-by | METADATA_CHANGE_PENDING |
 | A26-PAPER-W2803769039 | Unmanned surface vessel (USV) systems for bridge inspection : final report. | https://rosap.ntl.bts.gov/view/dot/31206 | UNKNOWN | REVIEW_REQUIRED |
 | A26-PAPER-W2810956456 | Conceptual design of high performance Unmanned Aerial Vehicle | https://doi.org/10.1088/1757-899x/376/1/012056 | cc-by | REVIEW_REQUIRED |
 | A26-PAPER-W2810991294 | ISME activity on the use of Autonomous Surface and Underwater Vehicles for acoustic surveys at sea | https://doi.org/10.21014/acta_imeko.v7i2.539 | cc-by | REVIEW_REQUIRED |
 | A26-PAPER-W2883527107 | Design Challenges of a Maritime Multipurpose Unmanned Vehicle | https://doi.org/10.1088/1755-1315/172/1/012024 | cc-by | REVIEW_REQUIRED |
 | A26-PAPER-W2884628842 | Artificial Intelligence for Long-Term Robot Autonomy: A Survey | https://doi.org/10.1109/lra.2018.2860628 | UNKNOWN | METADATA_CHANGE_PENDING |
-| A26-PAPER-W2891370793 | Launch and Recovery of an Autonomous Underwater Vehicle From a Station-Keeping Unmanned Surface Vehicle | https://doi.org/10.1109/joe.2018.2867988 | UNKNOWN | REVIEW_REQUIRED |
+| A26-PAPER-W2891370793 | Launch and Recovery of an Autonomous Underwater Vehicle From a Station-Keeping Unmanned Surface Vehicle | https://doi.org/10.1109/joe.2018.2867988 | UNKNOWN | METADATA_CHANGE_PENDING |
 | A26-PAPER-W2894493166 | Collision Avoidance of Podded Propulsion Unmanned Surface Vehicle With COLREGs Compliance and Its Modeling and | https://doi.org/10.1109/access.2018.2871725 | other-oa | REVIEW_REQUIRED |
 | A26-PAPER-W2895710281 | Design and Implementation of Control System for Green Unmanned Surface Vehicle | https://openalex.org/W2895710281 | other-oa | REVIEW_REQUIRED |
 | A26-PAPER-W2899133847 | COLREGS Compatible Motion Planning for Autonomous Surface Vessels | https://hdl.handle.net/11250/2564484 | other-oa | REVIEW_REQUIRED |
@@ -119,11 +120,11 @@ Discovered scholarly identifiers: 471
 | A26-PAPER-W2905962242 | A review of unmanned surface vehicle development | https://doi.org/10.33175/mtr.2019.140730 | cc-by-nc-nd | REVIEW_REQUIRED |
 | A26-PAPER-W2906888451 | Survival strategies for unmanned surface vehicles in harsh ocean environments | https://research.library.mun.ca/13042/ | UNKNOWN | REVIEW_REQUIRED |
 | A26-PAPER-W2908188234 | Autonomous landing on a moving vehicle with an unmanned aerial vehicle | https://doi.org/10.1002/rob.21858 | cc-by-nc-nd | REVIEW_REQUIRED |
-| A26-PAPER-W2909116197 | A review of unmanned vehicles for the detection and monitoring of marine fauna | https://doi.org/10.1016/j.marpolbul.2019.01.009 | cc-by-nc-nd | REVIEW_REQUIRED |
-| A26-PAPER-W2913393332 | A Survey on Unmanned Surface Vehicles for Disaster Robotics: Main Challenges and Directions | https://doi.org/10.3390/s19030702 | cc-by | REVIEW_REQUIRED |
+| A26-PAPER-W2909116197 | A review of unmanned vehicles for the detection and monitoring of marine fauna | https://doi.org/10.1016/j.marpolbul.2019.01.009 | cc-by-nc-nd | METADATA_CHANGE_PENDING |
+| A26-PAPER-W2913393332 | A Survey on Unmanned Surface Vehicles for Disaster Robotics: Main Challenges and Directions | https://doi.org/10.3390/s19030702 | cc-by | METADATA_CHANGE_PENDING |
 | A26-PAPER-W2914059179 | The Prospect for the Launche of a Mini Unmanned Aerial Vehicle from an Unmanned Surface Vehicle | https://doi.org/10.2478/sjpna-2018-0001 | cc-by | REVIEW_REQUIRED |
 | A26-PAPER-W2914839582 | Project AUTONOMAD : The design of an unmanned coast guard vessel integrating the use of drones for emission re | https://strathprints.strath.ac.uk/65815/ | UNKNOWN | REVIEW_REQUIRED |
-| A26-PAPER-W2915468503 | U-SWATH: An innovative USV design towards the extended ship | https://doi.org/10.24868/issn.2631-8741.2018.002 | cc-by-nc-nd | REVIEW_REQUIRED |
+| A26-PAPER-W2915468503 | U-SWATH: An innovative USV design towards the extended ship | https://doi.org/10.24868/issn.2631-8741.2018.002 | cc-by-nc-nd | METADATA_CHANGE_PENDING |
 | A26-PAPER-W2917082428 | Securing interoperable and integrated command and control of unmanned systems – building on the successes of U | https://doi.org/10.24868/issn.2515-818x.2018.066 | cc-by-nc-nd | METADATA_CHANGE_PENDING |
 | A26-PAPER-W2922010548 | Evaluation of Mechanical Strength Characteristics of Double Ducted Unmanned Amphibious Aerial Vehicle using Fi | https://doi.org/10.33889/ijmems.2019.4.2-034 | cc-by | REVIEW_REQUIRED |
 | A26-PAPER-W2925510744 | A Process for the Design and Manufacture of Propellers for Small Unmanned Aerial Vehicles | https://doi.org/10.22215/etd/2014-10450 | other-oa | REVIEW_REQUIRED |
@@ -150,7 +151,7 @@ Discovered scholarly identifiers: 471
 | A26-PAPER-W2981784301 | A launch and recovery system for integrating unmanned ocean vehicles onto surface platforms | https://hdl.handle.net/1721.1/122311 | cc-by-nc | METADATA_CHANGE_PENDING |
 | A26-PAPER-W2982306734 | Collision Avoidance for Unmanned Surface Vehicles based on COLREGS | https://doi.org/10.1109/ictis.2019.8883829 | UNKNOWN | REVIEW_REQUIRED |
 | A26-PAPER-W2982306813 | Calculation of the maximum endurance of a small unmanned aerial vehicle in a hover | https://doi.org/10.1088/1757-899x/664/1/012002 | cc-by | REVIEW_REQUIRED |
-| A26-PAPER-W2985300417 | Autonomous maritime collision avoidance: Field verification of autonomous surface vehicle behavior in challeng | https://doi.org/10.1002/rob.21919 | cc-by | REVIEW_REQUIRED |
+| A26-PAPER-W2985300417 | Autonomous maritime collision avoidance: Field verification of autonomous surface vehicle behavior in challeng | https://doi.org/10.1002/rob.21919 | cc-by | METADATA_CHANGE_PENDING |
 | A26-PAPER-W2991232381 | Learn to Navigate: Cooperative Path Planning for Unmanned Surface Vehicles Using Deep Reinforcement Learning | https://doi.org/10.1109/access.2019.2953326 | cc-by | REVIEW_REQUIRED |
 | A26-PAPER-W2997699086 | Evaluation of the measurement capabilities of an autonomous surface vessel in coastal regions | https://hdl.handle.net/10289/13348 | UNKNOWN | METADATA_CHANGE_PENDING |
 | A26-PAPER-W3004979308 | Accuracy of Trajectory Tracking Based on Nonlinear Guidance Logic for Hydrographic Unmanned Surface Vessels | https://doi.org/10.3390/s20030832 | cc-by | REVIEW_REQUIRED |
@@ -158,7 +159,7 @@ Discovered scholarly identifiers: 471
 | A26-PAPER-W3008387910 | The review unmanned surface vehicle path planning: Based on multi-modality constraint | https://doi.org/10.1016/j.oceaneng.2020.107043 | UNKNOWN | REVIEW_REQUIRED |
 | A26-PAPER-W3009075696 | Intelligent Wide-Area Water Quality Monitoring and Analysis System Exploiting Unmanned Surface Vehicles and En | https://doi.org/10.3390/w12030681 | cc-by | REVIEW_REQUIRED |
 | A26-PAPER-W3011662024 | Reinforcement Learning-Based Tracking Control of USVs in Varying Operational Conditions | https://doi.org/10.3389/frobt.2020.00032 | cc-by | REVIEW_REQUIRED |
-| A26-PAPER-W3012331848 | A Flexible Autonomous Robotic Observatory Infrastructure for Bentho-Pelagic Monitoring | https://doi.org/10.3390/s20061614 | cc-by | REVIEW_REQUIRED |
+| A26-PAPER-W3012331848 | A Flexible Autonomous Robotic Observatory Infrastructure for Bentho-Pelagic Monitoring | https://doi.org/10.3390/s20061614 | cc-by | METADATA_CHANGE_PENDING |
 | A26-PAPER-W3013854297 | Design and Implementation of an Effective Communication and Coordination System for Unmanned Surface Vehicles  | https://doi.org/10.70675/e41c38d7z0016z4067z9570z5f53dc8f2813 | other-oa | REVIEW_REQUIRED |
 | A26-PAPER-W3014810590 | The use of unmanned aerial vehicles (UAVs) for engineering geology applications | https://doi.org/10.1007/s10064-020-01766-2 | cc-by | REVIEW_REQUIRED |
 | A26-PAPER-W3015869181 | Path following of unmanned surface vessel under the effect of position measurement noise | https://doi.org/10.32508/stdjet.v3isi1.721 | cc-by | METADATA_CHANGE_PENDING |
@@ -174,7 +175,7 @@ Discovered scholarly identifiers: 471
 | A26-PAPER-W3048969045 | Development of small-scale unmanned hydrofoil boats | https://doi.org/10.1139/juvs-2019-0019 | UNKNOWN | REVIEW_REQUIRED |
 | A26-PAPER-W3081653670 | Proposed Efficient Design for Unmanned Surface Vehicles | https://doi.org/10.13140/rg.2.2.33766.24645 | UNKNOWN | REVIEW_REQUIRED |
 | A26-PAPER-W3083914918 | COLREG-Compliant Collision Avoidance for Unmanned Surface Vehicle Using Deep Reinforcement Learning | https://doi.org/10.1109/access.2020.3022600 | cc-by | REVIEW_REQUIRED |
-| A26-PAPER-W3089600420 | An Attitude Prediction Method for Autonomous Recovery Operation of Unmanned Surface Vehicle | https://doi.org/10.3390/s20195662 | cc-by | REVIEW_REQUIRED |
+| A26-PAPER-W3089600420 | An Attitude Prediction Method for Autonomous Recovery Operation of Unmanned Surface Vehicle | https://doi.org/10.3390/s20195662 | cc-by | METADATA_CHANGE_PENDING |
 | A26-PAPER-W3092407777 | A Comprehensive Review of Unmanned Aerial Vehicle Attacks and Neutralization Techniques | https://doi.org/10.1016/j.adhoc.2020.102324 | UNKNOWN | REVIEW_REQUIRED |
 | A26-PAPER-W3095430825 | Design optimization of composite egg-shaped submersible pressure hull for minimum buoyancy factor | https://doi.org/10.1016/j.dt.2020.11.002 | cc-by-nc-nd | REVIEW_REQUIRED |
 | A26-PAPER-W3097388010 | Social Trajectory Planning for Urban Autonomous Surface Vessels | https://doi.org/10.1109/tro.2020.3031250 | cc-by | REVIEW_REQUIRED |
@@ -209,7 +210,7 @@ Discovered scholarly identifiers: 471
 | A26-PAPER-W3204505605 | Autonomous Surface Vessel with Remote Human on the Loop: System Design for STCW Compliance | https://doi.org/10.1016/j.ifacol.2021.10.097 | UNKNOWN | REVIEW_REQUIRED |
 | A26-PAPER-W3208629165 | Study of Principles in COLREGs and Interpretations and Amendments COLREGs for Maritime Autonomous Surface Ship | https://doi.org/10.18949/jintransnavi.6.1_11 | UNKNOWN | REVIEW_REQUIRED |
 | A26-PAPER-W3209229893 | A Distributed Unmanned Aerial Vehicles Traffic Management System | https://orbilu.uni.lu/handle/10993/48454 | other-oa | REVIEW_REQUIRED |
-| A26-PAPER-W3210357596 | Unmanned Aerial Vehicles in Hydrology and Water Management: Applications, Challenges, and Perspectives | https://doi.org/10.1029/2021wr029925 | UNKNOWN | REVIEW_REQUIRED |
+| A26-PAPER-W3210357596 | Unmanned Aerial Vehicles in Hydrology and Water Management: Applications, Challenges, and Perspectives | https://doi.org/10.1029/2021wr029925 | UNKNOWN | METADATA_CHANGE_PENDING |
 | A26-PAPER-W3211400496 | Design principles for onboard engineering diagnostics systems of unmanned maritime vessels | https://doi.org/10.1088/1742-6596/2061/1/012103 | cc-by | REVIEW_REQUIRED |
 | A26-PAPER-W3215237054 | Risk-based implementation of COLREGs for autonomous surface vehicles using deep reinforcement learning | https://doi.org/10.1016/j.neunet.2022.04.008 | cc-by | REVIEW_REQUIRED |
 | A26-PAPER-W346088156 | Design and rapid prototyping of flight control and navigation system for an unmanned aerial vehicle | https://openalex.org/W346088156 | UNKNOWN | REVIEW_REQUIRED |
@@ -269,14 +270,14 @@ Discovered scholarly identifiers: 471
 | A26-PAPER-W4320161806 | A 3 Ft Gurindam Unmanned Surface Vehicle (USV) Stability Hullform Performance | https://doi.org/10.30871/jatra.v2i2.2059 | cc-by-nc-sa | REVIEW_REQUIRED |
 | A26-PAPER-W4321498035 | A prototype autonomous robot for underwater crime scene investigation and emergency response | https://doi.org/10.1002/rob.22164 | cc-by | REVIEW_REQUIRED |
 | A26-PAPER-W4323565331 | Autonomous Trajectory Tracking Integrated Control of Unmanned Surface Vessel | https://doi.org/10.3390/jmse11030568 | cc-by | REVIEW_REQUIRED |
-| A26-PAPER-W4360853471 | A Comparison of Intelligent Models for Collision Avoidance Path Planning on Environmentally Propelled Unmanned | https://doi.org/10.3390/jmse11040692 | cc-by | REVIEW_REQUIRED |
+| A26-PAPER-W4360853471 | A Comparison of Intelligent Models for Collision Avoidance Path Planning on Environmentally Propelled Unmanned | https://doi.org/10.3390/jmse11040692 | cc-by | METADATA_CHANGE_PENDING |
 | A26-PAPER-W4360854427 | A Motion Planning Method for Unmanned Surface Vehicle Based on Improved RRT Algorithm | https://doi.org/10.3390/jmse11040687 | cc-by | REVIEW_REQUIRED |
 | A26-PAPER-W4361008764 | Design and Implementation of an Autonomous Water Surface Cleaning Robot | https://doi.org/10.21608/msaeng.2023.291921 | cc-by | REVIEW_REQUIRED |
 | A26-PAPER-W4366385182 | A framework for the economic-environmental feasibility assessment of short-sea shipping autonomous vessels | https://doi.org/10.1016/j.oceaneng.2023.114420 | cc-by | REVIEW_REQUIRED |
-| A26-PAPER-W4366422890 | Deployment of biologging tags on free swimming large whales using uncrewed aerial systems | https://doi.org/10.1098/rsos.221376 | cc-by | REVIEW_REQUIRED |
+| A26-PAPER-W4366422890 | Deployment of biologging tags on free swimming large whales using uncrewed aerial systems | https://doi.org/10.1098/rsos.221376 | cc-by | METADATA_CHANGE_PENDING |
 | A26-PAPER-W4367155869 | Characterizing the Uncrewed Systems Industrial Base | https://doi.org/10.7249/rra1474-1 | UNKNOWN | REVIEW_REQUIRED |
 | A26-PAPER-W4367322257 | Uncrewed surface systems facilitating a new era of global ocean exploration | https://doi.org/10.58440/ihr-29-a05 | UNKNOWN | METADATA_CHANGE_PENDING |
-| A26-PAPER-W4367598839 | An Unmanned Surface Vehicle (USV): Development of an Autonomous Boat with a Sensor Integration System for Bath | https://doi.org/10.3390/s23094420 | cc-by | REVIEW_REQUIRED |
+| A26-PAPER-W4367598839 | An Unmanned Surface Vehicle (USV): Development of an Autonomous Boat with a Sensor Integration System for Bath | https://doi.org/10.3390/s23094420 | cc-by | METADATA_CHANGE_PENDING |
 | A26-PAPER-W4367611274 | Digital Twins of the Ocean can foster a sustainable blue economy in a protected marine environment | https://doi.org/10.58440/ihr-29-a04 | UNKNOWN | REVIEW_REQUIRED |
 | A26-PAPER-W4380632179 | Explainable Artificial Intelligence for Autonomous Surface Vessels by Fuzzy-Based Collision Avoidance System | https://doi.org/10.1007/978-981-99-0838-7_12 | other-oa | REVIEW_REQUIRED |
 | A26-PAPER-W4382135822 | Unmanned Aerial Vehicles for Search and Rescue: A Survey | https://doi.org/10.3390/rs15133266 | cc-by | REVIEW_REQUIRED |
@@ -291,7 +292,7 @@ Discovered scholarly identifiers: 471
 | A26-PAPER-W4385488733 | Conceptualising a Hybrid Flying and Diving Craft | https://doi.org/10.3390/jmse11081541 | cc-by | REVIEW_REQUIRED |
 | A26-PAPER-W4385900995 | A Comprehensive Review of Recent Research Trends on Unmanned Aerial Vehicles (UAVs) | https://doi.org/10.3390/systems11080400 | cc-by | REVIEW_REQUIRED |
 | A26-PAPER-W4386254945 | Autonomous eDNA collection using an uncrewed surface vessel over a 4200‐km transect of the eastern Pacific Oce | https://doi.org/10.1002/edn3.468 | cc-by | REVIEW_REQUIRED |
-| A26-PAPER-W4386493420 | Advancing Estuarine Shoreline Change Analysis Using Small Uncrewed Autonomous Systems | https://doi.org/10.5772/intechopen.112022 | cc-by | REVIEW_REQUIRED |
+| A26-PAPER-W4386493420 | Advancing Estuarine Shoreline Change Analysis Using Small Uncrewed Autonomous Systems | https://doi.org/10.5772/intechopen.112022 | cc-by | METADATA_CHANGE_PENDING |
 | A26-PAPER-W4386602826 | Using age compositions derived from spatio-temporal models and acoustic data collected by uncrewed surface ves | https://doi.org/10.3389/fmars.2023.1214798 | cc-by | REVIEW_REQUIRED |
 | A26-PAPER-W4386631264 | Autonomous Flow-Through RGB and Hyperspectral Imaging for Unmanned Surface Vehicles | https://doi.org/10.1109/oceanslimerick52467.2023.10244605 | cc-by | REVIEW_REQUIRED |
 | A26-PAPER-W4386766895 | Follow-the-Leader Guidance, Navigation, and Control of Surface Vessels: Design and Experiments | https://doi.org/10.1109/joe.2023.3292422 | UNKNOWN | REVIEW_REQUIRED |
@@ -356,7 +357,6 @@ Discovered scholarly identifiers: 471
 | A26-PAPER-W4407704133 | Changing Tides in Maritime Warfare Closing the Reporting Gap on Uncrewed Maritime Systems in the United Nation | https://doi.org/10.37559/caap/25/erc/03 | UNKNOWN | REVIEW_REQUIRED |
 | A26-PAPER-W4407954258 | Development of a High-Reliability Hybrid Data Transmission System for Unmanned Surface Vehicles Under Interfer | https://doi.org/10.3390/drones9030174 | cc-by | REVIEW_REQUIRED |
 | A26-PAPER-W4407995428 | An Overview of Recent Advances in Pursuit–Evasion Games with Unmanned Surface Vehicles | https://doi.org/10.3390/jmse13030458 | cc-by | REVIEW_REQUIRED |
-| A26-PAPER-W4408129766 | A COMPREHENSIVE REVIEW OF GENERATIVE DESIGN APPLICATIONS IN UNMANNED AERIAL VEHICLES | https://doi.org/10.11113/aej.v15.21286 | UNKNOWN | REVIEW_REQUIRED |
 | A26-PAPER-W4408238417 | Applied Product Design of Autonomous Surface Vehicle-Mandakini Catra Based on Collaborated Design between Beng | https://doi.org/10.18178/ijmerr.14.2.103-113 | cc-by | REVIEW_REQUIRED |
 | A26-PAPER-W4408571362 | Digital twin syncing for autonomous surface vessels using reinforcement learning and nonlinear model predictiv | https://doi.org/10.1038/s41598-025-93635-9 | cc-by | REVIEW_REQUIRED |
 | A26-PAPER-W4408928805 | Performance Analysis of a 2-Blades Propeller Design for USV (Unmanned Surface Vehicle) | https://doi.org/10.2991/978-94-6463-668-0_7 | cc-by-nc | REVIEW_REQUIRED |
@@ -379,10 +379,10 @@ Discovered scholarly identifiers: 471
 | A26-PAPER-W4413451942 | Smart Ship Design: Engineering Considerations for Autonomous Maritime Vessels | https://doi.org/10.70315/uloap.ulete.2025.0203011 | other-oa | REVIEW_REQUIRED |
 | A26-PAPER-W4413786984 | A digital-twin strategy using robots for marine ecosystem monitoring | https://doi.org/10.1016/j.ecoinf.2025.103409 | cc-by | REVIEW_REQUIRED |
 | A26-PAPER-W4413922992 | Risk Averse and Regulation Compliant Collision Avoidance for Autonomous Surface Vessels | https://doi.org/10.5204/thesis.eprints.259728 | cc-by-nc-nd | METADATA_CHANGE_PENDING |
-| A26-PAPER-W4414007987 | Safe Autonomy for Uncrewed Surface Vehicles Using Adaptive Control and Reachability Analysis | https://doi.org/10.1109/tcst.2025.3593237 | cc-by | REVIEW_REQUIRED |
+| A26-PAPER-W4414007987 | Safe Autonomy for Uncrewed Surface Vehicles Using Adaptive Control and Reachability Analysis | https://doi.org/10.1109/tcst.2025.3593237 | cc-by | METADATA_CHANGE_PENDING |
 | A26-PAPER-W4414020213 | Oceanography in the Age of Intelligent Robots and a Changing Climate | https://doi.org/10.5670/oceanog.2025.e310 | cc-by | REVIEW_REQUIRED |
 | A26-PAPER-W4414030463 | A parallel guidance and control method for path planning and collision avoidance of unmanned surface vehicles | https://doi.org/10.1016/j.oceaneng.2025.122533 | UNKNOWN | REVIEW_REQUIRED |
-| A26-PAPER-W4414040204 | Developing Human-Autonomy Teaming Strategies for Maritime Cyber Security Resilience in Uncrewed Autonomous and | https://doi.org/10.12716/1001.19.02.35 | cc-by | REVIEW_REQUIRED |
+| A26-PAPER-W4414040204 | Developing Human-Autonomy Teaming Strategies for Maritime Cyber Security Resilience in Uncrewed Autonomous and | https://doi.org/10.12716/1001.19.02.35 | cc-by | METADATA_CHANGE_PENDING |
 | A26-PAPER-W4414424102 | Using the Robot Operating System for uncrewed surface vehicle navigation to avoid beaching | https://doi.org/10.21079/11681/49959 | UNKNOWN | REVIEW_REQUIRED |
 | A26-PAPER-W4414512247 | I-VoxICP: A Fast Point Cloud Registration Method for Unmanned Surface Vessels | https://doi.org/10.3390/jmse13101854 | cc-by | REVIEW_REQUIRED |
 | A26-PAPER-W4414742232 | Review of Explainable Decision Support and Adaptive Human–Machine Interfaces for Automation Transparency in Ma | https://doi.org/10.1109/tits.2026.3724365 | UNKNOWN | REVIEW_REQUIRED |
@@ -418,7 +418,7 @@ Discovered scholarly identifiers: 471
 | A26-PAPER-W7138939138 | Analysis of Aero-Hydrodynamic Characteristics of Unmanned Platform using Surface Effect by Advanced Numerical  | https://doi.org/10.65731/ama/2026-0009 | UNKNOWN | REVIEW_REQUIRED |
 | A26-PAPER-W7139088789 | Use of unmanned surface vessels for search and rescue in the Arctic | https://doi.org/10.1080/1088937x.2026.2645538 | cc-by | REVIEW_REQUIRED |
 | A26-PAPER-W7139942868 | Literature Review and Structural Design of Unmanned Surface Vehicles | https://doi.org/10.26240/heal.ntua.31751 | UNKNOWN | REVIEW_REQUIRED |
-| A26-PAPER-W7140317616 | Variable-Resolution Virtual Maps for Autonomous Exploration with Unmanned Surface Vehicles (USVs) | https://doi.org/10.48550/arxiv.2603.22667 | cc-by | REVIEW_REQUIRED |
+| A26-PAPER-W7140317616 | Variable-Resolution Virtual Maps for Autonomous Exploration with Unmanned Surface Vehicles (USVs) | https://doi.org/10.48550/arxiv.2603.22667 | cc-by | METADATA_CHANGE_PENDING |
 | A26-PAPER-W7143476945 | Swarm Intelligence-Based Path Planning for Unmanned Surface Vehicles in Maritime Patrol Missions | https://doi.org/10.55927/ijar.v5i3.16262 | cc-by | REVIEW_REQUIRED |
 | A26-PAPER-W7143863878 | A Contribution to the Design of Long Endurance Mini Unmanned Aerial Vehicles | https://doi.org/10.70675/db15aec3zfa04z4653z87ebzaa9296cde78b | other-oa | REVIEW_REQUIRED |
 | A26-PAPER-W7147548658 | A Classification of Heterogeneity in Uncrewed Vehicle Swarms and the Effects of Its Inclusion on Overall Swarm | https://doi.org/10.48550/arxiv.2603.28831 | cc-by-sa | REVIEW_REQUIRED |
@@ -465,6 +465,7 @@ Discovered scholarly identifiers: 471
 | A26-PAPER-W7225382632 | Numerical Study of HDPE Unmanned Surface Vehicle Resistance in Discrete Floe Ice | https://doi.org/10.3390/jmse14212100 | cc-by | REVIEW_REQUIRED |
 | A26-PAPER-W7228292869 | Development of Unmanned Surface Vehicle, including hull, energy, propulsion, and intelligence: A review | https://doi.org/10.65218/jius.2026.155 | cc-by | REVIEW_REQUIRED |
 | A26-PAPER-W7236933381 | Navigating the Legal Seas of Shipowner Liability for Maritime Autonomous Surface Ships: Norway and the UK in C | https://nva.sikt.no/registration/019c4d3a09ee-d632704a-d12d-4065-9af2-7b88308d8e56 | other-oa | REVIEW_REQUIRED |
+| A26-PAPER-W7236938237 | Digital Twin and Systems Integration for a Fixed-Wing Unmanned Aircraft System | https://nva.sikt.no/registration/01a042058978-b4dc03ef-4bae-4b51-9ebb-c75cff557ae5 | other-oa | REVIEW_REQUIRED |
 | A26-PAPER-W7236951221 | System Integration and Nonlinear Control System Design for an Unmanned Surface Vehicle | https://nva.sikt.no/registration/0199c7f9aec8-7f05c477-d993-48fe-8d9a-cdba0d94dd9a | other-oa | REVIEW_REQUIRED |
 | A26-PAPER-W7236956055 | Underwater Intervention Drone and Unmanned Surface Vessel operations | https://nva.sikt.no/registration/019e013ca734-83d66005-0e0c-4b1f-8d3a-1ecceec3435b | other-oa | REVIEW_REQUIRED |
 | A26-PAPER-W7237387583 | A Study on Control and Navigation of a Hard sail–Based Unmanned Surface Vehicle | https://openalex.org/W7237387583 | UNKNOWN | REVIEW_REQUIRED |
