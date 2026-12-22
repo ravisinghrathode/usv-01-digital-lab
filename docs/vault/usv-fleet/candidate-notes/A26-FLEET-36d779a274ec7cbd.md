@@ -15,7 +15,7 @@ Operator, operational status, dimensions and performance: UNKNOWN.
 
 ## Source metadata
 
-- https://news.google.com/rss/articles/CBMif0FVX3lxTE5kcUlkdy1vUm01NGlWSHAyb3dMc1hneGZ3ejZMVXNQYjg0Tm5KbTZVRmFvNnZRX1d5NDJDd3AyM294YUVrSTc4aDM4X3B3NGhtNVRuRFJmenJGS0VwSTQxcWNLTjU2cTZtVmRpa1ZrXzhkQWtwd1lsT1FxYVhrYU0?oc=5 (google-japan, 2026-12-09T16:16:57.000Z, entry sha256:ddc550e916f770ac4f4561ff91a79e8ba254f5681e6ca07939a16969883eb1cc)
+- https://news.google.com/rss/articles/CBMif0FVX3lxTE5kcUlkdy1vUm01NGlWSHAyb3dMc1hneGZ3ejZMVXNQYjg0Tm5KbTZVRmFvNnZRX1d5NDJDd3AyM294YUVrSTc4aDM4X3B3NGhtNVRuRFJmenJGS0VwSTQxcWNLTjU2cTZtVmRpa1ZrXzhkQWtwd1lsT1FxYVhrYU0?oc=5 (google-japan, 2026-12-09T08:00:00.000Z, entry sha256:daee7a39a10d5076f9456d97c59b4b3bfdaf92f6686614faab1ac9feb23dddd9)
 
 ## Review
 - [ ] Source verified

@@ -15,7 +15,7 @@ Operator, operational status, dimensions and performance: UNKNOWN.
 
 ## Source metadata
 
-- https://news.google.com/rss/articles/CBMi0gFBVV95cUxQM3BMbWNsRTNySzFtQkQyMGQwakI3MHpsVEM1NlMtVzVtZVhQbXI2SXRYcVhVZTE4ZnNYZVRnR2c4NVB2MnMyUkZQcEN4aHVNRENzUlBJNGJmbVJNRTJIWnhHUUNWZFVLcTM1cDRqUG5iQnRweGhGYVdoM0dWenhNejk1R2hCb0hnMjhXQnJCdXZ4QUhpbUd5aVpjcEJ6V0p1d3h4ZDRPRDVzVk5GN3Y3R0plQTNfbms3Q2hyNmhqRlN6WlcyakpVeGRSSEs4Z0hYX0E?oc=5 (google-japan, 2026-12-18T09:10:30.000Z, entry sha256:090f4884fa54d6a053d9d5c23f1ffc5cae2d90bbc66aeb06305b27efcf247248)
+- https://news.google.com/rss/articles/CBMi0gFBVV95cUxQM3BMbWNsRTNySzFtQkQyMGQwakI3MHpsVEM1NlMtVzVtZVhQbXI2SXRYcVhVZTE4ZnNYZVRnR2c4NVB2MnMyUkZQcEN4aHVNRENzUlBJNGJmbVJNRTJIWnhHUUNWZFVLcTM1cDRqUG5iQnRweGhGYVdoM0dWenhNejk1R2hCb0hnMjhXQnJCdXZ4QUhpbUd5aVpjcEJ6V0p1d3h4ZDRPRDVzVk5GN3Y3R0plQTNfbms3Q2hyNmhqRlN6WlcyakpVeGRSSEs4Z0hYX0E?oc=5 (google-japan, 2026-12-18T09:10:21.000Z, entry sha256:09b434812ba82a6bb5c9a6ad5294c9aaa9ac94a9974cd749cb288cd734da1e09)
 
 ## Review
 - [ ] Source verified

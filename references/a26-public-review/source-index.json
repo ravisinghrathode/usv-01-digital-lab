@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T10:38:22.300Z",
+  "generatedAt": "2026-12-22T11:43:32.290Z",
   "records": [
     {
       "key": "martac:mantast12",
@@ -16,11 +16,11 @@
         {
           "id": "martac-t12",
           "url": "https://martacsystems.com/proven-products/mantas-t12/",
-          "retrievedAt": "2026-12-18T10:38:14.216Z",
-          "sha256": "sha256:dfe3d205c188a71f311124337bfa8fb6b3334de9e671359b93410a27f8687c08",
-          "byteLength": 326501,
+          "retrievedAt": "2026-12-22T11:43:22.908Z",
+          "sha256": "sha256:4dba7f9e7994a1e9bda7a0a5aa17a9ad76569a3a3d3b20b4404eb4b77174ae32",
+          "byteLength": 326576,
           "contentType": "text/html; charset=utf-8",
-          "blobPath": "blobs/dfe3d205c188a71f311124337bfa8fb6b3334de9e671359b93410a27f8687c08.html",
+          "blobPath": "blobs/4dba7f9e7994a1e9bda7a0a5aa17a9ad76569a3a3d3b20b4404eb4b77174ae32.html",
           "identityConfirmed": true,
           "claims": [
             {
@@ -30,8 +30,8 @@
               "quotation": "Length - 12 ft (3.6 m)",
               "sourceId": "martac-t12",
               "sourceUrl": "https://martacsystems.com/proven-products/mantas-t12/",
-              "sha256": "sha256:dfe3d205c188a71f311124337bfa8fb6b3334de9e671359b93410a27f8687c08",
-              "acquiredAt": "2026-12-18T10:38:14.216Z",
+              "sha256": "sha256:4dba7f9e7994a1e9bda7a0a5aa17a9ad76569a3a3d3b20b4404eb4b77174ae32",
+              "acquiredAt": "2026-12-22T11:43:22.908Z",
               "evidenceStatus": "QUOTE_MATCHED_UNREVIEWED"
             }
           ],
@@ -47,8 +47,8 @@
             "quotation": "Length - 12 ft (3.6 m)",
             "sourceId": "martac-t12",
             "sourceUrl": "https://martacsystems.com/proven-products/mantas-t12/",
-            "sha256": "sha256:dfe3d205c188a71f311124337bfa8fb6b3334de9e671359b93410a27f8687c08",
-            "acquiredAt": "2026-12-18T10:38:14.216Z",
+            "sha256": "sha256:4dba7f9e7994a1e9bda7a0a5aa17a9ad76569a3a3d3b20b4404eb4b77174ae32",
+            "acquiredAt": "2026-12-22T11:43:22.908Z",
             "evidenceStatus": "QUOTE_MATCHED_UNREVIEWED"
           }
         ],
@@ -82,11 +82,11 @@
         {
           "id": "martac-t24",
           "url": "https://martacsystems.com/proven-products/devil-ray-t24/",
-          "retrievedAt": "2026-12-18T10:38:15.191Z",
-          "sha256": "sha256:453e2db5db701432affa547b0d22c6b7f169b78154ef0befad99a8c61278904f",
-          "byteLength": 325323,
+          "retrievedAt": "2026-12-22T11:43:23.873Z",
+          "sha256": "sha256:011cc17734661c9d1af63111ed3ae53833f57cd48bc9465458e336e13ea17f68",
+          "byteLength": 325398,
           "contentType": "text/html; charset=utf-8",
-          "blobPath": "blobs/453e2db5db701432affa547b0d22c6b7f169b78154ef0befad99a8c61278904f.html",
+          "blobPath": "blobs/011cc17734661c9d1af63111ed3ae53833f57cd48bc9465458e336e13ea17f68.html",
           "identityConfirmed": true,
           "claims": [],
           "evidenceStatus": "SOURCE_IDENTITY_CORROBORATED_UNREVIEWED"
@@ -136,11 +136,11 @@
         {
           "id": "navalnews-2026-triton",
           "url": "https://www.navalnews.com/naval-news/2026/06/u-s-transfers-ocean-aero-tritons-to-philippine-navy-usv-unit/",
-          "retrievedAt": "2026-12-18T10:38:15.985Z",
-          "sha256": "sha256:180620f8a7bb33909b3d676a8d952dd9c37982ff430c1d45fa1a46c52322b9dc",
-          "byteLength": 387720,
+          "retrievedAt": "2026-12-22T11:43:24.822Z",
+          "sha256": "sha256:a4cbe1b6a2e5f210633882909ea5b9940da97f2593170ba5f1e9fa015dee3a4d",
+          "byteLength": 387709,
           "contentType": "text/html; charset=utf-8",
-          "blobPath": "blobs/180620f8a7bb33909b3d676a8d952dd9c37982ff430c1d45fa1a46c52322b9dc.html",
+          "blobPath": "blobs/a4cbe1b6a2e5f210633882909ea5b9940da97f2593170ba5f1e9fa015dee3a4d.html",
           "identityConfirmed": true,
           "claims": [],
           "evidenceStatus": "SOURCE_IDENTITY_CORROBORATED_UNREVIEWED"
@@ -184,11 +184,11 @@
         {
           "id": "exail-h8",
           "url": "https://www.exail.com/product/drix-h8-medium-range-usv",
-          "retrievedAt": "2026-12-18T10:38:17.536Z",
-          "sha256": "sha256:8f6866e8fb04630cbb69d51d5bfad06a07d5210beacfe2e2413ffa744aa2cd9f",
+          "retrievedAt": "2026-12-22T11:43:26.776Z",
+          "sha256": "sha256:cf63e87b14ddae3b4b14d48168589cd582f3724341efcb2b764329f956377305",
           "byteLength": 556889,
           "contentType": "text/html; charset=utf-8",
-          "blobPath": "blobs/8f6866e8fb04630cbb69d51d5bfad06a07d5210beacfe2e2413ffa744aa2cd9f.html",
+          "blobPath": "blobs/cf63e87b14ddae3b4b14d48168589cd582f3724341efcb2b764329f956377305.html",
           "identityConfirmed": true,
           "claims": [],
           "evidenceStatus": "SOURCE_IDENTITY_CORROBORATED_UNREVIEWED"
@@ -226,11 +226,11 @@
         {
           "id": "exail-series-h9",
           "url": "https://www.exail.com/product-range/drix-series-uncrewed-surface-vessels",
-          "retrievedAt": "2026-12-18T10:38:18.583Z",
-          "sha256": "sha256:4455e2b1eb2dd817b79f63749fa6b7c8fd5a3363d6fa9c70c7f0fee1b9037ea1",
-          "byteLength": 549802,
+          "retrievedAt": "2026-12-22T11:43:27.725Z",
+          "sha256": "sha256:1d4f19e9b70b3fa2fc7760f8a1cc36bcb27815a84b8b5cd67de40f1a059823bb",
+          "byteLength": 549748,
           "contentType": "text/html; charset=utf-8",
-          "blobPath": "blobs/4455e2b1eb2dd817b79f63749fa6b7c8fd5a3363d6fa9c70c7f0fee1b9037ea1.html",
+          "blobPath": "blobs/1d4f19e9b70b3fa2fc7760f8a1cc36bcb27815a84b8b5cd67de40f1a059823bb.html",
           "identityConfirmed": true,
           "claims": [],
           "evidenceStatus": "SOURCE_IDENTITY_CORROBORATED_UNREVIEWED"
@@ -268,11 +268,11 @@
         {
           "id": "exail-o16",
           "url": "https://www.exail.com/product/drix-o-16",
-          "retrievedAt": "2026-12-18T10:38:19.515Z",
-          "sha256": "sha256:17570f99c6dd3fc4f332b84e05d5f8457d2a575b7127a6e7cf6b978f1f9ab18e",
+          "retrievedAt": "2026-12-22T11:43:28.769Z",
+          "sha256": "sha256:09db6f6d935e9d750fb9bc2d9124f7df4a28f099814fdc7287a1af0630de3321",
           "byteLength": 489574,
           "contentType": "text/html; charset=utf-8",
-          "blobPath": "blobs/17570f99c6dd3fc4f332b84e05d5f8457d2a575b7127a6e7cf6b978f1f9ab18e.html",
+          "blobPath": "blobs/09db6f6d935e9d750fb9bc2d9124f7df4a28f099814fdc7287a1af0630de3321.html",
           "identityConfirmed": true,
           "claims": [],
           "evidenceStatus": "SOURCE_IDENTITY_CORROBORATED_UNREVIEWED"
@@ -310,11 +310,11 @@
         {
           "id": "ocius-bluebottle",
           "url": "https://ocius.com.au/products/bluebottle/",
-          "retrievedAt": "2026-12-18T10:38:19.840Z",
-          "sha256": "sha256:03a9846a7a2d587d08d578d1b83f4fa4eca731060c61067a2f22a43950ab4ff3",
-          "byteLength": 152595,
+          "retrievedAt": "2026-12-22T11:43:29.521Z",
+          "sha256": "sha256:63b7cb67f9a4be78af57b0ebc056394a60060fe3e70b200010b8b01e52ed99f2",
+          "byteLength": 152856,
           "contentType": "text/html; charset=utf-8",
-          "blobPath": "blobs/03a9846a7a2d587d08d578d1b83f4fa4eca731060c61067a2f22a43950ab4ff3.html",
+          "blobPath": "blobs/63b7cb67f9a4be78af57b0ebc056394a60060fe3e70b200010b8b01e52ed99f2.html",
           "identityConfirmed": true,
           "claims": [],
           "evidenceStatus": "SOURCE_IDENTITY_CORROBORATED_UNREVIEWED"
@@ -352,7 +352,7 @@
         {
           "id": "jamstec-kuroshio",
           "url": "https://www.jamstec.go.jp/team-kuroshio/en/technology/",
-          "retrievedAt": "2026-12-18T10:38:21.633Z",
+          "retrievedAt": "2026-12-22T11:43:31.201Z",
           "sha256": "sha256:7fea645add1162fcf276d5b3f2aadc4e704f13faf5d03390d90d53a22e7d9b00",
           "byteLength": 5766,
           "contentType": "text/html",
@@ -394,7 +394,7 @@
         {
           "id": "maritimerobotics-otter",
           "url": "https://www.maritimerobotics.com/otter",
-          "retrievedAt": "2026-12-18T10:38:22.137Z",
+          "retrievedAt": "2026-12-22T11:43:32.133Z",
           "sha256": "sha256:996e49f011799169dc7ffe596b529ddf7c2468e865128acd55536a1ebd3df9c1",
           "byteLength": 154664,
           "contentType": "text/html; charset=utf-8",
@@ -436,11 +436,11 @@
         {
           "id": "oor-dataxplorer",
           "url": "https://www.openoceanrobotics.com/government-operations",
-          "retrievedAt": "2026-12-18T10:38:22.288Z",
-          "sha256": "sha256:6acd8b98e46c1882cb345e40311ce93490059c41327422cec60b5e5f90ddcc41",
-          "byteLength": 1316147,
+          "retrievedAt": "2026-12-22T11:43:32.283Z",
+          "sha256": "sha256:66be725020669a3e3aa57f46a3125574f2371e068b72c279d02c0f543a52e175",
+          "byteLength": 1318350,
           "contentType": "text/html; charset=utf-8",
-          "blobPath": "blobs/6acd8b98e46c1882cb345e40311ce93490059c41327422cec60b5e5f90ddcc41.html",
+          "blobPath": "blobs/66be725020669a3e3aa57f46a3125574f2371e068b72c279d02c0f543a52e175.html",
           "identityConfirmed": true,
           "claims": [],
           "evidenceStatus": "SOURCE_IDENTITY_CORROBORATED_UNREVIEWED"
@@ -519,7 +519,6 @@
     "https://www.exail.com/news/exail-announces-first-sale-of-drix-h-9-for-civil-offshore-operations-to-a-european-client",
     "https://www.exail.com/news/exail-expands-presence-in-the-baltic-sea-with-first-drix-h-8-delivery-to-orlen-petrobaltic",
     "https://www.exail.com/product/drix-o-16",
-    "https://www.exail.com/fr/media-file/9910/drix-and-sdb-fully-remote-solutions-for-hydrographic-surveys.pdf",
     "https://www.exail.com/media-file/8527/exail-brochure-drix-series-web.pdf",
     "https://ocius.com.au/products/bluebottle/",
     "https://www.maritimerobotics.com/otter",
@@ -536,7 +535,7 @@
     "https://www.openoceanrobotics.com/usv-fleet-operations"
   ],
   "report": {
-    "generatedAt": "2026-12-18T10:38:22.300Z",
+    "generatedAt": "2026-12-22T11:43:32.290Z",
     "agentId": "INTEL-USV-26",
     "classification": "PUBLIC_SOURCE_SAFE_ONLY",
     "totalCandidateModels": 10,
@@ -552,7 +551,7 @@
     "identityCorroborated": 10,
     "fieldEvidenceItems": 1,
     "sourceFailures": 3,
-    "unreviewedDiscoveryLinks": 51,
+    "unreviewedDiscoveryLinks": 50,
     "globalCompleteness": "UNKNOWN_NOT_CLAIMED",
     "researchAcceptancePassed": false,
     "independentlyValidated": 0,
